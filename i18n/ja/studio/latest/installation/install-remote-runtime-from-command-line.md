@@ -9,11 +9,15 @@ displayed_sidebar: studioSidebar
 
 # コマンド ラインから akaBot Remote Runtime をインストールする
 
+## 前提条件 \{#prerequisites}
+
+- **akaBot Remote Runtime インストーラーのバージョン 3.3.0.0 以降。** コマンド ラインからのインストールは、バージョン **3.3.0.0** 以降でサポートされています。それより前のバージョンではサポートされていません。
+
 リモート デスクトップまたは Citrix のセッション内のアプリケーションを akaBot で自動化するには、次の 2 つが必要です。
 
 | 構成要素 | インストール先 | インストール方法 |
 |---|---|---|
-| **Remote Runtime** (セッション内で使用するサーバーとブラウザー拡張機能) | **リモート側のコンピューター**: リモート デスクトップ ホストまたは Citrix VDA | `akaBotRemoteRuntime-<バージョン>-x64.exe` (このページ) |
+| **Remote Runtime** (セッション内で使用するサーバーとブラウザー拡張機能) | **リモート側のコンピューター**: リモート デスクトップ ホストまたは Citrix VDA | `AkabotRemoteRuntime-<バージョン>-x64.exe` (このページ) |
 | **リモート デスクトップ / Citrix 拡張機能** (クライアント DLL) | セッションを **開く** 側のコンピューター (Studio または Robot が動作するコンピューター) | Studio のインストーラー。[リモート デスクトップと Citrix の拡張機能](./install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) と [akaBot Commander](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions) を参照してください。 |
 
 Remote Runtime のインストーラーは、リモート デスクトップや Citrix のクライアント DLL を **インストールしません**。
@@ -23,8 +27,7 @@ Remote Runtime のインストーラーは、リモート デスクトップや 
 ## 始める前に \{#before-you-start}
 
 - **管理者権限** のあるアカウントで **リモート側のコンピューター** (リモート デスクトップ ホストまたは Citrix VDA) にサインインしてください。権限がない場合は、IT 部門に依頼してください。
-- **インストーラーをリモート側のコンピューターにコピーしてください。** 通常は **ダウンロード** フォルダーにあります。ファイル名は `akaBotRemoteRuntime-3.3.0.0-x64.exe` のような形です (数字は異なる場合があります)。
-
+- **インストーラーをリモート側のコンピューターにコピーしてください。** 通常は **ダウンロード** フォルダーにあります。ファイル名は `AkabotRemoteRuntime-3.3.0.0-x64.exe` のような形です (数字は異なる場合があります)。
 ## 手順 1. コマンド プロンプトを管理者として開く \{#step-1-open-the-command-prompt-as-administrator}
 
 1. **スタート** ボタン (Windows ロゴ) をクリックし、`cmd` と入力します (図の枠 **1**)。
@@ -46,7 +49,7 @@ cd /d "%USERPROFILE%\Downloads"
 次に、インストーラーがあることを確認します。コピーして貼り付け、**Enter** キーを押します。
 
 ```bat
-dir akaBotRemoteRuntime*.exe
+dir AkabotRemoteRuntime*.exe
 ```
 
 一覧にインストーラーのファイル名が表示されます (オレンジ色の枠)。手順 3 で使うので、正確な名前を覚えておいてください。
@@ -65,10 +68,10 @@ dir akaBotRemoteRuntime*.exe
 **推奨コマンド:**
 
 ```bat
-akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
+AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
 ```
 
-> **重要:** ファイル名が異なる場合 (たとえば `akaBotRemoteRuntime-3.4.0.0-x64.exe`) は、コマンド内のファイル名を手順 2 で確認した名前に合わせて変更してください。
+> **重要:** ファイル名が異なる場合 (たとえば `AkabotRemoteRuntime-3.4.0.0-x64.exe`) は、コマンド内のファイル名を手順 2 で確認した名前に合わせて変更してください。
 
 このコマンドで行われること:
 
@@ -90,7 +93,7 @@ akaBot Platform のインストーラーとは異なり、Remote Runtime のイ�
 > **スクリプトの場合:** インストーラーの終了を待って終了コードを取得するには、`start /wait` を使用し、**次の** 行で `%ERRORLEVEL%` を読み取ります。
 >
 > ```bat
-> start "" /wait akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
+> start "" /wait AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
 > echo %ERRORLEVEL%
 > ```
 >
@@ -163,7 +166,7 @@ akaBot Platform のインストーラーとは異なり、Remote Runtime のイ�
 管理者として開いた PowerShell ウィンドウで:
 
 ```powershell
-.\akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
+.\AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
 ```
 
 ウィザードを表示せずに Remote Runtime をインストールし、すべてのユーザーの Chrome と Edge の拡張機能を Policy モードで登録し、コンピューターを再起動せず、ログを `C:\Windows\Temp\akabot-rr-setup.log` に書き込みます。[手順 3](#step-3-copy-and-run-the-install-command) と同じコマンドです。
@@ -205,16 +208,16 @@ Citrix VDA では、セットアップ ウィザードがこのエントリに�
 | `/EXTMODE=` の後の値が誤っている | `/EXTMODE=polcy`、`/EXTMODE=policy-offline` | セットアップは Remote Runtime をインストールしますが、そのブラウザーの拡張機能は **登録されず**、メッセージも表示されません。スペルを確認してください。`policyoffline` はハイフンなしで入力します。 |
 | ブラウザー拡張機能またはサインイン タスクを登録できない | ドメインに参加していないコンピューターで `/EXTMODE=policyoffline` | セットアップは完了しますが、終了コード `10` を返します。理由はログに書き込まれ、メッセージ ボックスにも表示されます (`/SUPPRESSMSGBOXES` 指定時は表示されません)。 |
 
-たとえば、`akaBotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT /EXTMODE=policy /LOG="C:\Windows\Temp\akabot-rr-setup.log"` (`/SUPPRESSMSGBOXES` なし) を実行すると、次のメッセージが表示され、何もインストールされません。`/SUPPRESSMSGBOXES` を付けた場合、同じ内容はログ ファイルにのみ書き込まれます。
+たとえば、`AkabotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT /EXTMODE=policy /LOG="C:\Windows\Temp\akabot-rr-setup.log"` (`/SUPPRESSMSGBOXES` なし) を実行すると、次のメッセージが表示され、何もインストールされません。`/SUPPRESSMSGBOXES` を付けた場合、同じ内容はログ ファイルにのみ書き込まれます。
 
 ![サポートされていないオプション: Remote Runtime のインストーラーが停止し、誤ったオプションを表示する](/static/img/installer-rr-wrong-option-message.png)
 
 | | 例 |
 |---|---|
-| ✅ 正しい | `akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"` |
-| ❌ 誤り | `akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=polcy` (拡張機能が登録されない) |
-| ❌ 誤り | `akaBotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT` (セットアップが停止する: サポートされていないオプション) |
-| ❌ 誤り | `akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE = policy` (セットアップが停止する: `=` と `policy` がサポートされていないオプションになる) |
+| ✅ 正しい | `AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"` |
+| ❌ 誤り | `AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=polcy` (拡張機能が登録されない) |
+| ❌ 誤り | `AkabotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT` (セットアップが停止する: サポートされていないオプション) |
+| ❌ 誤り | `AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE = policy` (セットアップが停止する: `=` と `policy` がサポートされていないオプションになる) |
 
 ## 2. セットアップ ツール (インストール後) \{#2-setup-tool-after-installation}
 

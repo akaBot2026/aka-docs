@@ -9,6 +9,10 @@ displayed_sidebar: studioSidebar
 
 # Install akaBot Platform from the Command Line
 
+## Prerequisites
+
+- **akaBot Platform installer version 3.3.0.0 or later.** Installing from the command line is supported from version **3.3.0.0**. Earlier versions do not support it.
+
 This guide shows how to install **akaBot Platform** by typing **one command**. The same command also adds the akaBot browser extension to **Microsoft Edge** and **Google Chrome**, in the mode you choose.
 
 You do not need to be an expert. Follow the 4 steps below one by one.
@@ -16,8 +20,7 @@ You do not need to be an expert. Follow the 4 steps below one by one.
 ## Before you start
 
 - **Save your work in Edge and Chrome.** The installer closes them automatically.
-- **Download the installer.** It is usually in your **Downloads** folder. The file name looks like `akaBotPlatform-3.3.0.0-x64.exe` (the numbers can be different).
-- You need **administrator rights** on the computer. If you do not have them, ask your IT team.
+- **Download the installer.** It is usually in your **Downloads** folder. The file name looks like `AkabotPlatform-3.3.0.0-x64.exe` (the numbers can be different).- You need **administrator rights** on the computer. If you do not have them, ask your IT team.
 
 ## Step 1. Open the Command Prompt as administrator
 
@@ -40,7 +43,7 @@ cd /d "%USERPROFILE%\Downloads"
 Then check that the installer is there. Copy, paste, and press **Enter**:
 
 ```bat
-dir akaBot*.exe
+dir Akabot*.exe
 ```
 
 You should see the installer file name in the list (orange box). Remember this exact name for Step 3.
@@ -59,15 +62,16 @@ Copy the command below, paste it into the black window, and press **Enter**.
 **This is the recommended command:**
 
 ```bat
-akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
+AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
 ```
 
-> **Important:** If your file has a different name (for example `akaBotPlatform-3.4.0.0-x64.exe`), change the file name in the command to match the name you saw in Step 2.
+> **Important:** If your file has a different name (for example `AkabotPlatform-3.4.0.0-x64.exe`), change the file name in the command to match the name you saw in Step 2.
 
 What this command does:
 
 - Installs akaBot **without showing any window** (`/VERYSILENT`).
 - Adds the akaBot extension to **Edge and Chrome for every user** of this computer (`/EXTMODE=policy`). The extension is **always on**, and users cannot turn it off or remove it.
+- Registers the akaBot **Remote Desktop and Citrix extensions** (`/REMOTEEXT=rdp,citrix`), so robots can automate applications inside Remote Desktop and Citrix sessions. The Citrix extension is skipped automatically if Citrix Workspace app is not installed. See [Remote Desktop and Citrix extensions](#remote-desktop-and-citrix-extensions-remoteext).
 - **Closes Edge and Chrome automatically.**
 - Shows **no message boxes** (`/SUPPRESSMSGBOXES`). If something goes wrong, the error is written to the log files (see the next point).
 - Does **not restart** the computer (`/NORESTART`).
@@ -104,16 +108,16 @@ The recommended command is **D**. Use another one only if you need it.
 
 | | Command | Extension mode | Questions shown |
 |---|---|---|---|
-| **A** | `akaBotPlatform-3.3.0.0-x64.exe` | User mode | "Install the extension?" and "Close the browsers?" |
-| **B** | `akaBotPlatform-3.3.0.0-x64.exe /VERYSILENT` | User mode | None. Browsers are closed automatically. |
-| **C** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy` | Policy mode | Only "Close the browsers?" |
-| **D** ⭐ | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | Policy mode | None. Browsers are closed automatically. No restart. The log is written to `C:\Windows\Temp\akabot-setup.log`. **(Recommended)** |
-| **E** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=user` | User mode | Only "Close the browsers?" |
-| **F** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy,chrome-user` | Edge: policy mode<br/>Chrome: user mode | Only "Close the browsers?" |
-| **G** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=none` | No extension | None about the extension |
-| **H** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline` | Policy offline (no store download) | Only "Close the browsers?" |
-| **I** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline /VERYSILENT` | Policy offline (no store download) | None. Browsers are closed automatically. |
-| **J** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=chrome-policy-offline,edge-user` | Chrome: policy offline<br/>Edge: user mode | Only "Close the browsers?" |
+| **A** | `AkabotPlatform-3.3.0.0-x64.exe` | User mode | "Install the extension?" and "Close the browsers?" |
+| **B** | `AkabotPlatform-3.3.0.0-x64.exe /VERYSILENT` | User mode | None. Browsers are closed automatically. |
+| **C** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy` | Policy mode | Only "Close the browsers?" |
+| **D** ⭐ | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | Policy mode | None. Browsers are closed automatically. Remote Desktop and Citrix extensions are registered. No restart. The log is written to `C:\Windows\Temp\akabot-setup.log`. **(Recommended)** |
+| **E** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=user` | User mode | Only "Close the browsers?" |
+| **F** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy,chrome-user` | Edge: policy mode<br/>Chrome: user mode | Only "Close the browsers?" |
+| **G** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=none` | No extension | None about the extension |
+| **H** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline` | Policy offline (no store download) | Only "Close the browsers?" |
+| **I** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline /VERYSILENT` | Policy offline (no store download) | None. Browsers are closed automatically. |
+| **J** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=chrome-policy-offline,edge-user` | Chrome: policy offline<br/>Edge: user mode | Only "Close the browsers?" |
 
 > **Note:** With **G** (no extension), robots cannot automate websites in Edge or Chrome. Use it only if you do not automate browsers.
 
@@ -143,7 +147,7 @@ To use a different mode for each browser, write one Edge value and one Chrome va
 - Separate several values with a **comma** only (not `;`): `/EXTMODE=edge-policy,chrome-user`, `/REMOTEEXT=rdp,citrix`.
 
 > **Tip:** To see every option the installer accepts, run it with `/HELP`:
-> `akaBotPlatform-3.3.0.0-x64.exe /HELP`
+> `AkabotPlatform-3.3.0.0-x64.exe /HELP`
 > A window lists the standard options, and at the end the akaBot options (`/EXTMODE`, `/REMOTEEXT`) with their values. Nothing is installed.
 
 The installer checks the whole command **before** it installs anything. If an option name is misspelled (for example `/VERYSLIENT`), a value is not in the list (for example `/EXTMODE=polcy`), a value is missing (`/EXTMODE` alone), or there is a space where there should not be one, the installer **stops**:
@@ -166,19 +170,19 @@ The installer checks the whole command **before** it installs anything. If an op
 > **For scripts:** to wait for the installer and get its exit code (`0` = installed, `1` = wrong command or setup could not start), use `start /wait`:
 >
 > ```bat
-> start "" /wait akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
+> start "" /wait AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
 > echo %ERRORLEVEL%
 > ```
 
 | | Example | What the installer says |
 |---|---|---|
-| ✅ Correct | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | Installs |
-| ❌ Wrong | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=polcy` | `Invalid value for /EXTMODE: "polcy".` |
-| ❌ Wrong | `akaBotPlatform-3.3.0.0-x64.exe /VERYSLIENT` | `Unknown option: /VERYSLIENT. Check the spelling.` |
-| ❌ Wrong | `akaBotPlatform-3.3.0.0-x64.exe -VERYSILENT` | `Options start with "/", not "-": write /VERYSILENT instead of -VERYSILENT.` |
-| ❌ Wrong | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE = policy` | `/EXTMODE has no value. Write it as /EXTMODE=<value>, without spaces around "=".` |
-| ❌ Wrong | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy, chrome-user` | Command Prompt: `Invalid value for /EXTMODE: "edge-policy,".`<br/>PowerShell: `Unknown command-line argument: "chrome-user".` |
-| ❌ Wrong | `akaBotPlatform-3.3.0.0-x64.exe /VERYSILENT=yes` | `/VERYSILENT does not take a value. Write it without "=".` |
+| ✅ Correct | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | Installs |
+| ❌ Wrong | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=polcy` | `Invalid value for /EXTMODE: "polcy".` |
+| ❌ Wrong | `AkabotPlatform-3.3.0.0-x64.exe /VERYSLIENT` | `Unknown option: /VERYSLIENT. Check the spelling.` |
+| ❌ Wrong | `AkabotPlatform-3.3.0.0-x64.exe -VERYSILENT` | `Options start with "/", not "-": write /VERYSILENT instead of -VERYSILENT.` |
+| ❌ Wrong | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE = policy` | `/EXTMODE has no value. Write it as /EXTMODE=<value>, without spaces around "=".` |
+| ❌ Wrong | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy, chrome-user` | Command Prompt: `Invalid value for /EXTMODE: "edge-policy,".`<br/>PowerShell: `Unknown command-line argument: "chrome-user".` |
+| ❌ Wrong | `AkabotPlatform-3.3.0.0-x64.exe /VERYSILENT=yes` | `/VERYSILENT does not take a value. Write it without "=".` |
 
 ## Remote Desktop and Citrix extensions (/REMOTEEXT)
 
@@ -198,7 +202,7 @@ The remote machine (the Remote Desktop host or Citrix VDA) needs **akaBot Remote
 Example:
 
 ```bat
-akaBotPlatform-3.3.0.0-x64.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /REMOTEEXT=rdp,citrix /LOG="C:\Windows\Temp\akabot-setup.log"
+AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
 ```
 
 You can also register or remove these extensions later from **Studio > Options > Extensions**, or with [akaBot Commander](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions) (`install-rdp`, `install-citrix`).
