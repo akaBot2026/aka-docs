@@ -9,6 +9,10 @@ displayed_sidebar: studioSidebar
 
 # コマンド ラインから akaBot Platform をインストールする
 
+## 前提条件 \{#prerequisites}
+
+- **akaBot Platform インストーラーのバージョン 3.3.0.0 以降。** コマンド ラインからのインストールは、バージョン **3.3.0.0** 以降でサポートされています。それより前のバージョンではサポートされていません。
+
 このガイドでは、**コマンドを 1 つ入力するだけ**で **akaBot Platform** をインストールする方法を説明します。同じコマンドで、akaBot ブラウザー拡張機能も **Microsoft Edge** と **Google Chrome** に、選んだモードで追加されます。
 
 専門知識は必要ありません。次の 4 つの手順を 1 つずつ進めてください。
@@ -16,8 +20,7 @@ displayed_sidebar: studioSidebar
 ## 始める前に \{#before-you-start}
 
 - **Edge と Chrome の作業を保存してください。** インストーラーはこれらを自動的に閉じます。
-- **インストーラーをダウンロードしてください。** 通常は **ダウンロード** フォルダーにあります。ファイル名は `akaBotPlatform-3.3.0.0-x64.exe` のような形です (数字は異なる場合があります)。
-- コンピューターの **管理者権限** が必要です。権限がない場合は、IT 部門に依頼してください。
+- **インストーラーをダウンロードしてください。** 通常は **ダウンロード** フォルダーにあります。ファイル名は `AkabotPlatform-3.3.0.0-x64.exe` のような形です (数字は異なる場合があります)。- コンピューターの **管理者権限** が必要です。権限がない場合は、IT 部門に依頼してください。
 
 ## 手順 1. コマンド プロンプトを管理者として開く \{#step-1-open-the-command-prompt-as-administrator}
 
@@ -40,7 +43,7 @@ cd /d "%USERPROFILE%\Downloads"
 次に、インストーラーがあることを確認します。コピーして貼り付け、**Enter** キーを押します。
 
 ```bat
-dir akaBot*.exe
+dir Akabot*.exe
 ```
 
 一覧にインストーラーのファイル名が表示されます (オレンジ色の枠)。手順 3 で使うので、正確な名前を覚えておいてください。
@@ -59,15 +62,16 @@ dir akaBot*.exe
 **推奨コマンド:**
 
 ```bat
-akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
+AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
 ```
 
-> **重要:** ファイル名が異なる場合 (たとえば `akaBotPlatform-3.4.0.0-x64.exe`) は、コマンド内のファイル名を手順 2 で確認した名前に合わせて変更してください。
+> **重要:** ファイル名が異なる場合 (たとえば `AkabotPlatform-3.4.0.0-x64.exe`) は、コマンド内のファイル名を手順 2 で確認した名前に合わせて変更してください。
 
 このコマンドで行われること:
 
 - **ウィンドウを表示せずに** akaBot をインストールします (`/VERYSILENT`)。
 - このコンピューターの **すべてのユーザーの Edge と Chrome** に akaBot 拡張機能を追加します (`/EXTMODE=policy`)。拡張機能は **常に有効** で、ユーザーは無効にしたり削除したりできません。
+- akaBot の **リモート デスクトップ拡張機能と Citrix 拡張機能** を登録します (`/REMOTEEXT=rdp,citrix`)。これにより、ロボットがリモート デスクトップや Citrix のセッション内のアプリケーションを自動化できます。Citrix Workspace アプリがインストールされていない場合、Citrix 拡張機能は自動的にスキップされます。[リモート デスクトップと Citrix の拡張機能](#remote-desktop-and-citrix-extensions-remoteext) を参照してください。
 - **Edge と Chrome を自動的に閉じます。**
 - **メッセージ ボックスを表示しません** (`/SUPPRESSMSGBOXES`)。問題が発生した場合、エラーはログ ファイルに書き込まれます (次の項目を参照)。
 - コンピューターを **再起動しません** (`/NORESTART`)。
@@ -104,16 +108,16 @@ akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NO
 
 | | コマンド | 拡張機能のモード | 表示される質問 |
 |---|---|---|---|
-| **A** | `akaBotPlatform-3.3.0.0-x64.exe` | User モード | 「拡張機能をインストールしますか?」と「ブラウザーを閉じますか?」 |
-| **B** | `akaBotPlatform-3.3.0.0-x64.exe /VERYSILENT` | User モード | なし。ブラウザーは自動的に閉じられます。 |
-| **C** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy` | Policy モード | 「ブラウザーを閉じますか?」のみ |
-| **D** ⭐ | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | Policy モード | なし。ブラウザーは自動的に閉じられます。再起動しません。ログは `C:\Windows\Temp\akabot-setup.log` に書き込まれます。**(推奨)** |
-| **E** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=user` | User モード | 「ブラウザーを閉じますか?」のみ |
-| **F** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy,chrome-user` | Edge: Policy モード<br/>Chrome: User モード | 「ブラウザーを閉じますか?」のみ |
-| **G** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=none` | 拡張機能なし | 拡張機能に関する質問なし |
-| **H** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline` | ポリシー (オフライン) (ストアからダウンロードしない) | 「ブラウザーを閉じますか?」のみ |
-| **I** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline /VERYSILENT` | ポリシー (オフライン) (ストアからダウンロードしない) | なし。ブラウザーは自動的に閉じられます。 |
-| **J** | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=chrome-policy-offline,edge-user` | Chrome: ポリシー (オフライン)<br/>Edge: User モード | 「ブラウザーを閉じますか?」のみ |
+| **A** | `AkabotPlatform-3.3.0.0-x64.exe` | User モード | 「拡張機能をインストールしますか?」と「ブラウザーを閉じますか?」 |
+| **B** | `AkabotPlatform-3.3.0.0-x64.exe /VERYSILENT` | User モード | なし。ブラウザーは自動的に閉じられます。 |
+| **C** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy` | Policy モード | 「ブラウザーを閉じますか?」のみ |
+| **D** ⭐ | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | Policy モード | なし。ブラウザーは自動的に閉じられます。リモート デスクトップ拡張機能と Citrix 拡張機能が登録されます。再起動しません。ログは `C:\Windows\Temp\akabot-setup.log` に書き込まれます。**(推奨)** |
+| **E** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=user` | User モード | 「ブラウザーを閉じますか?」のみ |
+| **F** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy,chrome-user` | Edge: Policy モード<br/>Chrome: User モード | 「ブラウザーを閉じますか?」のみ |
+| **G** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=none` | 拡張機能なし | 拡張機能に関する質問なし |
+| **H** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline` | ポリシー (オフライン) (ストアからダウンロードしない) | 「ブラウザーを閉じますか?」のみ |
+| **I** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy-offline /VERYSILENT` | ポリシー (オフライン) (ストアからダウンロードしない) | なし。ブラウザーは自動的に閉じられます。 |
+| **J** | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=chrome-policy-offline,edge-user` | Chrome: ポリシー (オフライン)<br/>Edge: User モード | 「ブラウザーを閉じますか?」のみ |
 
 > **注:** **G** (拡張機能なし) では、ロボットは Edge や Chrome の Web サイトを自動化できません。ブラウザーを自動化しない場合にだけ使用してください。
 
@@ -143,7 +147,7 @@ akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NO
 - 複数の値は **カンマ** だけで区切ります (`;` は使えません): `/EXTMODE=edge-policy,chrome-user`、`/REMOTEEXT=rdp,citrix`
 
 > **ヒント:** インストーラーで使用できるすべてのオプションを確認するには、`/HELP` を付けて実行します。
-> `akaBotPlatform-3.3.0.0-x64.exe /HELP`
+> `AkabotPlatform-3.3.0.0-x64.exe /HELP`
 > ウィンドウに標準のオプションが表示され、最後に akaBot のオプション (`/EXTMODE`、`/REMOTEEXT`) とその値が表示されます。何もインストールされません。
 
 インストーラーは、何かをインストールする **前に** コマンド全体を確認します。オプション名のスペルが間違っている (たとえば `/VERYSLIENT`)、値が一覧にない (たとえば `/EXTMODE=polcy`)、値がない (`/EXTMODE` だけ)、または入れてはいけない場所にスペースがある場合、インストーラーは **停止します**:
@@ -168,19 +172,19 @@ akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NO
 > **スクリプトの場合:** インストーラーの終了を待って終了コード (`0` = インストール完了、`1` = コマンドの誤り、またはセットアップを開始できなかった) を取得するには、`start /wait` を使用します。
 >
 > ```bat
-> start "" /wait akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
+> start "" /wait AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
 > echo %ERRORLEVEL%
 > ```
 
 | | 例 | インストーラーのメッセージ (日本語の Windows) |
 |---|---|---|
-| ✅ 正しい | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | インストールされます |
-| ❌ 誤り | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=polcy` | `/EXTMODE の値が正しくありません: "polcy"。` |
-| ❌ 誤り | `akaBotPlatform-3.3.0.0-x64.exe /VERYSLIENT` | `不明なオプションです: /VERYSLIENT。スペルを確認してください。` |
-| ❌ 誤り | `akaBotPlatform-3.3.0.0-x64.exe -VERYSILENT` | `オプションは "-" ではなく "/" で始めます。-VERYSILENT ではなく /VERYSILENT と指定してください。` |
-| ❌ 誤り | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE = policy` | `/EXTMODE に値がありません。/EXTMODE=<値> の形式で、"=" の前後にスペースを入れずに指定してください。` |
-| ❌ 誤り | `akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy, chrome-user` | コマンド プロンプト: `/EXTMODE の値が正しくありません: "edge-policy,"。`<br/>PowerShell: `不明なコマンドライン引数です: "chrome-user"。` |
-| ❌ 誤り | `akaBotPlatform-3.3.0.0-x64.exe /VERYSILENT=yes` | `/VERYSILENT には値を指定できません。"=" を付けずに指定してください。` |
+| ✅ 正しい | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"` | インストールされます |
+| ❌ 誤り | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=polcy` | `/EXTMODE の値が正しくありません: "polcy"。` |
+| ❌ 誤り | `AkabotPlatform-3.3.0.0-x64.exe /VERYSLIENT` | `不明なオプションです: /VERYSLIENT。スペルを確認してください。` |
+| ❌ 誤り | `AkabotPlatform-3.3.0.0-x64.exe -VERYSILENT` | `オプションは "-" ではなく "/" で始めます。-VERYSILENT ではなく /VERYSILENT と指定してください。` |
+| ❌ 誤り | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE = policy` | `/EXTMODE に値がありません。/EXTMODE=<値> の形式で、"=" の前後にスペースを入れずに指定してください。` |
+| ❌ 誤り | `AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=edge-policy, chrome-user` | コマンド プロンプト: `/EXTMODE の値が正しくありません: "edge-policy,"。`<br/>PowerShell: `不明なコマンドライン引数です: "chrome-user"。` |
+| ❌ 誤り | `AkabotPlatform-3.3.0.0-x64.exe /VERYSILENT=yes` | `/VERYSILENT には値を指定できません。"=" を付けずに指定してください。` |
 
 ## リモート デスクトップと Citrix の拡張機能 (/REMOTEEXT) \{#remote-desktop-and-citrix-extensions-remoteext}
 
@@ -200,7 +204,7 @@ akaBotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NO
 例:
 
 ```bat
-akaBotPlatform-3.3.0.0-x64.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /REMOTEEXT=rdp,citrix /LOG="C:\Windows\Temp\akabot-setup.log"
+AkabotPlatform-3.3.0.0-x64.exe /EXTMODE=policy /REMOTEEXT=rdp,citrix /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-setup.log"
 ```
 
 これらの拡張機能は、後から **Studio > オプション > 拡張機能** または [akaBot Commander](../user-guide/akabot-commander.md) (`install-rdp`、`install-citrix`) で登録・削除することもできます。

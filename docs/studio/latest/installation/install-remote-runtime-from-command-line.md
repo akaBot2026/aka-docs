@@ -9,11 +9,15 @@ displayed_sidebar: studioSidebar
 
 # Install akaBot Remote Runtime from the Command Line
 
+## Prerequisites
+
+- **akaBot Remote Runtime installer version 3.3.0.0 or later.** Installing from the command line is supported from version **3.3.0.0**. Earlier versions do not support it.
+
 akaBot needs two parts to automate applications inside a Remote Desktop or Citrix session:
 
 | Part | Where it is installed | Installed by |
 |---|---|---|
-| **Remote Runtime** (server and browser extensions used inside the session) | The **remote machine**: the Remote Desktop host or the Citrix VDA | `akaBotRemoteRuntime-<version>-x64.exe` (this page) |
+| **Remote Runtime** (server and browser extensions used inside the session) | The **remote machine**: the Remote Desktop host or the Citrix VDA | `AkabotRemoteRuntime-<version>-x64.exe` (this page) |
 | **Remote Desktop / Citrix extension** (client DLL) | The machine that **opens** the session, where Studio or Robot runs | The Studio installer. See [Remote Desktop and Citrix extensions](./install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) and [akaBot Commander](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions). |
 
 The Remote Runtime installer does **not** install the Remote Desktop or Citrix client DLL.
@@ -23,8 +27,7 @@ Follow the 4 steps below on the **remote machine** (the Remote Desktop host or t
 ## Before you start
 
 - **Sign in to the remote machine** (the Remote Desktop host or the Citrix VDA) with an account that has **administrator rights**. If you do not have them, ask your IT team.
-- **Copy the installer to the remote machine.** It is usually in your **Downloads** folder. The file name looks like `akaBotRemoteRuntime-3.3.0.0-x64.exe` (the numbers can be different).
-
+- **Copy the installer to the remote machine.** It is usually in your **Downloads** folder. The file name looks like `AkabotRemoteRuntime-3.3.0.0-x64.exe` (the numbers can be different).
 ## Step 1. Open the Command Prompt as administrator
 
 1. Click the **Start** button (Windows logo) and type `cmd` (box **1** in the picture).
@@ -46,7 +49,7 @@ cd /d "%USERPROFILE%\Downloads"
 Then check that the installer is there. Copy, paste, and press **Enter**:
 
 ```bat
-dir akaBotRemoteRuntime*.exe
+dir AkabotRemoteRuntime*.exe
 ```
 
 You should see the installer file name in the list (orange box). Remember this exact name for Step 3.
@@ -65,10 +68,10 @@ Copy the command below, paste it into the black window, and press **Enter**.
 **This is the recommended command:**
 
 ```bat
-akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
+AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
 ```
 
-> **Important:** If your file has a different name (for example `akaBotRemoteRuntime-3.4.0.0-x64.exe`), change the file name in the command to match the name you saw in Step 2.
+> **Important:** If your file has a different name (for example `AkabotRemoteRuntime-3.4.0.0-x64.exe`), change the file name in the command to match the name you saw in Step 2.
 
 What this command does:
 
@@ -90,7 +93,7 @@ After you press **Enter**, nothing appears on the screen. This is normal. **Wait
 > **For scripts:** to wait for the installer and get its exit code, use `start /wait` and read `%ERRORLEVEL%` on the **next** line:
 >
 > ```bat
-> start "" /wait akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
+> start "" /wait AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
 > echo %ERRORLEVEL%
 > ```
 >
@@ -163,7 +166,7 @@ For what each mode writes, see [Browser Group Policies](../user-guide/browser-gr
 In an elevated PowerShell window:
 
 ```powershell
-.\akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
+.\AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
 ```
 
 This installs Remote Runtime without a wizard, registers the Chrome and Edge extensions in policy mode for every user, does not restart the computer, and writes the log to `C:\Windows\Temp\akabot-rr-setup.log`. It is the same command as in [Step 3](#step-3-copy-and-run-the-install-command).
@@ -205,16 +208,16 @@ What the installer does with a mistake:
 | Wrong value after `/EXTMODE=` | `/EXTMODE=polcy`, `/EXTMODE=policy-offline` | Setup installs Remote Runtime but registers **no** extension for that browser, without a message. Check the spelling. Write `policyoffline` without a hyphen. |
 | A browser extension or the sign-in task cannot be registered | `/EXTMODE=policyoffline` on a machine that is not domain-joined | Setup finishes, but ends with exit code `10`. The reason is written to the log and shown in a message box (not with `/SUPPRESSMSGBOXES`). |
 
-For example, `akaBotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT /EXTMODE=policy /LOG="C:\Windows\Temp\akabot-rr-setup.log"` (without `/SUPPRESSMSGBOXES`) shows this message and installs nothing. With `/SUPPRESSMSGBOXES`, the same text is only in the log file.
+For example, `AkabotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT /EXTMODE=policy /LOG="C:\Windows\Temp\akabot-rr-setup.log"` (without `/SUPPRESSMSGBOXES`) shows this message and installs nothing. With `/SUPPRESSMSGBOXES`, the same text is only in the log file.
 
 ![Unsupported option: the Remote Runtime installer stops and names the wrong option](/static/img/installer-rr-wrong-option-message.png)
 
 | | Example |
 |---|---|
-| ✅ Correct | `akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"` |
-| ❌ Wrong | `akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=polcy` (no extension is registered) |
-| ❌ Wrong | `akaBotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT` (setup stops: unsupported option) |
-| ❌ Wrong | `akaBotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE = policy` (setup stops: `=` and `policy` are unsupported options) |
+| ✅ Correct | `AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"` |
+| ❌ Wrong | `AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=polcy` (no extension is registered) |
+| ❌ Wrong | `AkabotRemoteRuntime-3.3.0.0-x64.exe /VERYSLIENT` (setup stops: unsupported option) |
+| ❌ Wrong | `AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE = policy` (setup stops: `=` and `policy` are unsupported options) |
 
 ## 2. Setup tool (after installation)
 
