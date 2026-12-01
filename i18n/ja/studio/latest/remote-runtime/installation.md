@@ -1,13 +1,13 @@
 ---
-id: how-to-install-akabot-remote-desktop-and-citrix-extensions
-title: "Akabot リモート デスクトップ拡張機能と Citrix 拡張機能をインストールする方法"
-sidebar_label: "リモート デスクトップと Citrix の拡張機能をインストールする方法"
+id: installation
+title: "インストール"
+sidebar_label: "インストール"
 sidebar_position: 13
-description: "リモート側のコンピューターに akaBot Remote Runtime を、Studio または Robot のコンピューターにリモート デスクトップ拡張機能または Citrix 拡張機能をインストールし、リモート デスクトップや Citrix のセッション内のアプリケーションを Akabot で自動化できるようにします。"
+description: "リモート側のコンピューターに Akabot Remote Runtime を、Studio または Robot のコンピューターにリモート デスクトップ拡張機能または Citrix 拡張機能をインストールし、リモート デスクトップや Citrix のセッション内のアプリケーションを Akabot で自動化できるようにします。"
 displayed_sidebar: studioSidebar
 ---
 
-# Akabot リモート デスクトップ拡張機能と Citrix 拡張機能のインストール方法
+# インストール
 
 ## 1. はじめに \{#1-introduction}
 アプリケーションが **リモート デスクトップ (RDP)** または **Citrix** のセッション内で動作している場合、Akabot Studio と Robot にはセッションの画像しか見えません。そのアプリケーションの要素を検出して操作する (画面上で指定、クリック、文字を入力、テキストを取得など) には、セッションを通じて互いに通信する次の 2 つが必要です。
@@ -15,7 +15,7 @@ displayed_sidebar: studioSidebar
 | 構成要素 | インストール先 | インストール方法 |
 |---|---|---|
 | **リモート デスクトップ拡張機能** または **Citrix 拡張機能** (クライアント) | **ローカルのコンピューター**: セッションを **開く** 側のコンピューター (Akabot Studio または Robot が動作するコンピューター) | Akabot Studio の **オプション / 拡張機能** ([セクション 3](#3-install-the-remote-desktop-extension) と [セクション 4](#4-install-the-citrix-extension) を参照) |
-| **akaBot Remote Runtime** (サーバー) | **リモート側のコンピューター**: リモート デスクトップ ホストまたは Citrix VDA (Virtual Delivery Agent) | インストーラー `AkabotRemoteRuntime-<バージョン>-x64.exe` ([セクション 5](#5-install-akabot-remote-runtime-on-the-remote-machine) を参照) |
+| **Akabot Remote Runtime** (サーバー) | **リモート側のコンピューター**: リモート デスクトップ ホストまたは Citrix VDA (Virtual Delivery Agent) | インストーラー `AkabotRemoteRuntime-<バージョン>-x64.exe` ([セクション 5](#5-install-akabot-remote-runtime-on-the-remote-machine) を参照) |
 
 両方が必要です。Studio のインストーラーは Remote Runtime をインストールせず、Remote Runtime のインストーラーはリモート デスクトップ拡張機能や Citrix 拡張機能をインストールしません。
 
@@ -38,7 +38,7 @@ displayed_sidebar: studioSidebar
 |---|---|---|
 | 1. ローカルのコンピューターにクライアント拡張機能をインストールする | [セクション 3](#3-install-the-remote-desktop-extension) | [セクション 4](#4-install-the-citrix-extension) |
 | 2. リモート側のコンピューターに Remote Runtime をインストールする | [セクション 5](#5-install-akabot-remote-runtime-on-the-remote-machine) | [セクション 5](#5-install-akabot-remote-runtime-on-the-remote-machine) |
-| 3. akaBot 仮想チャネルを許可する | — | [セクション 6](#6-citrix-allow-the-akabot-virtual-channel) |
+| 3. Akabot 仮想チャネルを許可する | — | [セクション 6](#6-citrix-allow-the-akabot-virtual-channel) |
 | 4. セッションを開き直して確認する | [セクション 7](#7-check-the-installation) | [セクション 7](#7-check-the-installation) |
 
 ## 3. リモート デスクトップ拡張機能をインストールする \{#3-install-the-remote-desktop-extension}
@@ -87,7 +87,7 @@ Citrix Workspace アプリがインストールされている **ローカルの
 
 > **注:** 拡張機能は **コンピューター全体** に、Citrix Workspace アプリの構成としてインストールされます。コンピューターのすべての Windows ユーザーが使用できます。
 
-## 5. リモート側のコンピューターに akaBot Remote Runtime をインストールする \{#5-install-akabot-remote-runtime-on-the-remote-machine}
+## 5. リモート側のコンピューターに Akabot Remote Runtime をインストールする \{#5-install-akabot-remote-runtime-on-the-remote-machine}
 **リモート デスクトップ ホスト** または **Citrix VDA** で行います。複数の VDA がある Citrix 環境 (またはマスター イメージから作成したマシン カタログ) では、すべての VDA、またはマスター イメージに Remote Runtime をインストールしてください。
 
 ### 5.1 セットアップ ウィザードでインストールする \{#51-install-with-the-setup-wizard}
@@ -98,8 +98,8 @@ Citrix Workspace アプリがインストールされている **ローカルの
 
    | コンポーネント | 意味 |
    |---|---|
-   | **akaBot Remote Runtime Core Server** | 常にインストールされます。 |
-   | **Chrome extension** | セッション **内** の Chrome 用の akaBot 拡張機能。リモート側のコンピューターの Chrome で Web ページを自動化するのに必要です。 |
+   | **Akabot Remote Runtime Core Server** | 常にインストールされます。 |
+   | **Chrome extension** | セッション **内** の Chrome 用の Akabot 拡張機能。リモート側のコンピューターの Chrome で Web ページを自動化するのに必要です。 |
    | **Edge extension** | Microsoft Edge 用の同じ拡張機能。 |
 
    **Full installation** はすべてのコンポーネントを選択します。**Compact installation** はサーバーだけをインストールします。ここで選択したブラウザー拡張機能は **User** モードで、各 Windows ユーザーの初回サインイン時にインストールされます。
@@ -114,9 +114,9 @@ Citrix Workspace アプリがインストールされている **ローカルの
 AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Windows\Temp\akabot-rr-setup.log"
 ```
 
-すべてのオプションについては、[コマンド ラインから akaBot Remote Runtime をインストールする](./install-remote-runtime-from-command-line.md) を参照してください。
+すべてのオプションについては、[コマンド ラインから Akabot Remote Runtime をインストールする](./install-from-command-line.md) を参照してください。
 
-## 6. Citrix: akaBot 仮想チャネルを許可する \{#6-citrix-allow-the-akabot-virtual-channel}
+## 6. Citrix: Akabot 仮想チャネルを許可する \{#6-citrix-allow-the-akabot-virtual-channel}
 リモート デスクトップの場合、このセクションは省略してください。
 
 Citrix Virtual Apps and Desktops 7 2109 以降、カスタム仮想チャネルは既定ですべてブロックされます。Remote Runtime が Citrix セッションで動作するのは、Citrix ポリシー **[仮想チャネル許可リスト](https://docs.citrix.com/ja-jp/citrix-virtual-apps-desktops/current-release/policies/reference/ica-policy-settings/virtual-channel-allow-list-policy-settings.html)** に次のエントリが含まれている場合だけです。
@@ -129,7 +129,7 @@ AKABOT,C:\Program Files\FPT Software\akaBot Remote Runtime\AkaBot.RemoteRuntime.
 - インストーラーは、VDA 自体に保存されている許可リストにこのエントリを追加します。会社が Citrix ポリシー (Citrix Studio またはグループ ポリシー) で許可リストを管理している場合、次回のポリシー更新でそのリストが置き換えられ、エントリが削除されます。エントリを維持するには、**Citrix 管理者に依頼して Citrix ポリシーにエントリを追加してください**。
 - 許可リストを変更したら、Citrix VDA を再起動してください。
 
-詳しくは、[Citrix: akaBot 仮想チャネルを許可する](./install-remote-runtime-from-command-line.md#14-citrix-allow-the-akabot-virtual-channel) を参照してください。
+詳しくは、[Citrix: Akabot 仮想チャネルを許可する](./install-from-command-line.md#14-citrix-allow-the-akabot-virtual-channel) を参照してください。
 
 ## 7. インストールを確認する \{#7-check-the-installation}
 
@@ -157,9 +157,9 @@ AKABOT,C:\Program Files\FPT Software\akaBot Remote Runtime\AkaBot.RemoteRuntime.
   ![リモート デスクトップ拡張機能のアンインストールの確認](/static/img/studio-rdp-extension-confirm-uninstall.png)
 
 - **Citrix 拡張機能:** **オプション / 拡張機能** で、**Citrix Workspace** のカードの **[アンインストール]** をクリックし、**[はい]** をクリックしてから、**ユーザー アカウント制御** で **[はい]** をクリックします。開いているセッションからは、セッションを閉じたときに削除されます。
-- **Remote Runtime:** リモート側のコンピューターで **設定 > アプリ > インストールされているアプリ** を開き、**akaBot Remote Runtime** を探して **[アンインストール]** をクリックします。登録されたブラウザー拡張機能も削除されます。Citrix の許可リストはそのまま残ります。
+- **Remote Runtime:** リモート側のコンピューターで **設定 > アプリ > インストールされているアプリ** を開き、**Akabot Remote Runtime** を探して **[アンインストール]** をクリックします。登録されたブラウザー拡張機能も削除されます。Citrix の許可リストはそのまま残ります。
 
-Akabot Studio を開かずにクライアント拡張機能をインストールまたは削除するには、コマンド ラインを使用します。[akaBot Commander: リモート デスクトップと Citrix の拡張機能](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions) を参照してください。Studio のインストーラーで `/REMOTEEXT=rdp,citrix` を指定してインストールすることもできます ([コマンド ラインから akaBot Platform をインストールする](./install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) を参照)。
+Akabot Studio を開かずにクライアント拡張機能をインストールまたは削除するには、コマンド ラインを使用します。[Akabot Commander: リモート デスクトップと Citrix の拡張機能](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions) を参照してください。Studio のインストーラーで `/REMOTEEXT=rdp,citrix` を指定してインストールすることもできます ([コマンド ラインから Akabot Platform をインストールする](../installation/install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) を参照)。
 
 ## 9. トラブルシューティング \{#9-troubleshooting}
 | 問題 | 原因 | 解決方法 |
@@ -172,7 +172,7 @@ Akabot Studio を開かずにクライアント拡張機能をインストール
 | **[インストール]** または **[アンインストール]** のクリック後に *「操作に失敗しました: ...」* と表示される | 拡張機能を登録または削除できませんでした。*「操作に失敗しました:」* の後のテキストに理由が表示されます。 | Citrix の場合は、**ユーザー アカウント制御** で **[はい]** をクリックしてください (管理者権限が必要です)。Citrix Workspace アプリを終了してから、もう一度試してください。 |
 | 画面上で指定すると、要素ではなくセッションのウィンドウ全体が強調表示される | クライアント拡張機能が読み込まれていないか、セッション内で Remote Runtime が動作していません。 | セッションを閉じてから開き直してください。リモート側のコンピューターに Remote Runtime がインストールされていること、セッション内で **AkaBot.RemoteRuntime.Server.exe** が動作していること (リモート側のコンピューターのタスク マネージャー) を確認してください。 |
 | *"Make sure Akabot Remote Runtime is installed and running"* と表示される | Remote Runtime がインストールされていないか、セッション内で起動していません。 | Remote Runtime をインストールしてください ([セクション 5](#5-install-akabot-remote-runtime-on-the-remote-machine))。インストール済みの場合は、リモート セッションからサインアウトして、もう一度サインインしてください。 |
-| リモート デスクトップでは動作するが、Citrix では動作しない | akaBot 仮想チャネルが Citrix ポリシーでブロックされています。 | **仮想チャネル許可リスト** にエントリを追加し、VDA を再起動してください ([セクション 6](#6-citrix-allow-the-akabot-virtual-channel))。 |
+| リモート デスクトップでは動作するが、Citrix では動作しない | Akabot 仮想チャネルが Citrix ポリシーでブロックされています。 | **仮想チャネル許可リスト** にエントリを追加し、VDA を再起動してください ([セクション 6](#6-citrix-allow-the-akabot-virtual-channel))。 |
 | インストール直後は Citrix で動作したが、後で (翌日など) 動作しなくなった | 会社の Citrix ポリシーが VDA の許可リストを置き換え、akaBot のエントリが削除されました。 | Citrix 管理者に依頼して Citrix ポリシー **仮想チャネル許可リスト** にエントリを追加してもらい、VDA を再起動してください。 |
 | 同じローカルのコンピューターの別の Windows ユーザーがリモート デスクトップを自動化できない | リモート デスクトップ拡張機能はユーザーごとにインストールされます。 | そのユーザーでサインインし、拡張機能をもう一度インストールしてください ([セクション 3](#3-install-the-remote-desktop-extension))。 |
 | セッション内の Web ページを自動化できない | リモート側のコンピューターのブラウザーにブラウザー拡張機能がインストールされていません。 | **Chrome extension** / **Edge extension** コンポーネントを選択して、または `/EXTMODE` を指定して Remote Runtime をインストールしてください ([セクション 5.2](#52-install-from-the-command-line))。その後、セッション内でブラウザーを開き直してください。 |

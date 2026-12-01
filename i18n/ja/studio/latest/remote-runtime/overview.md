@@ -28,7 +28,7 @@ Remote Runtime 3.3 は、Windows UIA および MSAA アプリケーション、I
 ## コンポーネントをインストールする
 
 1. Studio または Agent コンピューターにクライアント拡張機能をインストールします。[コマンド ラインから Akabot Platform をインストールする](../installation/install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext)を参照してください。
-2. 各 Remote Desktop ホストまたは Citrix VDA に Remote Runtime をインストールします。[コマンド ラインから Remote Runtime をインストールする](../installation/install-remote-runtime-from-command-line.md)を参照してください。
+2. 各 Remote Desktop ホストまたは Citrix VDA に Remote Runtime をインストールします。[コマンド ラインから Remote Runtime をインストールする](./install-from-command-line.md)を参照してください。
 3. Citrix 7 2109 以降では、適用される Citrix ポリシーで `AKABOT` 仮想チャネルが許可されていることを確認します。
 4. インストール後に新しいリモート セッションを開き、[Remote Runtime を使用する](./use-remote-runtime.md)に進みます。
 

@@ -28,7 +28,7 @@ Remote Runtime 3.3 supports Windows UIA and MSAA applications, Internet Explorer
 ## Install the components
 
 1. On the Studio or Agent computer, install the client extensions. See [Install Akabot Platform from the command line](../installation/install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext).
-2. On every Remote Desktop host or Citrix VDA, install Remote Runtime. See [Install Remote Runtime from the command line](../installation/install-remote-runtime-from-command-line.md).
+2. On every Remote Desktop host or Citrix VDA, install Remote Runtime. See [Install Remote Runtime from the command line](./install-from-command-line.md).
 3. For Citrix 7 2109 or later, make sure the `AKABOT` virtual channel is allowed by the applicable Citrix policy.
 4. Open a new remote session after installation, then follow [Use Remote Runtime](./use-remote-runtime.md).
 

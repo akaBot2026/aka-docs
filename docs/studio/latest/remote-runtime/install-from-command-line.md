@@ -1,24 +1,24 @@
 ---
-id: install-remote-runtime-from-command-line
-title: Install akaBot Remote Runtime from the Command Line
+id: install-from-command-line
+title: Install Akabot Remote Runtime from the Command Line
 sidebar_label: Install Remote Runtime from Command Line
 sidebar_position: 12
-description: Install akaBot Remote Runtime on a Remote Desktop host or Citrix VDA from the command line, choose how the browser extensions are registered, and use the Remote Runtime setup tool.
+description: Install Akabot Remote Runtime on a Remote Desktop host or Citrix VDA from the command line, choose how the browser extensions are registered, and use the Remote Runtime setup tool.
 displayed_sidebar: studioSidebar
 ---
 
-# Install akaBot Remote Runtime from the Command Line
+# Install Akabot Remote Runtime from the Command Line
 
 ## Prerequisites
 
-- **akaBot Remote Runtime installer version 3.3.0.0 or later.** Installing from the command line is supported from version **3.3.0.0**. Earlier versions do not support it.
+- **Akabot Remote Runtime installer version 3.3.0.0 or later.** Installing from the command line is supported from version **3.3.0.0**. Earlier versions do not support it.
 
-akaBot needs two parts to automate applications inside a Remote Desktop or Citrix session:
+Akabot needs two parts to automate applications inside a Remote Desktop or Citrix session:
 
 | Part | Where it is installed | Installed by |
 |---|---|---|
 | **Remote Runtime** (server and browser extensions used inside the session) | The **remote machine**: the Remote Desktop host or the Citrix VDA | `AkabotRemoteRuntime-<version>-x64.exe` (this page) |
-| **Remote Desktop / Citrix extension** (client DLL) | The machine that **opens** the session, where Studio or Robot runs | The Studio installer. See [Remote Desktop and Citrix extensions](./install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) and [akaBot Commander](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions). |
+| **Remote Desktop / Citrix extension** (client DLL) | The machine that **opens** the session, where Studio or Robot runs | The Studio installer. See [Remote Desktop and Citrix extensions](../installation/install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) and [Akabot Commander](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions). |
 
 The Remote Runtime installer does **not** install the Remote Desktop or Citrix client DLL.
 
@@ -76,17 +76,17 @@ AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXE
 What this command does:
 
 - Installs Remote Runtime **without showing any window** (`/VERYSILENT`).
-- Adds the akaBot extension to **Chrome and Edge for every user** of this machine (`/EXTMODE=policy`). The extension is **always on**, and users cannot turn it off or remove it. The browser downloads it from the Chrome/Edge store, so the machine needs internet access.
+- Adds the Akabot extension to **Chrome and Edge for every user** of this machine (`/EXTMODE=policy`). The extension is **always on**, and users cannot turn it off or remove it. The browser downloads it from the Chrome/Edge store, so the machine needs internet access.
 - Shows **no message boxes** (`/SUPPRESSMSGBOXES`). If something goes wrong, the error is written to the log file.
 - Does **not restart** the machine (`/NORESTART`).
 - Writes the installation log to `C:\Windows\Temp\akabot-rr-setup.log` (`/LOG`). If the installation fails, this file shows why.
-- On a Citrix VDA, also adds the akaBot entry to the Citrix **Virtual channel allow list** on this machine. In a company that manages Citrix policies centrally, ask your Citrix administrator to add it to the Citrix policy too: see [Citrix: allow the akaBot virtual channel](#14-citrix-allow-the-akabot-virtual-channel).
+- On a Citrix VDA, also adds the Akabot entry to the Citrix **Virtual channel allow list** on this machine. In a company that manages Citrix policies centrally, ask your Citrix administrator to add it to the Citrix policy too: see [Citrix: allow the Akabot virtual channel](#14-citrix-allow-the-akabot-virtual-channel).
 
 ![Run the Remote Runtime install command](/static/img/installer-rr-step3-run-command.png)
 
-Unlike the akaBot Platform installer, the Remote Runtime installer does **not** close Edge and Chrome.
+Unlike the Akabot Platform installer, the Remote Runtime installer does **not** close Edge and Chrome.
 
-After you press **Enter**, nothing appears on the screen. This is normal. **Wait about 1 minute**: the black window is ready again at once, but the installation keeps running in the background. It is finished when **akaBot Remote Runtime** appears in **Settings > Apps > Installed apps**.
+After you press **Enter**, nothing appears on the screen. This is normal. **Wait about 1 minute**: the black window is ready again at once, but the installation keeps running in the background. It is finished when **Akabot Remote Runtime** appears in **Settings > Apps > Installed apps**.
 
 > **If an option name is misspelled** (for example `/VERYSLIENT`), the installer stops before it installs anything and writes `Unsupported option: /VERYSLIENT` to the log. Correct the command and run it again. See [Wrong commands](#15-wrong-commands).
 
@@ -119,7 +119,7 @@ After you press **Enter**, nothing appears on the screen. This is normal. **Wait
 
    ![Check the Remote Runtime installation: both checks print "Remote Runtime validation passed."](/static/img/installer-rr-step4-check.png)
 
-3. In a Remote Desktop or Citrix session on this machine, open **Edge** or **Chrome**, go to `edge://extensions` or `chrome://extensions`, and check that **akaBot** is in the list with a small **briefcase icon** next to its switch. The first time, the extension can take **a minute** to appear. If you do not see it, close the browser completely and open it again.
+3. In a Remote Desktop or Citrix session on this machine, open **Edge** or **Chrome**, go to `edge://extensions` or `chrome://extensions`, and check that **Akabot** is in the list with a small **briefcase icon** next to its switch. The first time, the extension can take **a minute** to appear. If you do not see it, close the browser completely and open it again.
 
 ## 1. Installer options
 
@@ -171,7 +171,7 @@ In an elevated PowerShell window:
 
 This installs Remote Runtime without a wizard, registers the Chrome and Edge extensions in policy mode for every user, does not restart the computer, and writes the log to `C:\Windows\Temp\akabot-rr-setup.log`. It is the same command as in [Step 3](#step-3-copy-and-run-the-install-command).
 
-### 1.4 Citrix: allow the akaBot virtual channel
+### 1.4 Citrix: allow the Akabot virtual channel
 
 Since Citrix Virtual Apps and Desktops 7 2109, all custom virtual channels are blocked by default. For Remote Runtime to work in a Citrix session, the **[Virtual channel allow list](https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/current-release/policies/reference/ica-policy-settings/virtual-channel-allow-list-policy-settings.html)** must contain this entry:
 
@@ -185,7 +185,7 @@ AKABOT,C:\Program Files\FPT Software\akaBot Remote Runtime\AkaBot.RemoteRuntime.
 
 **What the installer does.** On a Citrix VDA, the installer adds this entry to the allow list stored on the VDA itself (registry `HKLM\SOFTWARE\WOW6432Node\Policies\Citrix\VCPolicies`, value `VirtualChannelWhiteList`). It does this in both wizard and silent installs. If the allow list is turned off, or already contains the entry, nothing is changed. Uninstalling Remote Runtime leaves the allow list as it is.
 
-**In an enterprise environment, also ask your Citrix administrator.** When your company manages the allow list with a Citrix policy (from Citrix Studio or Group Policy), the next policy refresh replaces the list on the VDA with the list from the policy. The akaBot entry is then removed, for example after a restart or on the next day, and Remote Runtime stops working in Citrix sessions. To keep it, ask your Citrix administrator to add the entry above to the Citrix policy **Virtual channel allow list**.
+**In an enterprise environment, also ask your Citrix administrator.** When your company manages the allow list with a Citrix policy (from Citrix Studio or Group Policy), the next policy refresh replaces the list on the VDA with the list from the policy. The Akabot entry is then removed, for example after a restart or on the next day, and Remote Runtime stops working in Citrix sessions. To keep it, ask your Citrix administrator to add the entry above to the Citrix policy **Virtual channel allow list**.
 
 On a Citrix VDA, the setup wizard shows a reminder about this entry. A silent install (`/SILENT`, `/VERYSILENT`) does not show the reminder: the entry is still added on the VDA, but you still need to send it to your Citrix administrator.
 
@@ -267,6 +267,6 @@ Example: check the Chrome extension registered in policy mode.
 | No extension is registered for a browser | Check the spelling after `/EXTMODE=`. Write `policyoffline` without a hyphen. A value that is not recognized registers no extension for that browser. |
 | *"The browser extensions (...) could not be registered in policyoffline mode"* (setup exit code `10`, setup tool exit code `3`) | You used `policyoffline` on a machine that is not domain-joined or enrolled in MDM. Use `policy` or `user` instead. |
 | You want to check what is registered | Run `extension validate` of the [setup tool](#2-setup-tool-after-installation). It prints the reason for any failure. |
-| Remote Runtime does not work in a Citrix session | Run `runtime validate` to check the allow-list entry, and check that the VDA was restarted after the change. See [Citrix: allow the akaBot virtual channel](#14-citrix-allow-the-akabot-virtual-channel). |
-| Remote Runtime worked in Citrix after installation, but stopped working later (for example the next day) | Your company's Citrix policy replaced the allow list on the VDA and removed the akaBot entry. Ask your Citrix administrator to add the entry to the Citrix policy **Virtual channel allow list**, then restart the VDA. See [Citrix: allow the akaBot virtual channel](#14-citrix-allow-the-akabot-virtual-channel). |
+| Remote Runtime does not work in a Citrix session | Run `runtime validate` to check the allow-list entry, and check that the VDA was restarted after the change. See [Citrix: allow the Akabot virtual channel](#14-citrix-allow-the-akabot-virtual-channel). |
+| Remote Runtime worked in Citrix after installation, but stopped working later (for example the next day) | Your company's Citrix policy replaced the allow list on the VDA and removed the Akabot entry. Ask your Citrix administrator to add the entry to the Citrix policy **Virtual channel allow list**, then restart the VDA. See [Citrix: allow the Akabot virtual channel](#14-citrix-allow-the-akabot-virtual-channel). |
 | A setup tool command fails because of missing rights | `runtime install`, `runtime validate`, and the `machine`, `policy` and `policyoffline` scopes need administrator rights. Run the command in an elevated window. |

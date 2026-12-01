@@ -250,7 +250,7 @@ Commander.exe run-program --path:"C:\Windows\System32\notepad.exe" --arguments:I
 
 ### 7.4 Remote Desktop and Citrix extensions
 
-Registers the akaBot client extensions that Studio and Robot use to automate applications inside a Remote Desktop or Citrix session. Run these commands on the machine that **opens** the session. The remote machine needs akaBot Remote Runtime instead (see [Install akaBot Remote Runtime from the Command Line](../installation/install-remote-runtime-from-command-line.md)).
+Registers the akaBot client extensions that Studio and Robot use to automate applications inside a Remote Desktop or Citrix session. Run these commands on the machine that **opens** the session. The remote machine needs akaBot Remote Runtime instead (see [Install akaBot Remote Runtime from the Command Line](../remote-runtime/install-from-command-line.md)).
 
 The Studio installer can run these commands for you with `/REMOTEEXT=rdp,citrix` (see [Install akaBot Platform from the Command Line](../installation/install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext)).
 

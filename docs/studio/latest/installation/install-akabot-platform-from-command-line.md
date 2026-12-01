@@ -137,7 +137,7 @@ The recommended command is **D**. Use another one only if you need it.
 
 To use a different mode for each browser, write one Edge value and one Chrome value separated by a comma, **without spaces**. For example: `/EXTMODE=edge-policy,chrome-user`.
 
-> **Note:** Write `policy-offline` **with a hyphen** for this installer. The Remote Runtime installer uses a different spelling (`policyoffline`, without a hyphen). See [Install akaBot Remote Runtime from the Command Line](./install-remote-runtime-from-command-line.md#11-extmode-browser-extensions).
+> **Note:** Write `policy-offline` **with a hyphen** for this installer. The Remote Runtime installer uses a different spelling (`policyoffline`, without a hyphen). See [Install akaBot Remote Runtime from the Command Line](../remote-runtime/install-from-command-line.md#11-extmode-browser-extensions).
 
 ### Typing rules
 
@@ -189,9 +189,9 @@ The installer checks the whole command **before** it installs anything. If an op
 
 To automate applications inside a Remote Desktop or Citrix session, the machine that **opens** the session (where Studio or Robot runs) needs the akaBot Remote Desktop or Citrix extension. The Studio installer always copies these extensions. `/REMOTEEXT` also registers them.
 
-The remote machine (the Remote Desktop host or Citrix VDA) needs **akaBot Remote Runtime**, which has its own installer. See [Install akaBot Remote Runtime from the Command Line](./install-remote-runtime-from-command-line.md).
+The remote machine (the Remote Desktop host or Citrix VDA) needs **akaBot Remote Runtime**, which has its own installer. See [Install akaBot Remote Runtime from the Command Line](../remote-runtime/install-from-command-line.md).
 
-> **Citrix:** a Citrix VDA also needs an entry in the **Virtual channel allow list**. The Remote Runtime installer adds it on the VDA, but in a company where Citrix policies are managed centrally, the policy can remove it later. Ask your Citrix administrator to add it to the Citrix policy as well. See [Citrix: allow the akaBot virtual channel](./install-remote-runtime-from-command-line.md#14-citrix-allow-the-akabot-virtual-channel).
+> **Citrix:** a Citrix VDA also needs an entry in the **Virtual channel allow list**. The Remote Runtime installer adds it on the VDA, but in a company where Citrix policies are managed centrally, the policy can remove it later. Ask your Citrix administrator to add it to the Citrix policy as well. See [Citrix: allow the akaBot virtual channel](../remote-runtime/install-from-command-line.md#14-citrix-allow-the-akabot-virtual-channel).
 
 | Option | What it does |
 |---|---|

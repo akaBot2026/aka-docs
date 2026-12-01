@@ -1,24 +1,24 @@
 ---
-id: install-remote-runtime-from-command-line
-title: "コマンド ラインから akaBot Remote Runtime をインストールする"
+id: install-from-command-line
+title: "コマンド ラインから Akabot Remote Runtime をインストールする"
 sidebar_label: "コマンド ラインから Remote Runtime をインストール"
 sidebar_position: 12
-description: "リモート デスクトップ ホストまたは Citrix VDA に、コマンド ラインから akaBot Remote Runtime をインストールし、ブラウザー拡張機能の登録方法を選び、Remote Runtime のセットアップ ツールを使用します。"
+description: "リモート デスクトップ ホストまたは Citrix VDA に、コマンド ラインから Akabot Remote Runtime をインストールし、ブラウザー拡張機能の登録方法を選び、Remote Runtime のセットアップ ツールを使用します。"
 displayed_sidebar: studioSidebar
 ---
 
-# コマンド ラインから akaBot Remote Runtime をインストールする
+# コマンド ラインから Akabot Remote Runtime をインストールする
 
 ## 前提条件 \{#prerequisites}
 
-- **akaBot Remote Runtime インストーラーのバージョン 3.3.0.0 以降。** コマンド ラインからのインストールは、バージョン **3.3.0.0** 以降でサポートされています。それより前のバージョンではサポートされていません。
+- **Akabot Remote Runtime インストーラーのバージョン 3.3.0.0 以降。** コマンド ラインからのインストールは、バージョン **3.3.0.0** 以降でサポートされています。それより前のバージョンではサポートされていません。
 
-リモート デスクトップまたは Citrix のセッション内のアプリケーションを akaBot で自動化するには、次の 2 つが必要です。
+リモート デスクトップまたは Citrix のセッション内のアプリケーションを Akabot で自動化するには、次の 2 つが必要です。
 
 | 構成要素 | インストール先 | インストール方法 |
 |---|---|---|
 | **Remote Runtime** (セッション内で使用するサーバーとブラウザー拡張機能) | **リモート側のコンピューター**: リモート デスクトップ ホストまたは Citrix VDA | `AkabotRemoteRuntime-<バージョン>-x64.exe` (このページ) |
-| **リモート デスクトップ / Citrix 拡張機能** (クライアント DLL) | セッションを **開く** 側のコンピューター (Studio または Robot が動作するコンピューター) | Studio のインストーラー。[リモート デスクトップと Citrix の拡張機能](./install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) と [akaBot Commander](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions) を参照してください。 |
+| **リモート デスクトップ / Citrix 拡張機能** (クライアント DLL) | セッションを **開く** 側のコンピューター (Studio または Robot が動作するコンピューター) | Studio のインストーラー。[リモート デスクトップと Citrix の拡張機能](../installation/install-akabot-platform-from-command-line.md#remote-desktop-and-citrix-extensions-remoteext) と [Akabot Commander](../user-guide/akabot-commander.md#74-remote-desktop-and-citrix-extensions) を参照してください。 |
 
 Remote Runtime のインストーラーは、リモート デスクトップや Citrix のクライアント DLL を **インストールしません**。
 
@@ -76,17 +76,17 @@ AkabotRemoteRuntime-3.3.0.0-x64.exe /EXTMODE=policy /VERYSILENT /SUPPRESSMSGBOXE
 このコマンドで行われること:
 
 - **ウィンドウを表示せずに** Remote Runtime をインストールします (`/VERYSILENT`)。
-- このコンピューターの **すべてのユーザーの Chrome と Edge** に akaBot 拡張機能を追加します (`/EXTMODE=policy`)。拡張機能は **常に有効** で、ユーザーは無効にしたり削除したりできません。ブラウザーは Chrome / Edge のストアから拡張機能をダウンロードするため、コンピューターはインターネットに接続できる必要があります。
+- このコンピューターの **すべてのユーザーの Chrome と Edge** に Akabot 拡張機能を追加します (`/EXTMODE=policy`)。拡張機能は **常に有効** で、ユーザーは無効にしたり削除したりできません。ブラウザーは Chrome / Edge のストアから拡張機能をダウンロードするため、コンピューターはインターネットに接続できる必要があります。
 - **メッセージ ボックスを表示しません** (`/SUPPRESSMSGBOXES`)。問題が発生した場合、エラーはログ ファイルに書き込まれます。
 - コンピューターを **再起動しません** (`/NORESTART`)。
 - インストール ログを `C:\Windows\Temp\akabot-rr-setup.log` に書き込みます (`/LOG`)。インストールに失敗した場合は、このファイルで原因を確認できます。
-- Citrix VDA では、このコンピューターの Citrix **仮想チャネル許可リスト (Virtual channel allow list)** にも akaBot のエントリを追加します。Citrix ポリシーを一元管理している企業では、Citrix 管理者にも Citrix ポリシーへの追加を依頼してください。[Citrix: akaBot 仮想チャネルを許可する](#14-citrix-allow-the-akabot-virtual-channel) を参照してください。
+- Citrix VDA では、このコンピューターの Citrix **仮想チャネル許可リスト (Virtual channel allow list)** にも Akabot のエントリを追加します。Citrix ポリシーを一元管理している企業では、Citrix 管理者にも Citrix ポリシーへの追加を依頼してください。[Citrix: Akabot 仮想チャネルを許可する](#14-citrix-allow-the-akabot-virtual-channel) を参照してください。
 
 ![Remote Runtime のインストール コマンドを実行する](/static/img/installer-rr-step3-run-command.png)
 
-akaBot Platform のインストーラーとは異なり、Remote Runtime のインストーラーは Edge と Chrome を **閉じません**。
+Akabot Platform のインストーラーとは異なり、Remote Runtime のインストーラーは Edge と Chrome を **閉じません**。
 
-**Enter** キーを押しても、画面には何も表示されません。これは正常です。**1 分ほど待ってください**。黒いウィンドウはすぐに入力できる状態に戻りますが、インストールはバックグラウンドで続いています。**設定 > アプリ > インストールされているアプリ** に **akaBot Remote Runtime** が表示されたら完了です。
+**Enter** キーを押しても、画面には何も表示されません。これは正常です。**1 分ほど待ってください**。黒いウィンドウはすぐに入力できる状態に戻りますが、インストールはバックグラウンドで続いています。**設定 > アプリ > インストールされているアプリ** に **Akabot Remote Runtime** が表示されたら完了です。
 
 > **オプション名に入力ミスがある場合** (たとえば `/VERYSLIENT`)、インストーラーは何もインストールせずに停止し、ログに `Unsupported option: /VERYSLIENT` と書き込みます。コマンドを修正して、もう一度実行してください。[誤ったコマンド](#15-wrong-commands) を参照してください。
 
@@ -119,7 +119,7 @@ akaBot Platform のインストーラーとは異なり、Remote Runtime のイ�
 
    ![Remote Runtime のインストールを確認する: 2 つの確認とも "Remote Runtime validation passed." と表示される](/static/img/installer-rr-step4-check.png)
 
-3. このコンピューターのリモート デスクトップまたは Citrix セッションで **Edge** または **Chrome** を開き、`edge://extensions` または `chrome://extensions` に移動して、**akaBot** が一覧にあり、スイッチの横に小さな **ブリーフケース アイコン** が表示されていることを確認します。初回は、拡張機能が表示されるまで **1 分ほど** かかることがあります。表示されない場合は、ブラウザーを完全に閉じてから、もう一度開いてください。
+3. このコンピューターのリモート デスクトップまたは Citrix セッションで **Edge** または **Chrome** を開き、`edge://extensions` または `chrome://extensions` に移動して、**Akabot** が一覧にあり、スイッチの横に小さな **ブリーフケース アイコン** が表示されていることを確認します。初回は、拡張機能が表示されるまで **1 分ほど** かかることがあります。表示されない場合は、ブラウザーを完全に閉じてから、もう一度開いてください。
 
 ## 1. インストーラーのオプション \{#1-installer-options}
 
@@ -171,7 +171,7 @@ akaBot Platform のインストーラーとは異なり、Remote Runtime のイ�
 
 ウィザードを表示せずに Remote Runtime をインストールし、すべてのユーザーの Chrome と Edge の拡張機能を Policy モードで登録し、コンピューターを再起動せず、ログを `C:\Windows\Temp\akabot-rr-setup.log` に書き込みます。[手順 3](#step-3-copy-and-run-the-install-command) と同じコマンドです。
 
-### 1.4 Citrix: akaBot 仮想チャネルを許可する \{#14-citrix-allow-the-akabot-virtual-channel}
+### 1.4 Citrix: Akabot 仮想チャネルを許可する \{#14-citrix-allow-the-akabot-virtual-channel}
 
 Citrix Virtual Apps and Desktops 7 2109 以降、カスタム仮想チャネルはすべて既定でブロックされます。Citrix セッションで Remote Runtime を動作させるには、**[仮想チャネル許可リスト (Virtual channel allow list)](https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/current-release/policies/reference/ica-policy-settings/virtual-channel-allow-list-policy-settings.html)** に次のエントリが必要です。
 
@@ -267,6 +267,6 @@ Citrix VDA では、セットアップ ウィザードがこのエントリに�
 | ブラウザーの拡張機能が登録されない | `/EXTMODE=` の後のスペルを確認してください。`policyoffline` はハイフンなしで入力します。認識できない値を指定すると、そのブラウザーの拡張機能は登録されません。 |
 | *"The browser extensions (...) could not be registered in policyoffline mode"* (セットアップの終了コード `10`、セットアップ ツールの終了コード `3`) | ドメインに参加していない、または MDM に登録されていないコンピューターで `policyoffline` を使用しました。代わりに `policy` または `user` を使用してください。 |
 | 登録されている内容を確認したい | [セットアップ ツール](#2-setup-tool-after-installation) の `extension validate` を実行してください。失敗した場合は、その理由が表示されます。 |
-| Citrix セッションで Remote Runtime が動作しない | `runtime validate` を実行して許可リストのエントリを確認し、変更後に VDA を再起動したことを確認してください。[Citrix: akaBot 仮想チャネルを許可する](#14-citrix-allow-the-akabot-virtual-channel) を参照してください。 |
-| インストール直後は Citrix で動作していたが、後で (たとえば翌日) 動作しなくなった | 会社の Citrix ポリシーによって VDA 上の許可リストが置き換えられ、akaBot のエントリが削除されました。Citrix 管理者に依頼してエントリを Citrix ポリシーの **仮想チャネル許可リスト (Virtual channel allow list)** に追加してもらい、VDA を再起動してください。[Citrix: akaBot 仮想チャネルを許可する](#14-citrix-allow-the-akabot-virtual-channel) を参照してください。 |
+| Citrix セッションで Remote Runtime が動作しない | `runtime validate` を実行して許可リストのエントリを確認し、変更後に VDA を再起動したことを確認してください。[Citrix: Akabot 仮想チャネルを許可する](#14-citrix-allow-the-akabot-virtual-channel) を参照してください。 |
+| インストール直後は Citrix で動作していたが、後で (たとえば翌日) 動作しなくなった | 会社の Citrix ポリシーによって VDA 上の許可リストが置き換えられ、akaBot のエントリが削除されました。Citrix 管理者に依頼してエントリを Citrix ポリシーの **仮想チャネル許可リスト (Virtual channel allow list)** に追加してもらい、VDA を再起動してください。[Citrix: Akabot 仮想チャネルを許可する](#14-citrix-allow-the-akabot-virtual-channel) を参照してください。 |
 | 権限が不足しているためにセットアップ ツールのコマンドが失敗する | `runtime install`、`runtime validate`、およびスコープ `machine`、`policy`、`policyoffline` には管理者権限が必要です。管理者として開いたウィンドウでコマンドを実行してください。 |
