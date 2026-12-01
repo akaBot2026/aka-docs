@@ -85,6 +85,7 @@ Select a **Recurrence** option to define when the schedule runs. For recurring m
 Select the individual Agents that will run the scheduled workflow (`Name`, `Machine name`, `Status`):
 
 ![Center Cloud Create a new schedule - ExecutionTarget tab](/static/img/center-cloud-schedule-create-execution-target.png)
+
 ### Tab 3: Parameters
 
 Define or override workflow input parameters for this schedule by clicking **Add** and specifying **Parameter Name**, **Type**, and **Value**:
