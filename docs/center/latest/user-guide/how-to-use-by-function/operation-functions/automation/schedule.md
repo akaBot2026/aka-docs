@@ -3,158 +3,264 @@ id: schedule
 title: "Schedule"
 sidebar_label: "Schedule"
 sidebar_position: 3
-description: "Schedule documentation."
+description: "Create and manage schedules, Quartz Cron expressions (Advanced recurrence), and Calendar Settings (Holidays and Make-up Workdays) in akaBot Center."
 displayed_sidebar: centerSidebar
 ---
 
-Scheduling allows us to perform tasks in a preplanned way. You can execute tasks by commanding Agents to perform different schedules and times according to your needs. The Schedule page enables us to create new schedules. It also displays all previously created schedules, which can be further edited, enabled, or disabled. To access the Schedule page, click the Schedule tab in the left menu. After clicking, the system opens the Schedule Listing page that included all schedules we have created previously.
+# Schedule
 
-![image-20221028105802-35.png](/static/img/ee8f63_image-20221028105802-35.png)
+**Schedule** allows you to run workflows automatically at planned times or recurring intervals on assigned Agents or Agent Pools. From the **Schedule** page, you can create, edit, clone, enable, disable, export, or delete schedules, as well as configure organization-wide **Holidays** and **Make-up Workdays** under **Calendar Setting**.
 
-| No | Column | Description |
+To open the Schedule page, go to **Automation > Schedule** in the left navigation menu. The page contains two sub-tabs:
+
+- **Schedule**: View and manage all schedules.
+- **Calendar Setting**: Manage Holidays and Make-up Workdays used by schedules.
+
+![Schedule listing page](/static/img/center-schedule-list.png)
+
+## 1. Schedule Listing Overview
+
+The **Schedule** table displays all configured schedules with pagination (`Page Size`: `10`, `15`, `20`, `25`, `50`, `100`) and top-level actions (**Export**, **+ Create New**, and **Delete** when one or more rows are selected).
+
+| Column | Description |
+| --- | --- |
+| **Checkbox** | Select one or more schedules for bulk **Delete**. Selecting the header checkbox selects all schedules on the current page. |
+| **Action** | Quick actions for each schedule: click the **View** (eye) icon to open the Schedule Details page, or click **`...`** to open the action menu (**Edit**, **Clone**, **Enable / Disable**, **Delete**). |
+| **Name** | Name of the schedule (sortable). |
+| **Agent Group** | The Agent Group associated with the workflow (clickable link). |
+| **Workflow** | The workflow executed by the schedule (clickable link). |
+| **Version** | Package version published to akaBot Center that will be executed. |
+| **Status** | Current status of the schedule: `Scheduled` (active and waiting for the next run), `Disabled` (paused), `Complete` (finished executing), or `None`. |
+| **Start Time** | Configured start date/time of the schedule (sortable). |
+| **End Time** | Configured end date/time of the schedule, if set (sortable). |
+| **Next Run Time** | Next scheduled execution timestamp. |
+| **Last Run Time** | Most recent execution timestamp. |
+| **Trigger Details** | Human-readable summary of the recurrence rule (for example, `Every hour`, `Every 15 minutes`). |
+| **Created By** | User who created the schedule. |
+
+### Search and Filter Schedules
+
+Use the filter bar above the table to narrow down the schedule list:
+
+| Filter | Description |
+| --- | --- |
+| **Search** | Search schedules by keyword (schedule name). |
+| **Select Agent...** | Filter schedules assigned to a specific Agent. |
+| **Select Workflow...** | Filter schedules linked to a specific Workflow. |
+| **Select Status...** | Filter by schedule status: `Disabled`, `Scheduled`, `None`, or `Complete`. |
+
+---
+
+## 2. View Schedule Details
+
+Click the **View** (eye) icon in the **Action** column to open the **Schedule Details** page (`Schedule / <Schedule Name>`).
+
+![Schedule Details page](/static/img/center-schedule-details.png)
+
+The Details page is organized into two cards:
+
+1. **Schedule Configuration (top card)**:
+   - **Schedule**: Displays general information (`Agent Group`, `Workflow`, `Version`, `Forward To`, `Status`, `Name`, `Start Time`, `Created By`, `Next Run Time`, `End Time`, `Trigger Details`, `Last Run Time`) along with **Back** and **`...`** (**Edit**, **Clone**, **Enable / Disable**, **Delete**) actions.
+   - **Parameters**: Lists the input parameters (`Parameter Name`, `Type`, `Value`) configured for the schedule.
+   - **Calendar Setting**: Shows the schedule's holiday policy and whether **Run on make-up workdays** is enabled.
+2. **Execution History & Targets (bottom card)**:
+   - **Agent**: Lists assigned Agents (`Name`, `Version`, `Status`, `Agent Group`, `Machine name`, `Machine Username`, `Description`, `Created By`).
+   - **Task in progress**: Displays tasks currently running from this schedule.
+   - **Task done**: Displays completed tasks with filters (`Select time range`, `Search`, `Select Agent...`, `Select State...`) and task details (`Agent`, `State`, `Start Time`, `End Time`, `Source`, `Command`, `Task Id`, `Created Date`, `Created By`).
+
+---
+
+## 3. Create or Edit a Schedule
+
+Click **+ Create New** on the Schedule listing page (or open **`...` > Edit** / **Clone** on an existing schedule) to open the **Create a new schedule** dialog.
+
+### General Information
+
+| Field | Required | Description |
 | --- | --- | --- |
-| 1 | Action | Options off all actions that can be performed on the schedule. This includes: Enable: Enable the current schedule Disabled: Disable the current schedule.<br/>\* Delete: Delete the schedule. By selecting the Checkbox corresponding to each Schedule, the delete option will appear beside the Filter option and allow you to delete the Schedule. <br/> ! Selecting the Checkbox next to Action will select all Schedule in display and allow you to bulk delete them. |
-|  | Name | The name of the schedule. |
-|  | Agent Group | Grouping of Agent for deployment purposes. |
-|  | Workflow | The workflow that is going to be scheduled to execute. |
-|  | Version | The version of the Package Repository that is published to akaBot Center shall be executed by the Schedule. For more details, visit the Package Repository section. |
-|  | Status | Status of the schedule. There are 3 common statuses:<br/> SCHEDULED – When the schedule is set up but not yet executed.<br/> DISABLED – When the schedule is being disabled.<br/> COMPLETED – When the schedule has been executed successfully. |
-|  | Start time | The first time the schedule is executed. |
-|  | End time | The final run time of the schedule. |
-|  | Next run time | The next run time of the schedule. |
-|  | Last run time | The last run time of the schedule. |
-|  | Trigger Details | The details of the recurrent time which the schedule will execute. |
-|  | Created by | The user who created the schedule. |
+| **Name** | Yes | Unique name for the schedule. |
+| **Workflow** | Yes | Select the workflow to execute from the dropdown (`Select Workflow...`). |
+| **Time Zone** | Yes | Select the IANA time zone used to evaluate the schedule (for example, `(UTC+7:00) Asia/Bangkok`). |
 
-## **a. View a schedule**
+After completing the general fields, configure the four tabs below and click **Save** (or **Cancel** to discard changes).
 
-![image-20221028111221-36.png](/static/img/8fa96a_image-20221028111221-36.png)
+### Tab 1: Trigger
 
-Besides the General information above, the **Details** page also shows the **Parameters** and **Holiday settings** of said **Schedule**.
+Select a **Recurrence** type to define when the schedule runs. For all recurring modes except **Once**, akaBot Center displays a **"When will the sessions start?"** preview showing the next two scheduled timestamps in the selected **Time Zone**.
 
-- Parameters:  From here, you can also see a list of **Agents** and **Tasks** associated with this **Schedule**. Details about Agents and Tasks shall be explained in their respective sections.
+![Create a new schedule - Trigger tab](/static/img/center-schedule-create-trigger.png)
 
-- Holiday settings: From here, you can see the holiday settings options for Agent: Run continuously/ Bypass holiday/ Postpone until the next work day.
+| Recurrence | Fields | Description |
+| --- | --- | --- |
+| **Once** | `Start Date*`, `At` (`HH:mm`) | Runs the workflow a single time on the specified date and time. |
+| **Minutes** | `Start Date*`, `End Date`, `Every [N] minute(s)` | Runs repeatedly every *N* minutes between the start and end dates. |
+| **Hourly** | `Start Date*`, `End Date`, `Every [N] Hours` | Runs repeatedly every *N* hours between the start and end dates. |
+| **Daily** | `Start Date*`, `End Date`, `At` (`HH:mm`) | Runs once per day at the specified hour and minute. |
+| **Weekly** | `Start Date*`, `End Date`, `Every day at` (`HH:mm`), Weekday checkboxes (`Monday`–`Sunday`) | Runs at the specified time on the selected days of the week. |
+| **Monthly** | `Start Date*`, `End Date`, `At` (`HH:mm`), `On` (`Day` multi-select `1–31` or `The` ordinal + weekday, e.g., `1st Sunday`), Month checkboxes (`January`–`December`) | Runs on specific calendar days or relative weekdays in the selected months. |
+| **Advanced** | `Start Date*`, `End Date`, `Cron Expression*` | Runs according to a Quartz Cron expression. See [Advanced Recurrence (Cron Expression Specification)](#6-advanced-recurrence-cron-expression-specification) below. |
 
-## **b. Search Schedule**
+### Tab 2: Execution Target
 
-To search for the **Schedule** you need, you have some options as below:
+Choose where the scheduled workflow runs:
 
-![image-20221028111813-37.png](/static/img/63ffef_image-20221028111813-37.png)
+![Create a new schedule - Execution Target tab](/static/img/center-schedule-create-execution-target.png)
 
-| No | Column /Label | Description | Type | Maximum | Input Requirement |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Search box | Enter any keyword related to the schedule you want to search | String | No limit |  |
-| 5 | Agent | Select the agent that is assigned to run the schedule you want to search | Dropdown list | No limit |  |
-| 6 | Workflow | Select the workflow of the schedule you want to search | Dropdown list |  |  |
+- **Target Type\***: Choose **Agent Group** (select one or more specific Agents from the table) or **Agent Pool** (dispatch runs to an Agent Pool; available on supported on-premises Center versions).
+- **Search**: Filter available targets by name.
+- **Target Table**: Select targets using the checkboxes (`Name`, `Machine name`, `Status`).
 
-## **c. Create/Edit a Schedule**
+### Tab 3: Parameters
 
-To create a schedule, you click Create New button.
+Define or override workflow input parameters for this schedule:
 
-![image-20221028112517-41.png](/static/img/f8cd80_image-20221028112517-41.png)
+![Create a new schedule - Parameters tab](/static/img/center-schedule-create-parameters.png)
 
-When you want to edit the Schedule information, click the Edit button in the Action column.
+- Click **Add** to add input parameters (when supported by the selected workflow) and specify **Parameter Name**, **Type**, and **Value**.
 
-![image-20221028112242-39.png](/static/img/f953ac_image-20221028112242-39.png)
+### Tab 4: Calendar Setting
 
-Alternatively, you can access the Details page of said schedule and select the Edit button.
+Configure how this schedule interacts with Holidays and Make-up Workdays defined in [Calendar Setting](#5-calendar-setting-holiday--make-up-workday):
 
-![image-20221028112318-40.png](/static/img/c03872_image-20221028112318-40.png)
+![Create a new schedule - Calendar Setting tab](/static/img/center-schedule-create-calendar-setting.png)
 
-When you click Create new/ Edit, a form will be shown up:
+- **When a task is scheduled on a holiday:**
+  - **Run on the holiday as scheduled** *(default)*: Executes normally even if the date is marked as a Holiday.
+  - **Do not run on the holiday**: Skips execution on configured Holidays.
+  - **Run on the next workday instead**: Postpones the run to the next working day (skipping consecutive holidays/non-working days).
+- **Run on make-up workdays** *(checkbox, default unchecked)*:
+  - *"Runs at the configured trigger time even if outside the regular schedule."*
+  - For example, if a schedule runs Monday–Friday at `09:00:00` and a Saturday is configured as a **Make-up Workday**, enabling this option triggers the schedule at `09:00:00` on that Saturday as well.
 
-![image-20221028112620-42.png](/static/img/76ff3f_image-20221028112620-42.png)
+---
 
-| No | Column /Label | Description | Type | Maximum | Is Mandatory? | Input Requirement |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Name | Enter the name of the schedule you want to create/edit | String | 50 char | Yes |  |
-| 2 | Workflow | Select the workflow you want for the schedule you are creating/editing | String | No limit | No |  |
-| 3 | Time Zone | Select the time zone for the schedule. | Dropdown list |  | No |  |
-|  | Trigger |  |  |  |  |  |
-| 6 | Start Time | Select the time at which the schedule will start | Date & Time |  | Yes |  |
-| 7 | End Time | Select the time at which the schedule will end | Date & Time |  | No |  |
-| 8 | Recurrence | Select the cycle for the schedule: Minutes/ Hourly/ Daily/ Weekly/ Monthly/ Advance | SingleChoice |  | Yes |  |
-| If you chose Once |  |  |  |  |  |  |
-| 9 | Start Date | Select the date at which the schedule will start | Date |  | Yes |  |
-| 10 | At | Select the specified time at which the schedule will start | Time |  | Yes |  |
-| 11 | Tooltip | When will the sessions start? : See the result of scheduling |  |  |  |  |
-| If you chose Minutes |  |  |  |  |  |  |
-| 12 | Start Date | Select the date at which the schedule will start | Date |  | Yes |  |
-| 13 | End Date | Select the date at which the schedule will End | Date |  | Yes |  |
-| 14 | Every | Select the exact cycle for the schedule by minutes | SingleChoice |  | No |  |
-| 15 | Tooltip | When will the sessions start? : See the result of scheduling |  |  |  |  |
-| If you chose Hourly |  |  |  |  |  |  |
-| 16 | Start Date | Select the date at which the schedule will start | Date |  | Yes |  |
-| 17 | End Date | Select the date at which the schedule will End | Date |  | Yes |  |
-| 18 | Every...hours | Select the exact cycle for the schedule by hours | Int32 | 23 hours | No | Greater than 0 |
-|  | Tooltip | When will the sessions start? : See the result of scheduling |  |  |  |  |
-| If you chose Daily |  |  |  |  |  |  |
-| 19 | Start Date | Select the date at which the schedule will start | Date |  | Yes |  |
-| 20 | End Date | Select the date at which the schedule will End | Date |  | Yes |  |
-| 21 | At | Select the specified time at which the schedule will start | Time | 23 hours, 59 minutes | Yes |  |
-| 22 | Tooltip | When will the sessions start? : See the result of scheduling |  |  |  |  |
-| If you chose Weekly |  |  |  |  |  |  |
-| 23 | Start Date | Select the date at which the schedule will start | Date |  | Yes |  |
-| 24 | End Date | Select the date at which the schedule will End | Date |  | Yes |  |
-| 25 | Everyday at | Select the specified time at which the schedule will start | Time | 23 hours, 59 minutes | Yes |  |
-| 26 | Every week on: <br/> Monday <br/> Tuesday <br/> Wednesday <br/> Thursday <br/> Friday <br/> Saturday <br/> Sunday | Select the exact cycle for the schedule by hours, minutes and days. | Multiple Choice |  | No |  |
-| 27 | Tooltip | When will the sessions start? : See the result of scheduling |  |  |  |  |
-| If you chose Monthly |  |  |  |  |  |  |
-| 28 | Start Date | Select the date at which the schedule will start | Date |  | Yes |  |
-| 29 | End Date | Select the date at which the schedule will End | Date |  | Yes |  |
-| 30 | At | Select the specified time at which the schedule will start | Time | 23 hours, 59 minutes | Yes |  |
-| 31 | On | Select exact day in a month | Date | SingleChoice | Yes |  |
-| 32 | Of | Choose exact months in a year | Month | Multiple Choice | Yes |  |
-| If you chose Advance |  |  |  |  |  |  |
-| 33 | Cron Expression | A string comprised of 6 or 7 fields separated by white space allows users to create a CronTrigger to trigger a schedule that recurs based on calendar. | String | No limit | No | Valid syntax of cron expression |
-| Execution Target |  |  |  |  |  |  |
-| 34 | Search | Allow you to search for a specific Agent to assign the Schedule to. | String | No limit | No |  |
-| 35 | Execution Target | Depends on the workflow that you chose, all the Robots that are related to the selected process are displayed by default. If you search for a specific Agent, the result will be displayed. | MultipleChoice |  | No |  |
-| 36 | Parameters |  |  |  | No |  |
+## 4. Manage Schedules (Edit, Clone, Enable/Disable, Delete)
 
-After filling the form, click the **Save** button to save it, and the schedule is created. You can also cancel the creation of the schedule by clicking the **Cancel** button.
+Click the **`...`** button in the **Action** column of any schedule row (or on the Schedule Details page) to access management actions:
 
-* Disable/Enable a Schedule
+![Schedule row action menu](/static/img/center-schedule-action-menu.png)
 
-To disable a schedule, click corresponding Action button and then select Disable.
+- **Edit**: Open the schedule dialog to modify its configuration.
+- **Clone**: Open a pre-filled schedule dialog to create a copy with a new name.
+- **Enable / Disable**: Toggle whether the schedule is active (`Scheduled`) or paused (`Disabled`).
+- **Delete**: Opens a confirmation dialog (*"Are you sure you want to delete `<Schedule Name>`?"*) with an optional **Delete related items?** checkbox. Click **Delete** to confirm or **Cancel** to abort.
+- **Bulk Delete**: Select multiple rows using the checkboxes in the first column, then click the **Delete** button that appears next to **Export** at the top right.
+- **Export**: Click **Export** at the top right of the Schedule listing page to export schedule data.
 
-![image-20221028143344-1.png](/static/img/5bdb2c_image-20221028143344-1.png)
+---
 
-After clicking, the system will ask for your confirmation to switch status:
+## 5. Calendar Setting (Holiday & Make-up Workday)
 
-![image-20221028143400-2.png](/static/img/9494f7_image-20221028143400-2.png)
+Calendar rules are managed centrally under **Automation > Schedule > Calendar Setting**, and then referenced by individual schedules on their **Calendar Setting** tab.
 
-When the schedule is disabled, the status of said schedule changes to **Disable**.
+![Calendar Setting listing page](/static/img/center-schedule-calendar-setting-list.png)
 
-Similarly, to enable a schedule, click the corresponding **Action** button and then select **Enable**.
+### Manage Special Days
 
-![image-20221028143503-3.png](/static/img/b2ba03_image-20221028143503-3.png)
+- **Filter**: Filter entries by **Search**, **Year**, and **Day type** (`All types`, `Holiday`, `Make-up Workday`).
+- **Import / Export**: Click the **`...`** button next to **+ Create New** to **Export** or **Import** calendar entries in bulk.
+- **Table Columns**: `Checkbox`, `Action`, `Date`, `Day`, `Day type`, `Name`.
 
-## **d.Delete a Schedule**
+### Create a Special Day
 
-To delete, you need to click The Action button of the corresponding Schedule and select the Delete button.
+1. Go to **Automation > Schedule > Calendar Setting** and click **+ Create New**.
+2. In the **Create a special day** dialog, fill in:
+   - **Name\***: Display name for the special day (for example, `New Year's Day` or `Tet Make-up Day`).
+   - **Date\***: Date range (`Start date` to `End date`).
+   - **Day type\***:
+     - **Holiday** *(default)*: *"Scheduled tasks won't run on this day."*
+     - **Make-up Workday**: *"Scheduled tasks will run on this day, even if it would normally be a non-working day."*
+3. Click **Save**.
 
-![image-20221028143538-4.png](/static/img/f0cd15_image-20221028143538-4.png)
+![Create a special day dialog](/static/img/center-schedule-calendar-create-special-day.png)
 
-Alternatively, you can hit the checkbox before each **Schedule** and the **Delete** option will appear next to the  
-**Filter** option at the top. Click the **Checkbox** next to **Action** will allow you to select all displayed Schedule  
-for delete.
+---
 
-![image-20221028143725-5.png](/static/img/337d8f_image-20221028143725-5.png)
+## 6. Advanced Recurrence (Cron Expression Specification)
 
-After clicking, the system will allow you to delete and need your confirmation before deleting.
+When **Recurrence** is set to **Advanced**, akaBot Center lets you define custom recurring schedules using a **Cron Expression** together with **Start Date**, optional **End Date**, **Time Zone**, and **Calendar Setting**.
 
-![image-20221028143745-6.png](/static/img/155ffd_image-20221028143745-6.png)
+![Create a new schedule with Advanced Recurrence](/static/img/center-schedule-advanced-cron.png)
 
-Hit **Delete** to complete the operation.
+### 6.1. Official Cron Specification
 
-## **e. Holiday Settings**
+akaBot Center uses **Quartz Scheduler (`CronTrigger`)** on the backend. A valid Cron expression consists of **6 mandatory fields** and **1 optional field (`Year`)**, separated by single spaces:
 
-Holiday setting allows us to set Holiday for agents.
+```text
+<Seconds> <Minutes> <Hours> <Day of Month> <Month> <Day of Week> [Year]
+```
 
-![image-20221028170141-8.png](/static/img/95d7ea_image-20221028170141-8.png)
+| Position | Field | Required | Allowed Values | Allowed Special Characters |
+| --- | --- | --- | --- | --- |
+| 1 | **Seconds** | **Yes** | `0–59` | `, - * /` |
+| 2 | **Minutes** | **Yes** | `0–59` | `, - * /` |
+| 3 | **Hours** | **Yes** | `0–23` (24-hour format) | `, - * /` |
+| 4 | **Day of Month** | **Yes** | `1–31` | `, - * ? / L W` |
+| 5 | **Month** | **Yes** | `1–12` or `JAN–DEC` | `, - * /` |
+| 6 | **Day of Week** | **Yes** | `SUN–SAT` *(recommended)* or `1–7` (`1 = SUN`, `7 = SAT`) | `, - * ? / L #` |
+| 7 | **Year** | No | `1970–2099` | `, - * /` |
 
-After setting holidays, when you create a new schedule, in Holiday settings tab of this form, you can choose a running option in Holiday for agents as below:
+:::important Seconds Field Is Required (Use 6 or 7 Fields — Do Not Use 5-Field Unix Cron)
+- **Does akaBot Center support and require the `Seconds` field?** **Yes.** `Seconds` is the **1st field** and is **mandatory** for the Quartz scheduler backend. For standard minute-based schedules, set the first field to `0` (for example, `0 0 9 ? * MON-FRI`).
+- **Do not enter 5-field Unix cron expressions** (such as `0 9 * * 1-5`). Even though the UI preview (*"When will the sessions start?"*) accepts 5-field expressions locally by assuming `Seconds = 0`, akaBot Center sends your input **verbatim** to the backend without prepending `Seconds`. Using a 5-field expression can fail on the backend and prevents *Make-up Workday* preview calculation.
+- **Recommended format:** Always use a **6-field Quartz expression** (or 7-field if you need to restrict the `Year`).
+:::
 
-![image-20221028170318-9.png](/static/img/b1d2c8_image-20221028170318-9.png)
+### 6.2. Special Characters Reference
+
+| Character | Meaning | Applicable Fields | Example |
+| --- | --- | --- | --- |
+| `*` | Every value ("all") | All fields | `0 * * * * ?` (every minute) |
+| `?` | No specific value (required in either **Day of Month** or **Day of Week** when the other is specified) | Day of Month, Day of Week | `0 0 9 ? * MON-FRI` |
+| `-` | Inclusive range of values | All fields | `MON-FRI`, `9-17` |
+| `,` | List of specific values | All fields | `MON,WED,FRI`, `0,30` |
+| `/` | Increment (step) starting from a value (`start/step`) | All numeric fields | `0 0/15 * * * ?` (every 15 minutes starting at `:00`) |
+| `L` | Last day of the month, or last specified weekday of the month (`<day>L`) | Day of Month, Day of Week | `0 0 18 L * ?` (18:00 on the last day of every month) |
+| `#` | Nth occurrence of a weekday in the month (`<day>#<N>`) | Day of Week | `0 0 9 ? * MON#1` (09:00 on the 1st Monday of every month) |
+| `W` | Nearest weekday (Mon–Fri) to the given day of month | Day of Month *(Quartz backend only — see note below)* | `0 0 9 15W * ?` |
+
+### 6.3. Rules & UI Preview Caveats
+
+Before saving an **Advanced** schedule, check the **"When will the sessions start?"** preview shown directly below the **Cron Expression** box (it displays the next two run timestamps in the selected **Time Zone**):
+
+:::warning Important Rules for Reliable Configuration
+1. **Use `?` in either Day of Month or Day of Week:** In Quartz, you cannot specify concrete values (or `*` in strict Quartz mode) in both **Day of Month** and **Day of Week** at the same time. Put `?` in whichever field you are not using (for example, `0 0 9 15 * ?` for the 15th of every month, or `0 0 9 ? * MON-FRI` for weekdays).
+2. **Always use 3-letter weekday names (`SUN`–`SAT`) instead of numbers:** Quartz numbers weekdays as `1 = SUN ... 7 = SAT`, whereas the client-side UI preview uses Unix numbering (`0` / `7 = SUN`, `1 = MON ... 6 = SAT`). Using `MON`, `TUE`, `WED`, `THU`, `FRI`, `SAT`, `SUN` guarantees that the UI preview and the backend scheduler evaluate the exact same day.
+3. **Avoid `W` if you rely on UI preview validation:** The client-side preview does not support `W` (for example, `0 0 9 15W * ?`) and will display `Invalid Input. The given trigger will never fire!`.
+4. **7th field (`Year`) is ignored by the UI preview:** If you specify a future year (such as `0 0 9 ? * MON-FRI 2027`), the UI preview ignores the `Year` field and still shows upcoming dates in the current year. Use **Start Date** and **End Date** to bound the active date range instead.
+5. **Verify the preview before clicking Save:** The **Save** button is enabled as soon as the **Cron Expression** box is non-empty. Always confirm that *"The first session will start at ..."* and *"The second session will start at ..."* match your expected run times.
+:::
+
+### 6.4. Common Cron Expression Examples (with Calendar / Holiday Settings)
+
+All examples below use **6-field Quartz syntax** (`Seconds` included) and are evaluated in the schedule's configured **Time Zone**.
+
+| Use Case | Cron Expression | Recommended Calendar Setting | Expected Behavior |
+| --- | --- | --- | --- |
+| Every 15 minutes (24/7 monitoring) | `0 0/15 * * * ?` | **Run on the holiday as scheduled** | Runs at `:00`, `:15`, `:30`, `:45` every hour, including holidays. |
+| Every 30 seconds | `0/30 * * * * ?` | **Run on the holiday as scheduled** | Runs at `:00` and `:30` of every minute (demonstrates the `Seconds` field). |
+| Every hour during business hours (08:00–17:00), Mon–Fri | `0 0 8-17 ? * MON-FRI` | **Do not run on the holiday** + check **Run on make-up workdays** | Runs hourly 08:00–17:00 on working weekdays; skipped on holidays; also runs on configured make-up workdays. |
+| Daily at 09:00 on business days (Mon–Fri) | `0 0 9 ? * MON-FRI` | **Do not run on the holiday** + check **Run on make-up workdays** | Runs at 09:00:00 Mon–Fri; skips holidays; runs at 09:00:00 on make-up workdays (e.g., a make-up Saturday). |
+| Daily at 08:30 (every day, postpone on holiday) | `0 30 8 * * ?` | **Run on the next workday instead** | Runs daily at 08:30:00; if a date is a Holiday, postpones to the next working day. |
+| Twice daily at 09:00 and 14:30, Mon–Fri | `0 0,30 9,14 ? * MON-FRI` *(or two separate schedules if minutes differ)* | **Do not run on the holiday** | Note: `0 0,30 9,14 ? * MON-FRI` runs at 09:00, 09:30, 14:00, and 14:30. For exact `09:00` and `14:30` only, create two schedules (`0 0 9 ? * MON-FRI` and `0 30 14 ? * MON-FRI`). |
+| Weekly on Monday at 07:00 | `0 0 7 ? * MON` | **Run on the next workday instead** | Runs every Monday at 07:00:00; if Monday is a Holiday, runs on Tuesday (next workday). |
+| Monthly on the 1st at 06:00 | `0 0 6 1 * ?` | **Run on the next workday instead** | Runs on the 1st of every month at 06:00:00; if the 1st is a Holiday (e.g., Jan 1), runs on the next workday. |
+| Month-end closing (last day of every month at 18:00) | `0 0 18 L * ?` | **Run on the next workday instead** | Automatically adjusts for 28/29/30/31-day months (`L`); postpones if the last day is a Holiday. |
+| First Monday of every month at 09:00 | `0 0 9 ? * MON#1` | **Run on the next workday instead** | Runs on the 1st Monday of each month at 09:00:00; uses 3-letter `MON#1` so preview and Quartz match. |
+| Quarterly (Jan, Apr, Jul, Oct 1st at 00:00) | `0 0 0 1 1,4,7,10 ?` | **Run on the holiday as scheduled** | Runs at midnight on the first day of each quarter. |
+
+:::tip Step-by-Step Quick Setup Example (Weekday Batch + Holiday Handling)
+1. First, add your organization's holidays and make-up workdays under **Automation > Schedule > Calendar Setting > + Create New**.
+2. Go to **Automation > Schedule > + Create New**.
+3. Enter **Name**, select **Workflow**, and select the target **Time Zone** (for example, `(UTC+7:00) Asia/Bangkok`).
+4. On the **Trigger** tab:
+   - Set **Recurrence** to **Advanced**.
+   - Set **Start Date** (and optional **End Date**).
+   - Enter `0 0 9 ? * MON-FRI` in **Cron Expression**.
+   - Confirm the next two timestamps under **When will the sessions start?** (for example, `09:00:00` on the next two weekdays).
+5. On the **Execution Target** tab, select the target Agent(s) or Agent Pool.
+6. On the **Calendar Setting** tab:
+   - Select **Do not run on the holiday** (or **Run on the next workday instead** if the batch must still execute after a holiday).
+   - Check **Run on make-up workdays** if the batch should also run on designated make-up Saturdays/Sundays.
+7. Click **Save**.
+:::
