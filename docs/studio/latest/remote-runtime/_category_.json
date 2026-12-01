@@ -1,0 +1,10 @@
+{
+  "label": "Remote Runtime",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Install and use Akabot Remote Runtime to automate applications in Remote Desktop and Citrix sessions."
+  }
+}

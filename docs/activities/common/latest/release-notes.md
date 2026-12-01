@@ -9,6 +9,23 @@ displayed_sidebar: activitiesSidebar
 
 # Release notes
 
+## v5.0.0
+
+Build date: Nov 30, 2026
+
+**New features**
+
+- Added **Use Application/Browser**, **Navigate Browser**, **Get URL**, **Inject JavaScript**, **Check Element**, **Keyboard Shortcuts**, **Drag and Drop**, **Mouse Scroll**, **Text Exists**, **Key Press Trigger**, and **Element Scope**.
+- Added native text, image, and OCR target activities, with Akabot, Tesseract, Windows, Google Cloud, and Microsoft Azure OCR engines.
+- Added target-and-anchor automation with automatic anchors, fuzzy matching, selector variables/expressions, and compatible selectors for Windows, Java, SAP, and web applications.
+- Added Remote Runtime support for indication and execution in Remote Desktop and Citrix sessions.
+
+**Improvements and fixes**
+
+- Redesigned Indicate and Selection Options with hover selection, pause, validation, anchor editing, UI Explorer integration, and multi-monitor/per-monitor DPI support.
+- Improved Chromium, IE mode, Java, SAP, UIA, MSAA, Table Extraction, cross-origin iframe, and browser-recovery reliability.
+- Fixed selector, scaling, click, type, wait, close, highlight, and browser-tab issues across local and remote targets.
+
 ## v4.9.2.0
 
 Build date: Oct 18, 2026

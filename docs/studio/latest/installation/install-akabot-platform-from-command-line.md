@@ -20,7 +20,8 @@ You do not need to be an expert. Follow the 4 steps below one by one.
 ## Before you start
 
 - **Save your work in Edge and Chrome.** The installer closes them automatically.
-- **Download the installer.** It is usually in your **Downloads** folder. The file name looks like `AkabotPlatform-3.3.0.0-x64.exe` (the numbers can be different).- You need **administrator rights** on the computer. If you do not have them, ask your IT team.
+- **Download the installer.** It is usually in your **Downloads** folder. The file name looks like `AkabotPlatform-3.3.0.0-x64.exe` (the numbers can be different).
+- You need **administrator rights** on the computer. If you do not have them, ask your IT team.
 
 ## Step 1. Open the Command Prompt as administrator
 

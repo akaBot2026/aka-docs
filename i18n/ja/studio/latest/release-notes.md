@@ -9,6 +9,38 @@ displayed_sidebar: studioSidebar
 
 # Akabot Studio — リリースノート
 
+## v3.3.0.0
+
+リリース日: 2026 年 11 月 30 日
+
+**新機能**
+
+- 要素ツリーの確認とセレクターの編集、検証、強調表示を行う **UI Explorer** を追加しました。Remote Desktop および Citrix セッション内のターゲットにも対応します。
+- リモート セッション内の Windows、Java、SAP、Internet Explorer、Chrome、Edge アプリケーションを指定して自動化する Remote Runtime 連携を追加しました。[Remote Runtime について](./remote-runtime/overview.md)を参照してください。
+- **Variables** および **Arguments** パネルに検索を追加しました。
+- Project Explorer に **Open File Location**、**Copy Path**、検索/置換に対応する **Open in Text Editor** を追加し、既定ですべてのプロジェクト ファイルを表示するようにしました。
+- `/EXTMODE`、`/REMOTEEXT`、厳密なオプション検証、`/HELP`、展開ログ、User/Policy/オフライン Policy のブラウザー拡張機能モードに対応するコマンド ライン インストールを追加しました。
+- 新しいプロジェクトでは、既定で **NextCore 1.0.0** を使用します。
+
+**改善**
+
+- Universal Search にファジー検索、単語ごとの強調表示、より滑らかな逐次結果を追加しました。
+- VB IntelliSense で Roslyn を使用するようにしました。
+- 大規模なワークフローを開く、コピーする、貼り付ける操作の応答性を改善しました。
+- ツールボックスを各パッケージの XML 設定順に表示し、読み込みに失敗したパッケージは Studio をクラッシュさせず、エラーを表示してスキップするようにしました。
+- **Options > Extensions** で Remote Desktop および Citrix クライアント拡張機能を管理し、より明確な状態メッセージを表示するようにしました。
+- Akabot の製品名、ロゴ、アイコン、およびネイティブ/マネージド バージョン情報を更新しました。
+
+**修正**
+
+- 公開に失敗しても Studio がクラッシュせず、プロジェクト バージョンも増加しないようにしました。
+- 無効なプロジェクト名に正しい検証メッセージを表示するようにしました。
+- メイン ワークフローが存在しない/削除された場合、互換 `main`/`entryPoints` 設定、および **Set as Main Workflow** を安全に処理するようにしました。
+- デバッグ エラーと呼び出し先ワークフローのエラーで、実際に失敗したアクティビティを特定して報告するようにしました。
+- ビルドしたライブラリで **Invoke Method > Target Type** などの `System.Type` 値を保持するようにしました。
+- 未保存ファイルがある状態で Studio を閉じる前に確認するようにしました。
+- ライセンス保存、バックアップ、診断ログで一貫した Windows プロファイル パスを使用するようにしました。
+
 ## v3.2.7.1
 
 **Studio**

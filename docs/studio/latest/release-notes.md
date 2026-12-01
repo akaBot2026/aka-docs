@@ -9,6 +9,48 @@ displayed_sidebar: studioSidebar
 
 # Akabot Studio — Release Notes
 
+## v3.3.0.0
+
+Release date: Nov 30, 2026
+
+**Studio**
+
+New features
+
+- Added **UI Explorer** for inspecting element trees and editing, validating, and highlighting selectors, including targets in Remote Desktop and Citrix sessions.
+- Added Remote Runtime integration for indicating and automating Windows, Java, SAP, Internet Explorer, Chrome, and Edge applications in remote sessions. See [About Remote Runtime](./remote-runtime/overview.md).
+- Added search to the **Variables** and **Arguments** panels.
+- Added **Open File Location**, **Copy Path**, and **Open in Text Editor** with Find/Replace to Project Explorer; all project files are now shown by default.
+- Added command-line installation with `/EXTMODE` and `/REMOTEEXT`, strict option validation, `/HELP`, deployment logs, and user, policy, or offline-policy browser extension modes.
+- New projects use **NextCore 1.0.0** by default.
+
+Improvements
+
+- Universal Search now uses fuzzy matching, per-word highlighting, and smoother incremental results.
+- VB IntelliSense now uses Roslyn.
+- Large workflows open, copy, and paste more responsively.
+- Toolbox ordering follows each package's XML configuration, and a package that fails to load is skipped with an error instead of crashing Studio.
+- **Options > Extensions** now manages the Remote Desktop and Citrix client extensions and provides clearer status messages.
+- Updated Akabot product naming, logos, icons, and native/managed version metadata.
+
+Fixed
+
+- A failed publish no longer crashes Studio or increments the project version.
+- Invalid project names show the correct validation message.
+- Missing or deleted main workflows, compatible `main`/`entryPoints` project settings, and **Set as Main Workflow** are handled safely.
+- Debug errors and invoked-workflow errors now identify and report the activity that actually failed.
+- Built libraries preserve `System.Type` values such as **Invoke Method > Target Type**.
+- Studio prompts before closing when files have unsaved changes.
+- License storage, backup, and diagnostic logging use consistent Windows profile paths.
+
+**Agent**
+
+- Added support for running on an already locked Windows 11 desktop when the session was locked before the Akabot service started, without an unnecessary unlock attempt.
+- Fixed invoked-workflow errors so the activity that actually failed is reported.
+- Standardized Windows profile folder resolution across Studio, Agent, Robot, and licensing components.
+- Moved license backup outside the user profile and added licensing diagnostic logs.
+- Updated Akabot branding, icons, service names, and localized resources.
+
 ## v3.2.7.1
 
 **Studio**
