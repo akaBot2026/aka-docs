@@ -9,6 +9,10 @@ displayed_sidebar: centerSidebar
 
 # Schedule
 
+:::note Using akaBot Center Cloud?
+This page describes **on-premises** akaBot Center. For Center Cloud, see [Schedule (Center Cloud)](./schedule-cloud.md). Center Cloud differs in the Execution Target (individual Agents only, no Agent Pool) and in Holiday handling (no Make-up Workday).
+:::
+
 **Schedule** allows you to run workflows automatically at planned times or recurring intervals on assigned Agents or Agent Pools. From the **Schedule** page, you can create, edit, clone, enable, disable, export, or delete schedules, as well as configure organization-wide **Holidays** and **Make-up Workdays** under **Calendar Setting**.
 
 To open the Schedule page, go to **Automation > Schedule** in the left navigation menu. The page contains two sub-tabs:
