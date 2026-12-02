@@ -45,7 +45,7 @@ Dùng khung chat và các kỹ năng /hoa-don, /ban-ke, /nhap-tay để tạo b�
 2. [Bật công cụ của trợ lý](../admin/how-to/enable-assistant-tools.md) — chỉ khi [Trợ lý AI đã được bật cho vai trò của bạn](../../troubleshooting/assistant/tools-enabled.md) chưa được đáp ứng
    1. Ở thanh bên, mục **Quản trị**, mở **Cài đặt AI** (chỉ quản trị viên, trên máy tính) và chọn tab **Trợ lý**.
    2. Mở mục **Công cụ của trợ lý** (chia nhóm: Yêu cầu và công việc, Đọc tệp, Tra cứu, Báo cáo, Trung tâm thông báo, Soạn yêu cầu, Phê duyệt). Dùng ô **Tìm công cụ** (2) để lọc; di chuột lên tên công cụ để xem nó làm gì và dành cho vai trò nào.
-      ![Mục Công cụ của trợ lý đã mở (38 công cụ): (2) ô Tìm công cụ, (3) ô Chọn tất cả công cụ và nhãn Nhạy cảm, các nhóm Yêu cầu và công việc, Đọc tệp, Tra cứu, Báo cáo, Trung tâm thông báo, Soạn yêu cầu, Phê duyệt; (4) nút Lưu cạnh Hủy thay đổi](/static/img/aka-payment-latest-admin-enable-assistant-tools.webp)
+      ![Mục Công cụ của trợ lý đã mở (38 công cụ): (2) ô Tìm công cụ, (3) ô Chọn tất cả công cụ và nhãn Nhạy cảm, các nhóm Yêu cầu và công việc, Đọc tệp, Tra cứu, Báo cáo, Trung tâm thông báo, Soạn yêu cầu, Phê duyệt; (4) nút Lưu cạnh Hủy thay đổi](/static/img/enable-assistant-tools.webp)
    3. Đánh dấu từng công cụ, ô của một nhóm, hoặc **Chọn tất cả công cụ** (3). Công cụ có nhãn **Nhạy cảm** (3) làm thay đổi dữ liệu và luôn hỏi người dùng xác nhận trong khung chat; **Đối soát đề nghị** chỉ dành cho người vận hành và quản trị viên.
    4. Bấm **Lưu** (4) ("Đã lưu các công cụ của trợ lý."), hoặc **Hủy thay đổi** để bỏ các dấu chưa lưu.
 3. [Lập đề nghị bằng trợ lý AI](how-to/create-draft.md)

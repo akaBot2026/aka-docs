@@ -3,7 +3,7 @@ title: "Choose how the assistant opens for me"
 description: "Users want the assistant to open in the Right panel or as a Floating bubble in their browser, instead of using the organization default."
 id: set-assistant-display
 sidebar_label: Choose how the assistant opens for me
-sidebar_position: 2
+sidebar_position: 3
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -42,7 +42,7 @@ The preference is saved only in the current browser; on mobile devices, the assi
 2. [Enable assistant tools](../admin/how-to/enable-assistant-tools.md) — only if [AI Assistant is enabled for your role](../../troubleshooting/assistant/tools-enabled.md) is not already satisfied
    1. In the sidebar, under **Admin**, open **AI Settings** (administrators only, on desktop) and select the **Assistant** tab.
    2. Expand **Assistant Tools** (grouped into Requests and Tasks, Read Files, Lookups, Reports, Notification Center, Draft Requests, and Approvals). Use the **Search tools** field (2) to filter; hover over a tool name to see what it does and which roles it is for.
-      ![Expanded Assistant Tools section (38 tools): (2) Search tools field, (3) Select all tools checkbox and Sensitive label, the Requests and Tasks, Read Files, Lookups, Reports, Notification Center, Draft Requests, and Approvals groups; (4) Save button next to Discard changes](/static/img/aka-payment-latest-admin-enable-assistant-tools.webp)
+      ![Expanded Assistant Tools section (38 tools): (2) Search tools field, (3) Select all tools checkbox and Sensitive label, the Requests and Tasks, Read Files, Lookups, Reports, Notification Center, Draft Requests, and Approvals groups; (4) Save button next to Discard changes](/static/img/enable-assistant-tools.webp)
    3. Select individual tools, a group's checkbox, or **Select all tools** (3). Tools labeled **Sensitive** (3) modify data and always ask the user for confirmation in the chat panel; **Reconcile proposals** is only for operators and administrators.
    4. Click **Save** (4) ("Assistant tools saved."), or **Discard changes** to discard unsaved selections.
 3. [Choose how the assistant opens in Preferences](how-to/set-assistant-display.md)

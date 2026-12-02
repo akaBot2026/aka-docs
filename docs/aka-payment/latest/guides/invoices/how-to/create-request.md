@@ -24,12 +24,12 @@ Select Ready invoices in Invoice Management, click Create Payment Request, choos
 1. Open **Invoice Management** and go to the **No Payment Request Created** tab.
 2. Select the checkboxes at the beginning of the rows (2) for the Ready invoices to pay (up to 50), or select the checkbox in the header to select all invoices on the page. The action bar displays "N selected".
 
-   ![No Payment Request Created tab: (2) checkboxes selected for two Ready invoices, the action bar showing 2 selected and Deselect, (3) the Create Payment Request button](/static/img/aka-payment-latest-invoices-create-request-select.webp)
+   ![No Payment Request Created tab: (2) checkboxes selected for two Ready invoices, the action bar showing 2 selected and Deselect, (3) the Create Payment Request button](/static/img/create-request-select.webp)
 
 3. Click **Create Payment Request** (3). The **Select Request Type** dialog opens.
 4. Select a **Request Type** (4) and fill in the overview fields it requires (for example, request purpose and payee).
 
-   ![Select Request Type dialog: (4) Request Type field, Request Purpose and Payee fields, (5) Create Payment Request button](/static/img/aka-payment-latest-invoices-create-request-dialog.webp)
+   ![Select Request Type dialog: (4) Request Type field, Request Purpose and Payee fields, (5) Create Payment Request button](/static/img/create-request-dialog.webp)
 
 5. Click **Create Payment Request** (5). The system creates a draft request with a document number and opens **Create Process** at the **Overview** step with the fields you just filled in. The request total equals the total of the invoices.
 6. Click **Continue** to go to **Expense Details**: each invoice appears as an expense line with its invoice number, description, and total prefilled. Review and edit the details, then continue as you would when creating a request: [Create a request and complete it through the Review step](../../requests/how-to/create-draft.md), then submit it at [Submit a request](../../requests/how-to/submit.md).

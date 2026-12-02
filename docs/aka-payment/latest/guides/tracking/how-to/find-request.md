@@ -16,7 +16,7 @@ Open My Requests and use tabs, search, and filters, or use global search with Ct
 
 1. In the sidebar, open **Payment Requests** → **My Requests** (1) (the requests you created).
 
-   ![My Requests page: (1) My Requests in the sidebar, (2) All tab, (3) Search field next to the filters Past 30 days, All types, All statuses](/static/img/aka-payment-latest-tracking-find-request-list.webp)
+   ![My Requests page: (1) My Requests in the sidebar, (2) All tab, (3) Search field next to the filters Past 30 days, All types, All statuses](/static/img/find-request-list.webp)
 
 2. Select the **In Progress**, **All** (2), or **Unreimbursed** tab (advances that haven't been reimbursed, showing the advanced, reimbursed, and remaining amounts).
 3. Enter a search term in the **Search** field (3), or use the time filters (the **All** tab defaults to "Past 30 days"; the **In Progress** tab defaults to "Any time"), **All types**, and, on the **All** tab, **All statuses**.

@@ -21,13 +21,13 @@ Sau khi mở đề nghị mới, thêm chi phí ở Bảng kê chi phí, điền
 
 1. Ở bước **2 Bảng kê chi phí**, bấm **Thêm chi phí** để thêm dòng thủ công, hoặc mũi tên bên cạnh: [Thêm chi phí từ hóa đơn](add-invoice-expense.md), [Nhập bộ chứng từ thành các dòng chi phí](import-bundle.md), [Áp dụng phân bổ cho tất cả chi phí](apply-expense-defaults.md). Có thể đính kèm cho cả đề nghị bằng [Đính kèm chứng từ chung cho cả đề nghị](add-shared-documents.md).
 
-   ![Bước 2 Bảng kê chi phí: (1) nút Thêm chi phí và menu mũi tên bên cạnh với Thêm từ hóa đơn, Nhập bộ chứng từ, Đối soát hàng loạt, Áp dụng cho tất cả chi phí, Kiểm tra ngân sách](/static/img/aka-payment-latest-requests-create-draft-expenses.webp)
+   ![Bước 2 Bảng kê chi phí: (1) nút Thêm chi phí và menu mũi tên bên cạnh với Thêm từ hóa đơn, Nhập bộ chứng từ, Đối soát hàng loạt, Áp dụng cho tất cả chi phí, Kiểm tra ngân sách](/static/img/create-draft-expenses.webp)
 
 2. Với dòng thêm thủ công, nhập **Mô tả chi phí** và **Tổng tiền**; mở dòng để kiểm tra mục **Phân bổ**: **Khoản mục ngân sách** (điền sẵn theo dòng đầu tiên hoặc khoản mục đang hoạt động đầu tiên), **Bộ phận chịu chi phí** (điền sẵn theo Đơn vị duyệt), **Dự án chịu chi phí** (chỉ khi ngân sách quản lý theo dự án), Cán bộ nhân viên. Đính kèm hóa đơn bằng **Đính kèm hóa đơn**.
 3. Bấm **Tiếp tục**. Bản nháp tự lưu khi bạn sửa (nhãn "Đang lưu..." rồi "Đã lưu" cạnh tên loại đề nghị).
 4. Ở bước **3 Thanh toán**, chọn **Hình thức thanh toán** (4) trong các hình thức loại đề nghị cho phép (Chuyển khoản, Tiền mặt, Bù trừ công nợ; mặc định Chuyển khoản).
 
-   ![Bước 3 Thanh toán: (4) ô Hình thức thanh toán, (5) nút Điền theo bảng kê trên bảng Người thụ hưởng, (6) dòng Tổng người thụ hưởng và nút Tiếp tục](/static/img/aka-payment-latest-requests-create-draft-payment.webp)
+   ![Bước 3 Thanh toán: (4) ô Hình thức thanh toán, (5) nút Điền theo bảng kê trên bảng Người thụ hưởng, (6) dòng Tổng người thụ hưởng và nút Tiếp tục](/static/img/create-draft-payment.webp)
 
 5. Điền bảng **Người thụ hưởng**: bấm **Điền theo bảng kê** (5) để tạo sẵn một dòng cho mỗi bên nhận từ các chi phí, hoặc **Thêm người thụ hưởng**; biểu tượng sách ở đầu dòng chọn tài khoản đã lưu trong danh bạ thanh toán. Chuyển khoản cần Số tài khoản, Tên người nhận, Tên ngân hàng và Số tiền; Tiền mặt và Bù trừ công nợ cần Tên người nhận, Số CMND/CCCD và Số tiền.
 6. Kiểm tra **Tổng người thụ hưởng** bằng **Tổng chi phí** rồi bấm **Tiếp tục** (6).

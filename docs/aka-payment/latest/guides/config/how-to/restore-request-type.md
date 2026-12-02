@@ -22,7 +22,7 @@ Open the request type, click History, then click Restore on the version you want
 1. In **Configuration** → **Request types**, open the request type you want to restore.
 2. Click **History** in the upper-right corner. The "Version history" panel lists published versions (v16, v15, …), along with the publisher and publication time.
 
-   ![Version history panel: each published version shows its version number, publication time, and publisher, with the (3) Restore button](/static/img/aka-payment-latest-config-request-type-history.webp)
+   ![Version history panel: each published version shows its version number, publication time, and publisher, with the (3) Restore button](/static/img/request-type-history.webp)
 
 3. Click **Restore** (3) on the version you want to revert to. This loads that version's content into the draft (replacing any unsaved edits) and displays "Version N restored. Save and publish to apply." No version is created yet.
 4. Review the tabs, click **Save**, then click **Publish** (and confirm) to make the restored version the new version used for newly created requests.

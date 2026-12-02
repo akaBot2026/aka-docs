@@ -17,7 +17,7 @@ In the sidebar, open Reports → Monthly Budget Plan and Actual, select a year, 
 1. In the sidebar, open **Reports** (desktop only).
 2. Select **Monthly Budget Plan and Actual** (2) (the "Monthly Budget Plan and Actual Report" page).
 
-   ![Monthly Budget Plan and Actual Report: (2) the Monthly Budget Plan and Actual item in the sidebar, (3) the By Cost Center tab and Year field next to the Budget Item field; each month has two columns, Plan and Spent, along with a Total](/static/img/aka-payment-latest-reports-plan-vs-actual-monthly.webp)
+   ![Monthly Budget Plan and Actual Report: (2) the Monthly Budget Plan and Actual item in the sidebar, (3) the By Cost Center tab and Year field next to the Budget Item field; each month has two columns, Plan and Spent, along with a Total](/static/img/plan-vs-actual-monthly.webp)
 
 3. Select the **By Cost Center** tab (3) (available only when the budget is allocated by cost center) or **By Budget Item**, then select **Year** (3).
 4. Filter by **Budget Item** (Cost Center tab) or **Organization Unit** (Budget Item tab), if needed.

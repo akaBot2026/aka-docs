@@ -16,7 +16,7 @@ displayed_sidebar: akaPaymentSidebar
 
 1. Ở thanh bên, mục **Quản trị**, mở **Thời gian làm việc** (1) (chỉ quản trị viên).
 
-   ![Trang Thời gian làm việc: (1) mục Thời gian làm việc ở thanh bên, (2) tab Giờ làm việc trong tuần với Ngày làm việc Thứ Hai đến Thứ Sáu, khung 08:00–12:00 và 13:00–17:00, nút Thêm khung giờ và lưới tuần; nút Lưu ở góc trên bên phải](/static/img/aka-payment-latest-admin-set-working-time.webp)
+   ![Trang Thời gian làm việc: (1) mục Thời gian làm việc ở thanh bên, (2) tab Giờ làm việc trong tuần với Ngày làm việc Thứ Hai đến Thứ Sáu, khung 08:00–12:00 và 13:00–17:00, nút Thêm khung giờ và lưới tuần; nút Lưu ở góc trên bên phải](/static/img/set-working-time.webp)
 
 2. Tab **Giờ làm việc trong tuần** (2): ở **Ngày làm việc**, bấm chọn các ngày từ Thứ Hai đến Chủ Nhật; ở **Giờ làm việc**, sửa các khung giờ dùng chung (mặc định 08:00–12:00 và 13:00–17:00), **Thêm khung giờ** (2) nếu cần.
 3. Để một ngày có giờ riêng, dùng lưới tuần bên dưới: kéo trên vùng trống để thêm giờ, kéo khối để dời, kéo mép khối để đổi độ dài, bấm vào khối để sửa **Từ**/**Đến** hoặc **Xóa khung giờ** rồi **Xong**.

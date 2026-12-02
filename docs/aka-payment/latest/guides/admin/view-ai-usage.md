@@ -3,7 +3,7 @@ title: "View AI token usage by user"
 description: "Administrators can view AI token usage by day and user for document processing and the assistant."
 id: view-ai-usage
 sidebar_label: View AI token usage by user
-sidebar_position: 12
+sidebar_position: 13
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -31,7 +31,7 @@ Each tab in AI Settings has its own Usage section. The data may take about 5 min
 1. [View AI token usage](how-to/view-ai-usage.md)
    1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop). Select the **Document Processing** tab (read invoices, split documents, reconcile) or the **Assistant** tab (chat window).
    2. Scroll to the bottom of the tab and open the **Usage** section (2). Its heading shows the total tokens for the selected date range.
-      ![Expanded Usage section: (2) heading with total tokens, (3) date range field, (4) Total Tokens alongside Input, Output, Model Calls, Active Users; Tokens by Day chart and a table by User with Share](/static/img/aka-payment-latest-admin-view-ai-usage.webp)
+      ![Expanded Usage section: (2) heading with total tokens, (3) date range field, (4) Total Tokens alongside Input, Output, Model Calls, Active Users; Tokens by Day chart and a table by User with Share](/static/img/view-ai-usage.webp)
    3. Select a date range in the date field (3) at the top of the section (the default is the last 30 days; dates use your organization's time zone).
    4. View **Total Tokens** (4), **Input**, **Output**, **Model Calls**, **Active Users**, the daily token usage chart, and the table by **User** with **Share**. Click the arrow on a row to view that user's daily usage.
 

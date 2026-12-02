@@ -3,7 +3,7 @@ title: "Set a Signature for Approval"
 description: "Users need a personal signature to sign when approving requests."
 id: set-signature
 sidebar_label: Set a Signature for Approval
-sidebar_position: 4
+sidebar_position: 5
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -30,10 +30,10 @@ Save a hand-drawn signature or an image in your profile.
 
 1. [Set a signature and signing password in your profile](how-to/set-signature.md)
    1. Click your user card (1) at the bottom of the sidebar → **Personal Profile**.
-      ![Personal Profile page: (1) user card at the bottom of the sidebar, (2) Signature tab next to Notifications and Preferences](/static/img/aka-payment-latest-profile-set-signature-open.webp)
+      ![Personal Profile page: (1) user card at the bottom of the sidebar, (2) Signature tab next to Notifications and Preferences](/static/img/set-signature-open.webp)
    2. Select the **Signature** tab (2) ("This image is used when you sign approvals").
    3. Click **Draw signature** (3), sign in the box using your mouse, trackpad, or finger (**Clear drawing** to start over), then click **Use this signature**; or click **Upload signature** (**Replace image** if a signature already exists) to select a PNG, JPEG, or WEBP image up to 256 KB; click **Remove signature** to delete it.
-      ![Signature card with no signature: (3) Draw signature button, with Upload signature next to it; the text "No signing password set."](/static/img/aka-payment-latest-profile-set-signature-draw.webp)
+      ![Signature card with no signature: (3) Draw signature button, with Upload signature next to it; the text "No signing password set."](/static/img/set-signature-draw.webp)
    4. If you don't have a signing password, the **Signing password** dialog opens automatically after you save the signature; enter a password with at least 6 characters and confirm it. To change it later, click the key icon in the card's top corner (the **Change signing password** dialog also asks for your current password). The page displays "Signing password set." when one is set.
 
 ## Troubleshooting

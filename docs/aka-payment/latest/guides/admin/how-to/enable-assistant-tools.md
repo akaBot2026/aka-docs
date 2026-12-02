@@ -17,7 +17,7 @@ In AI Settings, on the Assistant tab, under Assistant tools, select the tools to
 1. In the sidebar, under **Administration**, open **AI Settings** (admins only, on desktop) and select the **Assistant** tab.
 2. Expand **Assistant tools** (organized into groups: Requests and tasks, Read files, Lookup, Reports, Notification center, Compose requests, Approvals). Use the **Search tools** field (2) to filter; hover over a tool name to see what it does and which roles it is intended for.
 
-   ![Assistant tools section expanded (38 tools): (2) Search tools field, (3) Select all tools checkbox and Sensitive label, the Requests and tasks, Read files, Lookup, Reports, Notification center, Compose requests, and Approvals groups; (4) Save button beside Discard changes](/static/img/aka-payment-latest-admin-enable-assistant-tools.webp)
+   ![Assistant tools section expanded (38 tools): (2) Search tools field, (3) Select all tools checkbox and Sensitive label, the Requests and tasks, Read files, Lookup, Reports, Notification center, Compose requests, and Approvals groups; (4) Save button beside Discard changes](/static/img/enable-assistant-tools.webp)
 
 3. Select individual tools, a group's checkbox, or **Select all tools** (3). Tools labeled **Sensitive** (3) change data and always ask the user for confirmation in the chat panel; **Reconcile requests** is only for operators and admins.
 4. Click **Save** (4) ("Assistant tools saved."), or **Discard changes** to discard unsaved selections.
