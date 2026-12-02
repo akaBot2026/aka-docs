@@ -27,7 +27,7 @@ Báo cáo Kế hoạch và thực hiện ngân sách.
 
 1. [Mở báo cáo kế hoạch và thực hiện ngân sách](how-to/review-budget.md)
    1. Ở thanh bên mở **Báo cáo** (1).
-      ![Báo cáo kế hoạch và thực hiện ngân sách: (1) nhóm Báo cáo ở thanh bên, (2) mục Kế hoạch và thực hiện ngân sách, (3) tab Theo đơn vị chịu chi phí cạnh Theo mục ngân sách và Báo cáo chi tiết, (4) bộ chọn tháng cạnh ô Mục ngân sách; bảng Số đầu kì, Đã sử dụng, Đang xử lý, Tổng ngân sách, Tổng ngân sách lũy kế, % sử dụng](/static/img/aka-payment-latest-reports-budget-vs-actual.webp)
+      ![Báo cáo kế hoạch và thực hiện ngân sách: (1) nhóm Báo cáo ở thanh bên, (2) mục Kế hoạch và thực hiện ngân sách, (3) tab Theo đơn vị chịu chi phí cạnh Theo mục ngân sách và Báo cáo chi tiết, (4) bộ chọn tháng cạnh ô Mục ngân sách; bảng Số đầu kì, Đã sử dụng, Đang xử lý, Tổng ngân sách, Tổng ngân sách lũy kế, % sử dụng](/static/img/budget-vs-actual.webp)
    2. Chọn **Kế hoạch và thực hiện ngân sách** (2) (trang "Báo cáo kế hoạch và thực hiện ngân sách").
    3. Chuyển giữa các tab **Theo đơn vị chịu chi phí** (3), **Theo mục ngân sách**, **Báo cáo chi tiết**.
    4. Chọn khoảng tháng ở bộ chọn tháng (4) (mặc định tháng hiện tại; tối đa 24 tháng, nếu sai hiện "Chọn khoảng tối đa 24 tháng, tháng bắt đầu không sau tháng kết thúc."). Lọc theo **Mục ngân sách** (tab đơn vị và chi tiết) hoặc **Đơn vị tổ chức** (tab mục ngân sách và chi tiết) nếu cần.
