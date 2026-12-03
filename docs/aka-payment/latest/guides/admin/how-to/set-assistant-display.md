@@ -17,7 +17,7 @@ In AI Settings, on the Assistant tab, under Assistant display, select Right pane
 1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop) and select the **Assistant** tab.
 2. Expand **Assistant display** (2).
 
-   ![Assistant display section expanded: (2) section heading, (3) the Right panel and Floating bubble options, (4) the Save button](/static/img/aka-payment-latest-admin-set-assistant-display.webp)
+   ![Assistant display section expanded: (2) section heading, (3) the Right panel and Floating bubble options, (4) the Save button](/static/img/set-assistant-display.webp)
 
 3. Select **Right panel** (3) (opens from the button in the top bar) or **Floating bubble** (3) (a draggable bubble that can be moved anywhere and opens a floating chat panel right beside it).
 4. Click **Save** (4). This is the organization default; each person can change it in **Personal profile** → **Preferences** ([Choose how the assistant opens in Preferences](../../profile/how-to/set-assistant-display.md)), and on mobile, the assistant always opens in the **Right panel**.

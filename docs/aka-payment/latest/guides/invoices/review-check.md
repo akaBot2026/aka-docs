@@ -3,7 +3,7 @@ title: "Handle rejected, interrupted, or manually entered invoices"
 description: "Learn why an invoice is not Ready and how to handle it: retry, enter invoice details manually, or override the check result."
 id: review-check
 sidebar_label: Handle rejected, interrupted, or manually entered invoices
-sidebar_position: 4
+sidebar_position: 5
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -37,7 +37,7 @@ Each invoice goes through three checks: Is an invoice, Read invoice, and Tax por
 
 1. [Review check results and handle invoices that are stuck](how-to/review-check.md)
    1. In **Invoice Management**, hover over the invoice number to view **Checks** (1): **Is an invoice**, **Read invoice**, then **Tax portal lookup** (when there is no result yet, a lookup is in progress, or processing stopped at this check), or each individual e-invoice portal result. Each item has a result:
-      ![Quick-view card shown when hovering over the invoice number: Type, File, Source information, and (1) Checks with Is an invoice: Passed, Read invoice: Passed, Tax portal lookup: Not checked](/static/img/aka-payment-latest-invoices-review-check-hover.webp)
+      ![Quick-view card shown when hovering over the invoice number: Type, File, Source information, and (1) Checks with Is an invoice: Passed, Read invoice: Passed, Tax portal lookup: Not checked](/static/img/review-check-hover.webp)
    2. Click the row to open the invoice. The check panel shows why processing stopped: "Not an invoice," "Invalid on the tax portal," or "Stopped at file classification / invoice reading / tax portal lookup," along with the **Tax portal lookup result**.
    3. For **Interrupted** status: click **Retry** to rerun the check that stopped.
    4. For **Manual input required** status (or Ready when the extracted data is incorrect): edit the fields in the **Invoice information** card, click **Add row** to add an item if needed, then click **Save**. If **Validate on e-Invoice Portal** is enabled for the source (and the invoice has not already been verified by the source), the invoice changes to **Looking up** while it is checked again; otherwise, it changes to **Ready** immediately.

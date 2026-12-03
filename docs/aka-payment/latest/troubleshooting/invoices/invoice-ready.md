@@ -14,7 +14,7 @@ Invoices that have passed the checks (or been overridden or entered manually) ar
 **Check:** In Invoice Management, the invoice's Status column shows "Ready" and its row checkbox is enabled.
 
 
-![Invoice detail page header with the Ready status label highlighted](/static/img/aka-payment-latest-invoices-invoice-ready.webp)
+![Invoice detail page header with the Ready status label highlighted](/static/img/invoice-ready.webp)
 
 Invoices automatically progress through the statuses Received → Classifying → Reading → Lookup (only when Check on E-invoice Portal is enabled for the source) → Ready, without requiring anyone to take action. If processing stops at "Manual Entry Required," "Interrupted," or "Rejected," the invoice must be handled manually (entered manually, **Retried**, or **Overridden**) before it can move to Ready.
 

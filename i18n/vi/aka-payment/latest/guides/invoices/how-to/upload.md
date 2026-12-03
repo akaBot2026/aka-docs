@@ -23,12 +23,12 @@ displayed_sidebar: akaPaymentSidebar
 
 1. Mở **Quản lý hóa đơn** (1) ở thanh bên.
 
-   ![Trang Quản lý hóa đơn: (1) mục Quản lý hóa đơn ở thanh bên, (2) nút Tải lên trên thẻ nguồn Người dùng tải lên](/static/img/aka-payment-latest-invoices-upload-source-card.webp)
+   ![Trang Quản lý hóa đơn: (1) mục Quản lý hóa đơn ở thanh bên, (2) nút Tải lên trên thẻ nguồn Người dùng tải lên](/static/img/upload-source-card.webp)
 
 2. Trên thẻ nguồn **Người dùng tải lên** ("Tệp XML/PDF do người dùng tải lên"), bấm **Tải lên** (2). Hộp thoại **Tải hóa đơn lên** mở ra.
 3. Kéo thả hoặc chọn tệp (3): XML, PDF, ảnh PNG/JPEG/HEIC/HEIF, hoặc tệp zip chứa chúng (tối đa 200 tệp). Danh sách **Tệp đã chọn** hiện từng tệp; tệp không hợp lệ hiện lý do, bấm dấu X để gỡ. Muốn thêm tệp, kéo thả hoặc **chọn tệp** lần nữa ở ô **Thêm tệp** phía trên danh sách.
 
-   ![Hộp thoại Tải hóa đơn lên: (3) ô "Kéo thả tệp vào đây, hoặc chọn tệp", (4) nút Tải lên](/static/img/aka-payment-latest-invoices-upload-dialog.webp)
+   ![Hộp thoại Tải hóa đơn lên: (3) ô "Kéo thả tệp vào đây, hoặc chọn tệp", (4) nút Tải lên](/static/img/upload-dialog.webp)
 
 4. Bấm **Tải lên** (4). Thông báo "Đã gửi N hóa đơn để đọc". Nếu mọi tệp được nhận, hộp thoại đóng; nếu có tệp trùng, hộp thoại ở lại và liệt kê chúng dưới **Đã có trong hộp thư** (các tệp khác vẫn được gửi), bấm **Hủy** để đóng.
 5. Theo dõi hóa đơn mới trong danh sách: trạng thái tự chuyển Đã nhận → Đang phân loại → Đang đọc → (Đang tra cứu) → **Sẵn sàng**, không cần tải lại trang. Hóa đơn XML thường Sẵn sàng sau vài giây; tệp không phải hóa đơn thành **Bị từ chối**.

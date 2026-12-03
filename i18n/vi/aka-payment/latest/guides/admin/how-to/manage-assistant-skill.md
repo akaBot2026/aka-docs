@@ -17,7 +17,7 @@ displayed_sidebar: akaPaymentSidebar
 1. Ở thanh bên, mục **Quản trị**, mở **Cài đặt AI** (chỉ quản trị viên, trên máy tính) và chọn tab **Trợ lý**.
 2. Mở mục **Kỹ năng** (4 kỹ năng có sẵn có nhãn **Có sẵn**; mỗi dòng có công tắc bật/tắt (2); nếu trợ lý còn thiếu công cụ mà kỹ năng cần, dòng hiện "Cần bật công cụ:" (2) kèm tên công cụ).
 
-   ![Mục Kỹ năng đã mở: bốn kỹ năng có sẵn (/ban-ke, /bao-cao, /hoa-don, /nhap-tay), mỗi dòng có (2) công tắc bật/tắt và dòng Cần bật công cụ; (3) nút Thêm kỹ năng và biểu tượng bút để sửa, cạnh biểu tượng Khôi phục mặc định](/static/img/aka-payment-latest-admin-manage-assistant-skill.webp)
+   ![Mục Kỹ năng đã mở: bốn kỹ năng có sẵn (/ban-ke, /bao-cao, /hoa-don, /nhap-tay), mỗi dòng có (2) công tắc bật/tắt và dòng Cần bật công cụ; (3) nút Thêm kỹ năng và biểu tượng bút để sửa, cạnh biểu tượng Khôi phục mặc định](/static/img/manage-assistant-skill.webp)
 
 3. Bấm **Thêm kỹ năng** (3) (tối đa 50 kỹ năng mỗi tổ chức), hoặc biểu tượng bút (3) ở dòng để sửa. Hộp thoại có **Tên**, **Lệnh** (người dùng gõ /lệnh trong khung chat; chữ thường, số và dấu gạch ngang (-), không trùng lệnh khác), **Khi nào dùng**, **Các bước** (gõ @ để chèn một công cụ) và công tắc **Hiện trên màn hình chào**.
 4. Bấm **Lưu** ("Đã lưu kỹ năng.").

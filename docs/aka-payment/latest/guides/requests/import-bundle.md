@@ -3,7 +3,7 @@ title: "Import an entire document bundle at once"
 description: "Users have multiple invoices and supporting documents and want to create expense lines at the same time."
 id: import-bundle
 sidebar_label: Import an entire document bundle at once
-sidebar_position: 8
+sidebar_position: 9
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -40,9 +40,9 @@ Upload a bundle of files or a zip file to create multiple expense lines.
    If this is not satisfied: follow [Start a new request and complete the Overview step](how-to/start-draft.md) below.
 2. [Start a new request and complete the Overview step](how-to/start-draft.md) — only if [A draft request is open](../../troubleshooting/requests/draft-open.md) is not satisfied
    1. Click **Create Payment Request** at the top of the page (this opens the default request type); the arrow next to it opens a list of enabled request types to browse and select from (sample data: Payment, Advance, Reimbursement, Prepayment, Other Payment; the actual list is configured by an administrator). A draft is created immediately.
-      ![Top of the My Requests page: (1) the Create Payment Request button and the request type list opened from the adjacent arrow (Payment, Advance, Reimbursement, Prepayment, Other Payment)](/static/img/aka-payment-latest-requests-start-draft-button.webp)
+      ![Top of the My Requests page: (1) the Create Payment Request button and the request type list opened from the adjacent arrow (Payment, Advance, Reimbursement, Prepayment, Other Payment)](/static/img/start-draft-button.webp)
    2. In **1 Overview**, enter the **Request Purpose** (2); check **Requester** (you), **Approving Unit** (your unit), **Payee** (pre-filled), and other fields such as Request Date, Document Number, Company, Budget Period, Payment Deadline, and Request Description. The Approving Unit is also the default Cost Center for expense lines.
-      ![Step 1, Overview, of the draft: (2) the Request Purpose field; Requester, Approving Unit, Budget Period, and Payee are pre-filled; (3) the Continue button](/static/img/aka-payment-latest-requests-start-draft-overview.webp)
+      ![Step 1, Overview, of the draft: (2) the Request Purpose field; Requester, Approving Unit, Budget Period, and Payee are pre-filled; (3) the Continue button](/static/img/start-draft-overview.webp)
    3. Click **Continue** (3) to go to **2 Expense Breakdown**.
 3. [Import a document bundle as expense lines](how-to/import-bundle.md)
    1. In **2 Expense Breakdown**, click the arrow next to **Add Expense**, then select **Import Document Bundle**.

@@ -68,7 +68,7 @@ Availability requirements: check plan and permission requirements
    5. Click **Test connection** and wait for "Connection successful" (optional, but recommended; the button is available only after all required information has been entered).
    6. Click **Add**. The mailbox appears in the list with a status (Connected, Authentication error, Unable to connect, Not synced); the pencil (**Edit**) and trash (**Remove**) icons appear at the end of the row.
    7. After the mailbox is added, the system scans it according to the **Sync frequency**. The first scan only records the mailbox's current position: existing messages are not imported; only new messages are read. Each attachment in a supported format (XML, PDF, or image) becomes an **Email** source invoice in **Invoice Management**, assigned to the mailbox's unit, and then goes through the same validation steps as an uploaded invoice.
-   8. To scan immediately instead of waiting for the schedule, an administrator or operator can click **Check email now** on the **Email** tab at the top of **Invoice Management**. When finished, the tab displays "Complete: N messages read, M attachments added."
+   8. To scan immediately instead of waiting for the schedule, an administrator or operator can click **Sync now** on the **Email** tab at the top of **Invoice Management**. The tab displays "Syncing…" until all mailboxes have finished scanning, then shows the most recent sync time.
 
 ## Notes
 

@@ -21,7 +21,7 @@ At the Review step, click Submit request. The system opens the first approval st
 
 1. Open the draft request at **4 Review** and check that its status is "Ready to submit" (1). If it isn't ready, the page displays "There are unresolved checks."
 
-   ![Step 4 Review: (1) Ready to submit label, (2) Checks section for each expense, (3) Submit request button](/static/img/aka-payment-latest-requests-submit-review.webp)
+   ![Step 4 Review: (1) Ready to submit label, (2) Checks section for each expense, (3) Submit request button](/static/img/submit-review.webp)
 
 2. Review the **Checks** section (2) and resolve all blocking issues, such as missing required supporting documents ("Missing required supporting documents: …"), incomplete reconciliation ("Not reconciled. Attach supporting documents and reconcile.") or reconciliation in progress ("Reconciliation in progress. Submit when reconciliation is complete.").
 3. Click **Submit request** (3).

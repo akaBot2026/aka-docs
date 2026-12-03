@@ -21,12 +21,12 @@ Open a request type, edit its tabs, and click Save and then Publish. If publishi
 
 1. In the sidebar, under **Configuration**, open **Request Types** (1).
 
-   ![Request Types page: (1) Request Types in the sidebar, (2) Add Request Type button next to Import from JSON; table with Code, Name, Type, Step Count, Usage, Default, Version columns and a pencil icon for editing](/static/img/aka-payment-latest-config-request-type-list.webp)
+   ![Request Types page: (1) Request Types in the sidebar, (2) Add Request Type button next to Import from JSON; table with Code, Name, Type, Step Count, Usage, Default, Version columns and a pencil icon for editing](/static/img/request-type-list.webp)
 
 2. Click a request type to edit it, or click **Add Request Type** (2) (or **Import from JSON**) to create one; click **Duplicate** to copy an existing request type.
 3. In the **Settings** tab (tab bar, 3), edit Identity (Code and Name are required), Usage Scope, and Behavior (payment method, payee, Budget Check, Require Approval Signature, Completion Commitment, and the Excel Expense Breakdown template). The **Type** field cannot be changed after a request has been created for the request type ("The type cannot be changed after a request has been created.").
 
-   ![Edit request type TT · Payment page: Published v1 label, History button, (8) Publish button; (3) tab bar with Settings, Request Flow, Approval Flow, Payment Request Form; Settings tab open to Identity](/static/img/aka-payment-latest-config-request-type-editor.webp)
+   ![Edit request type TT · Payment page: Published v1 label, History button, (8) Publish button; (3) tab bar with Settings, Request Flow, Approval Flow, Payment Request Form; Settings tab open to Identity](/static/img/request-type-editor.webp)
 
 4. In the **Request Flow** tab (tab bar, 3), open each requester step (Overview, Expense Breakdown, Payment, Review) to edit it. The Expense Breakdown step has field groups, a "Required Documents" section (each document type has a **Required** checkbox; documents required by a reconciliation rule are always required), and a **Reconciliation** section with the **Enable Reconciliation** toggle, **Add Rule**, **Add Shared Rule**, and **Copy from Request Type** buttons (shared rules: [Create and edit shared reconciliation rules](manage-reconciliation-rule.md)).
 5. In the **Approval Flow** tab (tab bar, 3), arrange the steps (each step is assigned to an approval group and must have a name); you can also click **Copy from…** to copy from another request type. Under **Advanced Settings** for a step, enable **Skip when the approver is the requester** or **Adjust Budget Allocation** (the approver for that step can edit the allocation; see [Adjust budget allocation during approval](../../approvals/how-to/adjust-allocation.md)).

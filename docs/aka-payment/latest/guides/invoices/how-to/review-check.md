@@ -24,7 +24,7 @@ Open an invoice to see which check stopped. Click Retry for an interruption, or 
    - Running: Waiting, Running.
    - Completed: Passed, Partially matched, Overridden, Not checked.
 
-   ![Quick-view card displayed when hovering over an invoice number: Type, File, Source information, and (1) the Checks section with Is an invoice: Passed, Read invoice: Passed, Tax portal lookup: Not checked](/static/img/aka-payment-latest-invoices-review-check-hover.webp)
+   ![Quick-view card displayed when hovering over an invoice number: Type, File, Source information, and (1) the Checks section with Is an invoice: Passed, Read invoice: Passed, Tax portal lookup: Not checked](/static/img/review-check-hover.webp)
 
 2. Click the row to open the invoice. The check panel explains why processing stopped: "Not an invoice," "Invalid on the tax portal," or "Stopped at the file classification / invoice reading / tax portal lookup step," along with the **Tax portal lookup result**.
 3. **Interrupted** status: click **Retry** to rerun the step that stopped.

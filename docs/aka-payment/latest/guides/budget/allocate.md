@@ -39,11 +39,11 @@ Limits are the basis for the request's Remaining amount and Budget Check.
 
 1. [Allocate a budget for a period](how-to/allocate.md)
    1. In the sidebar, under **Budget Management**, open **Budget Allocation** (1) (the "Budget" page; operators and administrators only, desktop only).
-      ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields next to the Entity field, (3) Allocate button](/static/img/aka-payment-latest-budget-allocate-filters.webp)
+      ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields next to the Entity field, (3) Allocate button](/static/img/allocate-filters.webp)
    2. Select **Year**, **Month** (2), **Entity**, and **Project** if the budget is allocated by project.
    3. Click **Allocate** (3) to open the "New Allocation" table for the selected period: rows are categories, columns are entities; leave a cell blank to keep its value unchanged; enter 0 to allocate zero. For project-based allocation, select **Project** first ("Select a project to get started.").
    4. Enter the amounts (4), then click **Save N changes** (4) (or **Cancel**).
-      ![New Allocation table for period 11-2026: rows are categories, columns are entities; (4) an amount field and the Save N changes button](/static/img/aka-payment-latest-budget-allocate-new.webp)
+      ![New Allocation table for period 11-2026: rows are categories, columns are entities; (4) an amount field and the Save N changes button](/static/img/allocate-new.webp)
    5. To edit or delete an existing row, use **Edit Allocation** or **Delete Allocation** on the row (deletion cannot be undone).
    6. To enable or disable project-based allocation, click the arrow next to **Allocate** → **Budget Allocation Dimensions** (Budget Category and Entity are always enabled). To enter multiple rows using Excel, see [Import budget allocations from Excel](how-to/import-allocations.md).
 

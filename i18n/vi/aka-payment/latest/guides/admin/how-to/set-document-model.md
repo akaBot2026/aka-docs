@@ -16,7 +16,7 @@ displayed_sidebar: akaPaymentSidebar
 
 1. Ở thanh bên, mục **Quản trị**, mở **Cài đặt AI** (chỉ quản trị viên, trên máy tính) và chọn tab **Xử lý chứng từ** (1).
 
-   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Xử lý chứng từ; thẻ Mô hình xử lý chứng từ với (2) hai lựa chọn AkaPayment AI (Khuyến nghị) và Nhà cung cấp AI của bạn, nút Lưu](/static/img/aka-payment-latest-admin-set-document-model.webp)
+   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Xử lý chứng từ; thẻ Mô hình xử lý chứng từ với (2) hai lựa chọn AkaPayment AI (Khuyến nghị) và Nhà cung cấp AI của bạn, nút Lưu](/static/img/set-document-model.webp)
 
 2. Ở thẻ **Mô hình xử lý chứng từ**, chọn **AkaPayment AI** (khuyến nghị, không cần key) hoặc **Nhà cung cấp AI của bạn** (2).
 3. Nếu chọn nhà cung cấp riêng: chọn **Nhà cung cấp** (OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Qwen), chọn hoặc nhập mã ở ô **Mô hình** (mô hình phải đọc được ảnh) và nhập **API key**; chỉ dùng **Nâng cao** → **Base URL** cho máy chủ tương thích OpenAI hoặc proxy.

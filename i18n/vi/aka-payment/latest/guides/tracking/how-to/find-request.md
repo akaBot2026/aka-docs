@@ -16,7 +16,7 @@ Mở Đề nghị của tôi và dùng tab, tìm kiếm, bộ lọc; hoặc dùn
 
 1. Ở thanh bên mở **Đề nghị thanh toán** → **Đề nghị của tôi** (1) (các đề nghị bạn đã tạo).
 
-   ![Trang Đề nghị của tôi: (1) mục Đề nghị của tôi ở thanh bên, (2) tab Tất cả, (3) ô Tìm kiếm cạnh các bộ lọc 30 ngày qua, Tất cả loại, Tất cả trạng thái](/static/img/aka-payment-latest-tracking-find-request-list.webp)
+   ![Trang Đề nghị của tôi: (1) mục Đề nghị của tôi ở thanh bên, (2) tab Tất cả, (3) ô Tìm kiếm cạnh các bộ lọc 30 ngày qua, Tất cả loại, Tất cả trạng thái](/static/img/find-request-list.webp)
 
 2. Chọn tab **Đang xử lý**, **Tất cả** (2) hoặc **Chưa hoàn ứng** (các khoản tạm ứng chưa hoàn ứng, với số tiền tạm ứng, đã hoàn và còn lại).
 3. Gõ vào ô **Tìm kiếm** (3) hoặc dùng các bộ lọc thời gian (tab **Tất cả** mặc định "30 ngày qua", tab **Đang xử lý** "Mọi thời điểm"), **Tất cả loại** và, ở tab **Tất cả**, **Tất cả trạng thái**.

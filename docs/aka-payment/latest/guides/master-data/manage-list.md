@@ -3,7 +3,7 @@ title: "Update shared master data"
 description: "An administrator wants to add or edit a master data record: a supplier, bank, expense type, budget item, or project."
 id: manage-list
 sidebar_label: Update shared master data
-sidebar_position: 2
+sidebar_position: 3
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -37,7 +37,7 @@ There are 14 shared master data catalogs on one screen; 12 are under Configurati
 
 1. [Add or edit a master data record](how-to/manage-list.md)
    1. Open the catalog: in the sidebar, go to **Configuration** → **Master Data**, then select a catalog (1) (Suppliers, Banks, Expense Types, Beneficiary Accounts, and so on). **Budget Items** and **Projects** are under **Budget Management**.
-      ![Supplier catalog: (1) Suppliers under Master Data in the sidebar, (2) Search field, (3) Add supplier button beside the actions dropdown; table columns for Name, Tax ID, Phone, Address, and Status](/static/img/aka-payment-latest-master-data-supplier-list.webp)
+      ![Supplier catalog: (1) Suppliers under Master Data in the sidebar, (2) Search field, (3) Add supplier button beside the actions dropdown; table columns for Name, Tax ID, Phone, Address, and Status](/static/img/supplier-list.webp)
    2. Use the **Search** field (2) to find an existing record (for Suppliers and Beneficiary Accounts, enter a few characters; Beneficiary Accounts can also be filtered by type).
    3. Click the **Add …** button (3) on the toolbar (for example, **Add supplier**: Name, Tax ID, Address, Phone, Email; **Add new account** for beneficiary accounts; **Add item** / **Add project**: Name, Description), or click the pencil icon for **Edit record** on a row; then click **Save**.
    4. To remove an item from selection lists without deleting it, use **Stop using** on the row (and **Use again** to reactivate it). The Invoice document type can't be deactivated.

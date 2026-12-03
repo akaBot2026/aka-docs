@@ -3,7 +3,7 @@ title: "Choose AI for Invoice Reading and Document Processing"
 description: "Administrators can choose the AI model used to read invoices, split document packages, and check reconciliation rules: AkaPayment AI or the company's AI account."
 id: set-document-model
 sidebar_label: Choose AI for Invoice Reading and Document Processing
-sidebar_position: 10
+sidebar_position: 11
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -39,7 +39,7 @@ This model handles all AI tasks for documents (invoice reading, splitting docume
 
 1. [Choose an AI model for document processing](how-to/set-document-model.md)
    1. In the sidebar, under **Administration**, open **AI Settings** (administrators only; desktop) and select the **Document Processing** tab (1).
-      ![AI Settings page: (1) AI Settings in the sidebar and the Document Processing tab; the Document Processing Model card with (2) the AkaPayment AI (Recommended) and Your AI Provider options, and the Save button](/static/img/aka-payment-latest-admin-set-document-model.webp)
+      ![AI Settings page: (1) AI Settings in the sidebar and the Document Processing tab; the Document Processing Model card with (2) the AkaPayment AI (Recommended) and Your AI Provider options, and the Save button](/static/img/set-document-model.webp)
    2. On the **Document Processing Model** card, select **AkaPayment AI** (recommended; no key required) or **Your AI Provider** (2).
    3. If you choose your own provider: select a **Provider** (OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Qwen), select or enter a model ID in the **Model** field (the model must be able to read images), and enter an **API key**; use **Advanced** → **Base URL** only for OpenAI-compatible servers or proxies.
    4. Click **Save**. For your own provider, the page displays "Validating… This may take a minute or two."; after validation succeeds, the model is applied ("Model applied.").

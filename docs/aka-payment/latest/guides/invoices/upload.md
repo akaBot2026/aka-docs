@@ -3,7 +3,7 @@ title: "Upload Incoming Invoices to Invoice Management"
 description: "Users want to add invoice files (XML, PDF, images, or ZIP files) to Invoice Management so the system can automatically read and validate them before creating a request."
 id: upload
 sidebar_label: Upload Incoming Invoices to Invoice Management
-sidebar_position: 5
+sidebar_position: 6
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -60,10 +60,10 @@ Availability requirements: check the plan and permission requirements
    7. Click **Save changes**. If you have a unit selected and have changed a setting that applies to the entire organization, the **Apply to all business units?** dialog lists the changes; click **Save and apply to all**. The confirmation message "Invoice source settings saved" appears.
 3. [Upload invoice files to Invoice Management](how-to/upload.md)
    1. Open **Invoice Management** (1) from the sidebar.
-      ![Invoice Management page: (1) Invoice Management in the sidebar, (2) Upload button on the User Uploads source card](/static/img/aka-payment-latest-invoices-upload-source-card.webp)
+      ![Invoice Management page: (1) Invoice Management in the sidebar, (2) Upload button on the User Uploads source card](/static/img/upload-source-card.webp)
    2. On the **User Uploads** source card ("XML/PDF files uploaded by users"), click **Upload** (2). The **Upload invoices** dialog opens.
    3. Drag and drop files or select them (3): XML, PDF, PNG/JPEG/HEIC/HEIF images, or a ZIP file containing these formats (up to 200 files). The **Selected files** list shows each file; invalid files display a reason. Click X to remove a file. To add more files, drag and drop them or click **select files** again in the **Add files** area above the list.
-      ![Upload invoices dialog: (3) "Drag files here, or select files" area, (4) Upload button](/static/img/aka-payment-latest-invoices-upload-dialog.webp)
+      ![Upload invoices dialog: (3) "Drag files here, or select files" area, (4) Upload button](/static/img/upload-dialog.webp)
    4. Click **Upload** (4). The message "N invoices submitted for reading" appears. If all files are accepted, the dialog closes; if there are duplicate files, the dialog remains open and lists them under **Already in inbox** (the other files are still submitted). Click **Cancel** to close the dialog.
    5. Track new invoices in the list: their status changes automatically from Received → Classifying → Reading → (Checking) → **Ready**, without requiring a page refresh. XML invoices are typically Ready within a few seconds; files that are not invoices are marked **Rejected**.
 

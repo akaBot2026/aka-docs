@@ -21,7 +21,7 @@ displayed_sidebar: akaPaymentSidebar
 
 1. Mở đề nghị nháp ở bước **4 Xem lại** và kiểm tra trạng thái "Sẵn sàng nộp" (1) (nếu chưa đủ điều kiện, trang ghi "Vẫn còn điểm kiểm tra chưa được xử lý.").
 
-   ![Bước 4 Xem lại: (1) nhãn Sẵn sàng nộp, (2) mục Kiểm tra với từng chi phí, (3) nút Nộp đề nghị](/static/img/aka-payment-latest-requests-submit-review.webp)
+   ![Bước 4 Xem lại: (1) nhãn Sẵn sàng nộp, (2) mục Kiểm tra với từng chi phí, (3) nút Nộp đề nghị](/static/img/submit-review.webp)
 
 2. Đọc mục **Kiểm tra** (2) và xử lý mọi điểm chặn như thiếu chứng từ bắt buộc ("Thiếu chứng từ bắt buộc: …"), chưa đối soát ("Chưa đối soát. Hãy đính kèm chứng từ và đối soát.") hoặc đang đối soát ("Đang đối soát. Hãy gửi khi đối soát xong.").
 3. Bấm **Nộp đề nghị** (3).

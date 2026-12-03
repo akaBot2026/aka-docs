@@ -16,7 +16,7 @@ In Working Time, select the working days and hours for the week, add holidays or
 
 1. In the sidebar, under **Administration**, open **Working Time** (1) (administrators only).
 
-   ![Working Time page: (1) Working Time in the sidebar, (2) Weekly Working Hours tab with Monday through Friday selected as working days, time slots of 08:00–12:00 and 13:00–17:00, the Add Time Slot button, and the weekly grid; Save button in the upper-right corner](/static/img/aka-payment-latest-admin-set-working-time.webp)
+   ![Working Time page: (1) Working Time in the sidebar, (2) Weekly Working Hours tab with Monday through Friday selected as working days, time slots of 08:00–12:00 and 13:00–17:00, the Add Time Slot button, and the weekly grid; Save button in the upper-right corner](/static/img/set-working-time.webp)
 
 2. On the **Weekly Working Hours** tab (2): under **Working Days**, select days from Monday through Sunday; under **Working Hours**, edit the shared time slots (08:00–12:00 and 13:00–17:00 by default), and click **Add Time Slot** (2) if needed.
 3. To set custom hours for a day, use the weekly grid below: drag across an empty area to add a time slot, drag a block to move it, drag its edge to change its duration, or click the block to edit **From**/**To** or **Delete Time Slot**, then click **Done**.

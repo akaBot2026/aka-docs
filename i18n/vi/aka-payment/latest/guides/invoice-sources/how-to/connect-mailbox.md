@@ -23,7 +23,7 @@ Chọn đơn vị, bấm Thêm hòm thư ở thẻ Email, nhập địa chỉ, c
 5. Bấm **Kiểm tra kết nối** và chờ "Kết nối thành công" (không bắt buộc nhưng nên làm; nút chỉ bấm được khi đã điền đủ thông tin).
 6. Bấm **Thêm**. Hòm thư hiện trong danh sách với trạng thái (Đã kết nối, Lỗi xác thực, Không kết nối được, Chưa đồng bộ); nút bút chì (**Sửa**) và thùng rác (**Gỡ**) ở cuối dòng.
 7. Sau khi thêm, hệ thống quét hòm thư theo **Tần suất đồng bộ**. Lần quét đầu chỉ ghi lại vị trí hiện tại của hòm thư: thư đã có trước đó không được nhập, chỉ thư đến sau mới được đọc. Mỗi tệp đính kèm có định dạng được nhận (XML, PDF, ảnh) thành một hóa đơn nguồn **Email** trong **Quản lý hóa đơn**, thuộc đơn vị của hòm thư, rồi đi qua các bước kiểm tra như hóa đơn tải lên.
-8. Muốn quét ngay không chờ lịch, quản trị viên hoặc người vận hành bấm **Kiểm tra email ngay** trên thẻ **Email** ở đầu **Quản lý hóa đơn**. Khi xong, thẻ báo "Hoàn tất: đã đọc N thư, thêm M tệp đính kèm."
+8. Muốn quét ngay không chờ lịch, quản trị viên hoặc người vận hành bấm **Đồng bộ ngay** trên thẻ **Email** ở đầu **Quản lý hóa đơn**. Thẻ hiện "Đang đồng bộ…" cho tới khi các hòm thư quét xong, rồi báo thời điểm đồng bộ gần nhất.
 
 Unverified: bước 7–8 mô tả tính năng chưa phát hành (tính đến ngày 2026-11-09); hiện hóa đơn qua email chưa về danh sách. Bản sắp tới cũng bỏ "Thời gian thực" khỏi tần suất Email và đổi hộp thoại thêm hòm thư (chọn Microsoft / Google / OAuth, nhập JSON ứng dụng, "Đăng nhập bằng Microsoft"); bước 2–6 sẽ được cập nhật khi tính năng phát hành.
 
