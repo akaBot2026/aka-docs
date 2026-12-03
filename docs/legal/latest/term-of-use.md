@@ -146,6 +146,8 @@ Akabot does not control the operations of third-party service providers.
 
 Changes to a third party's APIs, models, rate limits, pricing, availability, security policies, or data policies may affect Product functionality.
 
+**Google services.** The [Privacy and Data Processing Policy, Section 10.1](./privacy-and-data-processing-policy.md) explains how Akabot handles data received through Google sign-in and Google connections.
+
 ## 13. Security
 
 Akabot applies appropriate security measures during Product design and development.

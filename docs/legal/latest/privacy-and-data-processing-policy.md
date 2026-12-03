@@ -183,6 +183,20 @@ Data is shared with a third party only when:
 
 A recipient of shared data is obligated to protect Customer Data consistent with this Policy and applicable law.
 
+### 10.1. Google User Data
+
+This section applies when you sign in with Google or connect Gmail, Google Calendar, Drive, Sheets or Docs to Akabot Suite through a Google OAuth client operated by Akabot.
+
+- **Access:** sign-in uses your Google account identifier, email address, name and basic profile. Connections can read, create, change, send, share or delete email, calendar events, files, spreadsheets and documents, within the permissions you grant. Deletion can be permanent.
+- **Use:** we use this data only to sign you in, run the connections and automations that you or your company configure, show activity history, troubleshoot failures, protect the service and comply with the law. We do not use it for advertising or lending, or to create, train or improve AI or machine learning models.
+- **Storage:** we store account details, encrypted connection credentials, trigger state, logs, and activity history and events, which can contain Google content.
+- **Sharing:** we do not sell this data. We transfer it only to your company's authorized users and automations, to services (including AI providers) that your company chooses and with the required consent, to providers hosting the service, for security or legal reasons, or in a merger, acquisition or sale of assets with your explicit prior consent. Our personnel do not read it unless you agree to the viewing of specific data, security or the law requires it, or it is aggregated and anonymized for internal operations.
+- **Protection:** data is encrypted in transit over the internet, and connection credentials are encrypted at rest.
+- **Retention and deletion:** deleting a connection removes its stored credentials. Activity history is not deleted automatically after a fixed period. To request deletion, use the contact in Section 22. You can remove Akabot's access at https://myaccount.google.com/connections; this does not delete data already stored.
+- **Limited Use:** the use of information received from Google Workspace scopes will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+If this section differs from the rest of this Policy regarding Google user data, this section applies.
+
 ## 11. Cross-Border Data Transfers
 
 Use of external cloud services or AI providers may result in data being processed outside the country where the Customer operates. Any such transfer must comply with Vietnam's Law on Personal Data Protection. The Customer is responsible for ensuring that it has obtained all necessary consents from data subjects before sending personal data through cross-border AI Systems.
