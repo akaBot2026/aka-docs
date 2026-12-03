@@ -24,7 +24,7 @@ Cấu hình → Quy tắc dùng chung: Thêm quy tắc dùng chung (Mã, Tên, H
    ![Trang Quy tắc dùng chung: (1) mục Quy tắc dùng chung ở thanh bên, ô Tìm kiếm, công tắc Hiện quy tắc đã lưu trữ và (2) nút Thêm quy tắc dùng chung; bảng Mã, Tên, Đang dùng, Trạng thái](/static/img/reconciliation-rule-list.webp)
 
 2. Bấm **Thêm quy tắc dùng chung** (2), hoặc **Sửa quy tắc dùng chung** ở dòng một quy tắc.
-3. Nhập **Mã** (chỉ khi tạo mới; có gợi ý sẵn), **Tên** và **Hướng dẫn kiểm tra** (3); gõ `@` trong ô hướng dẫn để chèn biến của chứng từ hoặc của đề nghị (ví dụ "Mã số thuế người bán `{{doc.invoice.sellerTaxCode}}` phải trùng mã số thuế nhà cung cấp `{{input.supplierTaxCode}}`.").
+3. Nhập **Mã** (chỉ khi tạo mới; có gợi ý sẵn), **Tên** và **Hướng dẫn kiểm tra** (3); gõ `@` trong ô hướng dẫn để chèn biến của chứng từ hoặc của đề nghị (ví dụ "Mã số thuế người bán \{\{doc.invoice.sellerTaxCode}} phải trùng mã số thuế nhà cung cấp \{\{input.supplierTaxCode}}.").
 
    ![Hộp thoại Thêm quy tắc dùng chung: (3) các ô Mã (gợi ý rule-01), Tên và Hướng dẫn kiểm tra kèm gợi ý gõ @, (4) nút Lưu](/static/img/reconciliation-rule-dialog.webp)
 
