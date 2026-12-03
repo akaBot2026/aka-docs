@@ -146,6 +146,8 @@ Akabot không kiểm soát hoạt động của nhà cung cấp dịch vụ bên
 
 Thay đổi về API, mô hình, giới hạn tần suất sử dụng, chính sách giá, khả năng sẵn sàng, chính sách bảo mật hoặc chính sách dữ liệu của bên thứ ba có thể ảnh hưởng tới chức năng của Sản phẩm.
 
+**Dịch vụ Google.** [Chính sách Quyền riêng tư và Xử lý Dữ liệu, Mục 10.1](./privacy-and-data-processing-policy.md) giải thích cách Akabot xử lý dữ liệu nhận được qua tính năng đăng nhập bằng Google và các kết nối Google.
+
 ## 13. Bảo mật
 
 Akabot áp dụng các biện pháp bảo mật phù hợp trong quá trình thiết kế và phát triển Sản phẩm.

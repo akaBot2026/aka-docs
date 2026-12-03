@@ -1,0 +1,10 @@
+{
+  "label": "Google Workspace",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Akabot SuiteにおけるGoogleによるログインおよびGoogle接続に関するプライバシー通知と利用条件。"
+  }
+}
