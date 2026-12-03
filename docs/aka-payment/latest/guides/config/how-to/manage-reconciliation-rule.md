@@ -24,7 +24,7 @@ Settings → Shared rules: Add a shared rule (Code, Name, Check instructions), e
    ![Shared rules page: (1) Shared rules in the sidebar, the Search field, the Show archived rules toggle, and (2) the Add shared rule button; table columns Code, Name, In use, Status](/static/img/reconciliation-rule-list.webp)
 
 2. Click **Add shared rule** (2), or click **Edit shared rule** in a rule's row.
-3. Enter **Code** (only when creating a rule; a suggestion is provided), **Name**, and **Check instructions** (3). Type `@` in the instructions field to insert a variable from a document or request (for example, "The seller's tax code `\{\{doc.invoice.sellerTaxCode}}` must match the supplier's tax code `\{\{input.supplierTaxCode}}`.").
+3. Enter **Code** (only when creating a rule; a suggestion is provided), **Name**, and **Check instructions** (3). Type `@` in the instructions field to insert a variable from a document or request (for example, "The seller's tax code `{{doc.invoice.sellerTaxCode}}` must match the supplier's tax code `{{input.supplierTaxCode}}`.").
 
    ![Add shared rule dialog: (3) the Code (suggested value rule-01), Name, and Check instructions fields with a prompt to type @, and (4) the Save button](/static/img/reconciliation-rule-dialog.webp)
 
