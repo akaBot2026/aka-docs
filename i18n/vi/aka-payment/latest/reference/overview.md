@@ -11,6 +11,7 @@ displayed_sidebar: akaPaymentSidebar
 
 Xem mục tham khảo.
 
+- [Access](access/overview.md)
 - [Admin](admin/overview.md)
 - [Ai](ai/overview.md)
 - [Approvals](approvals/overview.md)

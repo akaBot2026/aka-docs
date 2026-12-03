@@ -14,7 +14,7 @@ Invoices belong to the uploader’s unit and are visible to that unit and its pa
 **Requirement level:** Mandatory
 
 
-- Each invoice is assigned to the uploader’s unit (or to the unit of the configured source account: an e-invoice portal account, an AkaConnect connection, or an AkaPay account; an email inbox will be supported when email reading is released) as soon as it is received. Members of that unit and all parent units can see the invoice. If the uploader does not belong to a unit, only that uploader can see the invoice.
+- Each invoice is assigned to the uploader’s unit (or to the unit of the configured source account: an e-invoice portal account, an AkaConnect connection, or an AkaPay account; an email inbox will be supported when email reading is released) as soon as it is received. Members of that unit, its unit head, and the heads of all parent units can see the invoice. If the uploader does not belong to a unit, only that uploader can see the invoice.
 - Administrators, operators, and organization owners can see invoices from all units.
 - Anyone who can see an invoice can also use **Retry** and **Overrule**, and edit information extracted from that invoice. If an invoice is not visible to you, the system reports "Invoice not found".
 - **Sync now** on the source card in Invoice Management is visible only to administrators and operators.
@@ -23,6 +23,7 @@ Invoices belong to the uploader’s unit and are visible to that unit and its pa
 
 ## Used in these guides
 
+- [User roles and permissions for each role](../access/roles.md) — AkaPayment has three roles: Member, Operator, and Administrator. Unit heads have additional permissions for their own units. The table below lists what each role can do.
 - [Select invoices and create a payment request](../../guides/invoices/how-to/create-request.md) — In Invoice Management, select invoices with the Ready status, click Create payment request, select a Request type, and click Create payment request. Each invoice becomes an expense item in the draft.
 - [Filter the list and open an invoice](../../guides/invoices/how-to/find-invoice.md) — In Invoice Management, select a tab, search by invoice number/supplier/tax ID, filter by date, status, source, amount (and unit if you are an administrator), then open an invoice.
 - [Overrule an invoice check result](../../guides/invoices/how-to/overrule-check.md) — On an invoice with the Rejected or Interrupted status, click Overrule, enter a reason (optional), and confirm. The invoice proceeds to the next step, and the user who overruled it and the reason are recorded.

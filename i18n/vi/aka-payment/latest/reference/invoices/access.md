@@ -14,7 +14,7 @@ Hóa đơn thuộc đơn vị của người tải lên; đơn vị đó và cá
 **Mức độ yêu cầu:** Bắt buộc
 
 
-- Mỗi hóa đơn được gán cho đơn vị của người tải lên (hoặc đơn vị của tài khoản nguồn đã khai báo: tài khoản Cổng HĐĐT, kết nối AkaConnect, tài khoản AkaPay; hòm thư email khi tính năng đọc thư được phát hành) ngay khi tiếp nhận. Thành viên đơn vị đó và mọi đơn vị cấp trên thấy hóa đơn. Người tải lên không thuộc đơn vị nào thì chỉ người đó thấy hóa đơn.
+- Mỗi hóa đơn được gán cho đơn vị của người tải lên (hoặc đơn vị của tài khoản nguồn đã khai báo: tài khoản Cổng HĐĐT, kết nối AkaConnect, tài khoản AkaPay; hòm thư email khi tính năng đọc thư được phát hành) ngay khi tiếp nhận. Thành viên đơn vị đó thấy hóa đơn, cùng trưởng đơn vị đó và trưởng mọi đơn vị cấp trên. Người tải lên không thuộc đơn vị nào thì chỉ người đó thấy hóa đơn.
 - Quản trị viên, người vận hành và chủ sở hữu tổ chức thấy hóa đơn của mọi đơn vị.
 - Ai thấy được hóa đơn thì cũng dùng được **Thử lại**, **Ghi đè** và sửa được thông tin đã đọc từ hóa đơn đó. Hóa đơn không thấy được thì báo "Không tìm thấy hóa đơn".
 - **Đồng bộ ngay** trên thẻ nguồn ở Quản lý hóa đơn chỉ hiện với quản trị viên và người vận hành.
@@ -23,6 +23,7 @@ Hóa đơn thuộc đơn vị của người tải lên; đơn vị đó và cá
 
 ## Được dùng trong các hướng dẫn
 
+- [Vai trò người dùng và quyền của từng vai trò](../access/roles.md) — AkaPayment có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
 - [Chọn hóa đơn và tạo đề nghị thanh toán](../../guides/invoices/how-to/create-request.md) — Tích các hóa đơn Sẵn sàng ở Quản lý hóa đơn, bấm Tạo ĐNTT, chọn Loại yêu cầu và bấm Tạo ĐNTT; mỗi hóa đơn thành một khoản chi trong bản nháp.
 - [Lọc danh sách và mở một hóa đơn](../../guides/invoices/how-to/find-invoice.md) — Ở Quản lý hóa đơn, chọn tab, tìm theo số hóa đơn/nhà cung cấp/MST, lọc theo ngày, trạng thái, nguồn, số tiền (và đơn vị nếu là quản trị) rồi mở hóa đơn.
 - [Ghi đè kết quả kiểm tra hóa đơn](../../guides/invoices/how-to/overrule-check.md) — Trên hóa đơn Bị từ chối hoặc Gián đoạn, bấm Ghi đè, nhập lý do (không bắt buộc) và xác nhận; hóa đơn đi tiếp, người ghi đè và lý do được lưu.

@@ -29,7 +29,7 @@ Mở Việc cần xử lý và bấm Duyệt trên dòng, hoặc mở đề ngh�
 5. Nếu hộp thoại **Ký duyệt** hiện ra, nhập **Mật khẩu ký** (và **Lý do** nếu cần) rồi bấm **Ký và duyệt**. Nếu báo "Hãy hoàn tất hồ sơ ký trước.", bấm **Đi đến hồ sơ** để đặt chữ ký rồi quay lại.
 6. Nếu không có hộp thoại ký, xác nhận hộp thoại duyệt (ô **Lý do** không bắt buộc): bấm **Chấp nhận** (6) ở hộp thoại mở từ danh sách, hoặc **Xác nhận** ở trang chi tiết.
 
-   ![Hộp thoại "Duyệt \{mã\}?" mở từ danh sách: ô Lý do không bắt buộc và (6) nút Chấp nhận](/static/img/approve-task-dialog.webp)
+   ![Hộp thoại "Duyệt \{mã}?" mở từ danh sách: ô Lý do không bắt buộc và (6) nút Chấp nhận](/static/img/approve-task-dialog.webp)
 
 ## Xử lý lỗi
 

@@ -29,7 +29,7 @@ Open Tasks to Process and click Approve on the row, or open the request and clic
 5. If the **Sign Approval** dialog appears, enter your **Signing Password** (and **Reason** if required), then click **Sign and Approve**. If you see "Complete your signing profile first.", click **Go to Profile** to set up your signature, then return.
 6. If no signing dialog appears, confirm the approval in the dialog (**Reason** is optional): click **Accept** (6) in the dialog opened from the list, or **Confirm** on the details page.
 
-   !["Approve \{code\}?" dialog opened from the list: optional Reason field and (6) Accept button](/static/img/approve-task-dialog.webp)
+   !["Approve \{code}?" dialog opened from the list: optional Reason field and (6) Accept button](/static/img/approve-task-dialog.webp)
 
 ## Troubleshooting
 
