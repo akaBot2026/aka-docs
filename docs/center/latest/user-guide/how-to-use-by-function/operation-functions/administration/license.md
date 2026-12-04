@@ -22,14 +22,11 @@ After selecting the **License** tab, the system displays the following page:
 
 ## Deactivate Studio and Agent license on Center
 
-Use this function to release the license of an akaBot Studio or akaBot Agent that was activated through your akaBot Center. The released license returns to the pool of remaining licenses, so you can activate it on another machine.
-
-You can deactivate the license directly on Center. You do not need to access the Studio or Agent machine.
+Use this function to deactivate the license of an akaBot Studio or akaBot Agent from the **Activated Agents** list on the **License** page of Center.
 
 ### Before you start
 
-* Your account must have permission to access **Administration** > **License**.
-* The Studio or Agent must be in the **Active** status in the **Activated Agents** list.
+The Studio or Agent must be in the **Active** status in the **Activated Agents** list.
 
 ### Steps
 
@@ -54,11 +51,6 @@ You can deactivate the license directly on Center. You do not need to access the
 6. In the **Confirm deactivate operation** dialog, read the message "Are you sure you want to deactivate this component?" and click **Deactivate**. To keep the license active, click **Cancel**.
 
    ![Confirm deactivate operation dialog](/static/img/center-license-confirm-deactivate.png)
-
-After the deactivation is successful:
-
-* The number of **Activated Agents** or **Activated Studio** decreases by 1.
-* The number of **Remaining Agents** or **Remaining Studios** increases by 1.
 
 :::note
 
