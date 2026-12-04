@@ -18,8 +18,6 @@ After selecting the **License** tab, the system displays the following page:
 
 * [Renew license](/docs/center/latest/installation/license-renewal.md)
 
-* [Deactivate Studio and Agent license on Center](#deactivate-studio-and-agent-license-on-center)
-
 ## Deactivate Studio and Agent license on Center
 
 Use this function to deactivate the license of an akaBot Studio or akaBot Agent from the **Activated Agents** list on the **License** page of Center.

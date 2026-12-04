@@ -18,10 +18,7 @@ Agent/Studio ライセンスは、センターのライセンス ページに基
 
 * [ライセンスを更新する](/i18n/ja/center/latest/installation/license-renewal.md)
 
-* [センターで Studio と Agent のライセンスを非アクティブ化する](#deactivate-studio-and-agent-license-on-center)
-
-## センターで Studio と Agent のライセンスを非アクティブ化する \{#deactivate-studio-and-agent-license-on-center}
-
+## センターで Studio と Agent のライセンスを非アクティブ化する
 この機能を使用すると、センターの **License** ページにある **Activated Agents** 一覧から、akaBot Studio または akaBot Agent のライセンスを非アクティブ化できます。
 
 ### 始める前に
