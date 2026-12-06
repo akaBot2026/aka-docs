@@ -15,7 +15,7 @@ displayed_sidebar: centerSidebar
 
 | バージョン  | ビルド日           | ダウンロード                                                             |
 | ---------- | ------------- | --------------------------------------------------------------------------- |
-| v5.0.0.5   | 2026年12月06日 | [ダウンロード](https://ws3.akabot.com/s/Q6D4cKdch8L4iyq)                    |
+| v5.0.0.5   | 2026年12月04日 | [ダウンロード](https://ws3.akabot.com/s/Q6D4cKdch8L4iyq)                    |
 | v5.0.0.4   | 2026年10月26日 | [ダウンロード](https://ws3.akabot.com/s/yEKmN0jaoJU07V4)                    |
 | v4.0.0.3a  | 2026年10月26日 | [ダウンロード](https://ws3.akabot.com/s/29l4aEyJN2CuDxi)                    |
 | v5.0.0.3   | 2026年9月28日 | [ダウンロード](https://ws3.akabot.com/s/vMMn7iSAqHXjhcS)                    |

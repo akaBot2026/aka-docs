@@ -11,7 +11,7 @@ displayed_sidebar: centerSidebar
 
 ## v5.0.0.5
 
-ビルド日: 2026年12月06日  
+ビルド日: 2026年12月04日  
 ダウンロード: [Akabot Center v5.0.0.5](https://ws3.akabot.com/s/Q6D4cKdch8L4iyq)
 
 **追加**

@@ -11,7 +11,7 @@ displayed_sidebar: centerSidebar
 
 ## v5.0.0.5
 
-Build date: Dec 06, 2026  
+Build date: Dec 04, 2026  
 Download: [Akabot Center v5.0.0.5](https://ws3.akabot.com/s/Q6D4cKdch8L4iyq)
 
 **Added**
