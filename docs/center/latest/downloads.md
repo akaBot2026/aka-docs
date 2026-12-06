@@ -15,6 +15,7 @@ Use the links below to download Akabot Center application file. Each row corresp
 
 | Version    | Build date    | Download                                                                     |
 | ---------- | ------------- | ---------------------------------------------------------------------------- |
+| v5.0.0.5   | Dec 06, 2026  | [Download](https://ws3.akabot.com/s/Q6D4cKdch8L4iyq)                         |
 | v5.0.0.4   | Oct 26, 2026  | [Download](https://ws3.akabot.com/s/yEKmN0jaoJU07V4)                         |
 | v4.0.0.3a  | Oct 26, 2026  | [Download](https://ws3.akabot.com/s/29l4aEyJN2CuDxi)                         |
 | v5.0.0.3   | Sep 28, 2026  | [Download](https://ws3.akabot.com/s/vMMn7iSAqHXjhcS)                         |

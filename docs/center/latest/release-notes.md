@@ -9,6 +9,40 @@ displayed_sidebar: centerSidebar
 
 # Akabot Center — Release Notes
 
+## v5.0.0.5
+
+Build date: Dec 06, 2026  
+Download: [Akabot Center v5.0.0.5](https://ws3.akabot.com/s/Q6D4cKdch8L4iyq)
+
+**Added**
+
+- **[System Monitor]**: Added the **System Monitor** console for administrators (disabled by default) with real-time node metrics, trend charts, safe/warning/critical levels, automated diagnostics, on-demand largest table inspection, database permission hints, cluster-wide alert management, log downloads, runtime log-level adjustments, and live settings.
+- **[Notifications]**: Added real-time workflow deletion alerts, scheduled notification cleanup, and navigation bar notification improvements.
+- **[Trigger]**: Added active schedule filtering and live search when selecting `Source = SCHEDULE`.
+- **[Workflow]**: Added asynchronous batch deletion for workflows with related items, along with live deletion status indicators and protection against concurrent edits.
+- **[Clean Data]**: Added cluster-safe queuing for concurrent data cleanup runs, clearer localized execution summaries across supported languages, and optional search index cleanup.
+
+**Updated**
+
+- **[Trigger & Mail]**: Improved trigger timeout reliability with automatic recovery and independent tracking for `Pending` and `Running` states; improved email delivery with automatic retries, rate pacing, and Agent Pool alert cooldown protection.
+- **[Queue & Agent Pool]**: Improved transaction item handling and queue statistics accuracy under heavy load, preventing lost or stuck items and avoiding duplicate task launches.
+- **[Export & Search]**: Improved stability and performance for large Log and Queue exports, and capped deep search pagination with clear user messages.
+- **[Performance & Database]**: Added database indexes for large tables (built online on Oracle to avoid downtime) and improved LDAP login, Audit Log loading, and messaging connection sharing.
+
+**Fixed**
+
+- **[Trigger]**: Fixed Retry triggers with `Maximum of retries = 0` creating retry tasks (now performs zero retries) and fixed email template formatting issues.
+- **[Schedule]**: Fixed holiday-postponed schedules blocking other jobs on shared Agents and improved FIFO task dispatching.
+- **[Agent & Agent Pool]**: Fixed Agent deletion deadlocks, added dedicated validation when deleting an Agent belonging to an Agent Pool, ensured Agent Pool name checks are case-insensitive, and automatically recovered Agent Pool items whose queue message was lost.
+- **[Agent Group]**: Fixed Agent search indexing after saving an Agent Group and prevented saving blank Agent Group names.
+- **[Dashboard & UI]**: Fixed optional year/month query parameter validation on Dashboard, pagination parameter handling on admin lists, and dismissing closed workflow deletion banners.
+- **[Data Maintenance]**: Fixed cleanup lock contention, Oracle foreign-key errors during retention cleanup, and search index cleanup after removing duplicated jobs.
+
+**Security**
+
+- **[Authentication]**: Hardened authentication cookie handling (`SameSite=Lax`, restricted to safe read requests), improved session expiration redirects to `/login`, and deferred LDAP/API login success audit records until after MFA verification.
+
+---
 ## v5.0.0.4
 
 Build date: Oct 26, 2026
