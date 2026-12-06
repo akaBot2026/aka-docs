@@ -303,6 +303,14 @@ Center のデータを引き継ぐため、**現在のデータベース、ま�
 
 ## **8. アプリケーション設定の移行**
 
+`application.yml`、`application-dev.yml`、`application-prod.yml` は、Windows 用移行スクリプト（**方法 A**）または手動設定（**方法 B** — Linux/RedHat サーバー、インプレースアップグレード、外部スクリプトの実行が制限された環境に推奨）で移行できます。
+
+:::danger 新しい 5.x の YAML ファイルを旧 4.x ファイルで上書きしないでください
+Center `5.x` ではランタイムが **Spring Boot 4** と **Hibernate 7** にアップグレードされています。`4.x` の `application.yml` や `application-prod.yml` をそのまま上書きすると、起動エラーやサイレントな不具合（UTF-8 文字化け、ゲートウェイルートの 404 など）が発生します。必ず `NEW_TOMCAT\webapps\ROOT\WEB-INF\classes\config` 内の **新しい `5.x` ファイル** をベースにし、環境固有の値のみを転記してください。
+:::
+
+### **8.1. 方法 A — Windows 用移行スクリプトを使用**
+
 [Application Configuration Migration Tool](https://ws3.akabot.com/s/GVlG0mQ2AqMyxEz) をダウンロードし、例として `D:\migration-application-config-tool` に展開します。
 
 | ツール内のフォルダー | 配置するファイル |
@@ -324,16 +332,145 @@ migrate-config.bat
 
 ![result の生成済み YAML をコピー](/static/img/center-migrate-copy-result-config.png)
 
-## **9. Center を起動する前の設定確認**
+### **8.2. 方法 B — 手動での設定移行（`v4.x` から `v5.x`）**
 
-ツールは旧サーバーの接続情報をコピーするため、起動前に見直してください。`application.yml` または Tomcat の **Java Options** で `spring.profiles.active` を確認します。値が `prod` なら `application-prod.yml`、`dev` なら `application-dev.yml` を確認します。
+手動で移行する場合（またはスクリプト出力を監査する場合）は、`NEW_TOMCAT\webapps\ROOT\WEB-INF\classes\config` の新しい `5.x` ファイルをベースに、環境固有の接続値（データベース、ActiveMQ、Redis、SMTP、保存先パス、LDAP/OAuth2/Vault、公開 URL）を転記し、以下の必須変更を確認してください。
 
-- `datasource` に、セクション 6 で控えたデータベースのアドレス、ポート、名前、ユーザー名、パスワードを設定します。現在のデータベースを使い続ける場合は接続情報を維持し、新 Center サーバーから接続できることを確認します。
-- 新しい設定ファイルで、使用するデータベース用の JDBC ドライバーと JPA 設定を有効にします。これらは Center がデータベースに接続して使用するための設定です。接続に証明書を使う場合は、新 Center サーバーがその証明書を信頼していることも確認します。
+#### **必須の破壊的変更（`v4.x` から `v5.0.0.0+`）**
+
+| ファイル | 旧 `v4.x` の設定 | 必須の `v5.x` 設定 | 未更新時の影響 |
+| --- | --- | --- | --- |
+| `application-prod.yml` | `application-prod.yml` 内の `spring.profiles.group.dev: [...]` | プロファイル別ファイルから `spring.profiles.group` を **削除** | **起動エラー**（`InvalidConfigDataPropertyException`）。 |
+| `application-prod.yml` | バージョン付きダイアレクト（`SQLServer2012Dialect`、`Oracle10gDialect`、`MySQL5InnoDBDialect`） | Hibernate 7 の標準ダイアレクトを使用:<br />- MSSQL: `org.hibernate.dialect.SQLServerDialect`<br />- Oracle: `org.hibernate.dialect.OracleDialect`<br />- MySQL: `org.hibernate.dialect.MySQLDialect`<br />- MariaDB: `org.hibernate.dialect.MariaDBDialect`<br />- PostgreSQL: `org.hibernate.dialect.PostgreSQLDialect` | **起動エラー**（Hibernate 7 で `ClassNotFoundException`）。 |
+| `application-prod.yml` | `spring.jpa.database: sql-server` | 正確な列挙値を使用: `SQL_SERVER`、`ORACLE`、`MYSQL` *（MySQL・MariaDB 共通）*、`POSTGRESQL` | 起動エラーまたは不正な SQL ダイアレクト。 |
+| `application-prod.yml` | MySQL URL と `org.mariadb.jdbc.Driver` の組み合わせ | ドライバーと URL を一致させる:<br />- MySQL: `com.mysql.cj.jdbc.Driver` + `jdbc:mysql://...`<br />- MariaDB: `org.mariadb.jdbc.Driver` + `jdbc:mariadb://...` | JDBC ドライバー不一致エラー。 |
+| `application-prod.yml` | `server.servlet.encoding.charset: utf-8`<br />`server.servlet.encoding.force-response: true` | `spring.servlet.encoding.charset: utf-8` および `spring.servlet.encoding.force-response: true` へ移動 | 旧キーは無視され、日本語・ベトナム語レスポンスが文字化けする恐れがあります。 |
+| `application-prod.yml` | `management.metrics.export.prometheus.enabled` | `management.prometheus.metrics.export.enabled` へ移動 | Prometheus 出力設定が無視されます。 |
+| `application.yml` | `spring.jpa.hibernate.naming.implicit-strategy: org.springframework.boot.orm.jpa.hibernate.SpringImplicitNamingStrategy` | 新 `v5.x` の値を維持: `org.springframework.boot.hibernate.SpringImplicitNamingStrategy` | **起動エラー**（`ClassNotFoundException`）。 |
+| `application.yml` | `spring.cloud.gateway.mvc.routes` | 新 `v5.x` のプレフィックスを維持: `spring.cloud.gateway.server.webmvc.routes` | ゲートウェイルート（`/data-service/**`、`/insights/**`、`/integration-service/**`）が `404` を返します。 |
+| `application.yml` | `spring.jackson.serialization.write_dates_as_timestamps: false` | 新 `v5.x` の Jackson 3 キーを維持: `spring.jackson.use-jackson2-defaults: true` および `spring.jackson.datatype.datetime.WRITE_DATES_AS_TIMESTAMPS: false` | 日時 JSON シリアライズの不整合。 |
+| `application.yml` | `management.endpoint.jhimetrics.enabled: true` | 新 `v5.x` の値を維持: `management.endpoint.jhimetrics.access: unrestricted` | メトリクスエンドポイントが無効になります。 |
+
+#### **削除または無視される旧キー**
+
+| 旧キー | `v5.x` での状態 | 対応 |
+| --- | --- | --- |
+| `spring.mvc.pathmatch.matching-strategy: ant_path_matcher` | `v5.0.0.0` で削除 | カスタム設定から削除します。 |
+| `spring.jpa.properties.hibernate.id.new_generator_mappings` | `v5.0.0.0` で削除 | カスタム設定から削除します。 |
+| `spring.devtools.livereload.enabled` | `v5.0.0.0` で削除 | カスタム設定から削除します。 |
+| `server.activemq.max-connections: 300` | `v5.0.0.5+` では警告ログを出力し無視 | `server.activemq.producer-connections`（既定 `8`）に置き換えられました。 |
+| `server.activemq.consumer.*.prefetch-size` | `v5.0.0.5+` で削除・無視 | コード側で安全に制御されるため、旧設定は削除して構いません。 |
+
+## **9. Center を起動する前の設定確認とチューニング**
+
+### **9.1. 基本接続と環境設定**
+
+`application.yml` または Tomcat の **Java Options** で `spring.profiles.active` を確認します。値が `prod` なら `application-prod.yml`、`dev` なら `application-dev.yml` を確認します。
+
+- **データベース（`spring.datasource` および `spring.jpa`）:** セクション 6 で控えたアドレス、ポート、DB 名、ユーザー名、パスワードを入力し、セクション 8.2 の JDBC ドライバー、`spring.jpa.database`、Hibernate 7 ダイアレクトと一致していることを確認します。TLS/SSL 接続を使用する場合は証明書の信頼設定も確認します。
+- **ActiveMQ（`server.activemq`）:** ブローカー URL（`tcp://<host>:61616`）、ユーザー名、パスワードを確認します。
+- **Redis / 高可用性（`cache.mode`）:** スタンドアロンは `0`、HA クラスターは `1` を設定し Redis 接続情報を確認します。
+- **保存先と公開 URL:** `filestorage` / `indexes` のパスおよび Center の公開 URL を確認します。
 
 ![実際の DB に合わせて datasource の URL と認証情報を確認。画像の値は例](/static/img/center-migrate-check-db-config-and-edit.png)
 
-ActiveMQ のブローカー URL と認証情報、ファイル保存先、Center の公開 URL も確認します。
+### **9.2. `v5.0.0.0` – `v5.0.0.4` の推奨設定**
+
+| 設定キー | 推奨値 | 備考 |
+| --- | --- | --- |
+| `logging.level.ROOT` | `ERROR` | 旧 `v4.x` の `DEBUG` が残ると本番ディスクを圧迫します。 |
+| `application.web-socket.sync-event` | `true` *（HA のみ）* / `false` *（Standalone）* | `cache.mode=1` のノード間でリアルタイム UI 更新を同期するために必須です。 |
+| `retention.workflow.enable` | `true` | 毎日のワークフロー保持クリーンアップ（`cron: "0 0 2 * * ?"`、`default-days: 30`、`default-log-only: true`）。 |
+| `calendar-setting.make-up-workday.*` | `sync-cron: "0 5 0 * * *"`、`lookahead-days: 14` | 振替出勤日スケジュールの同期（`time-zone: ""` はサーバー既定）。 |
+| `settings.audit-logs.*` | `default-filter-days: 30`、`max-filter-days: 60` | 監査ログの検索・Excel エクスポート期間の上限。 |
+| `help.*` | Center/Studio のリンク | UI の **Help** メニューに表示されるリンク群。 |
+
+### **9.3. `v5.0.0.5+` の新設定オプション（本番チューニング・オプトイン機能）**
+
+`v5.0.0.5+` で追加されたキーはすべて安全な既定値を内蔵しているため、そのまま起動できます。**よく使用される全パラメーター**（データベース、HikariCP、ActiveMQ、Redis/HA、SMTP、LDAP/OAuth2、MFA、トリガー、Clean Data、エクスポート、Webhook、System Monitor）の詳細な説明・既定値・チューニング指針については、[設定リファレンス (5.x)](./configuration-reference-5x.md) を参照してください。
+
+本番環境での安定化やオプトイン機能の有効化を行う場合は、`application-prod.yml` で以下の主要ブロックを確認・調整してください。
+
+```yaml
+spring:
+  datasource:
+    hikari:
+      # export-config.log.query-timeout-ms (900000 ms) より大きく設定
+      leak-detection-threshold: 960000
+      # Oracle 利用時はソケットハング防止のためコメント解除を推奨:
+      # data-source-properties:
+      #   oracle.jdbc.ReadTimeout: 960000
+      #   oracle.net.CONNECT_TIMEOUT: 10000
+  mail:
+    properties:
+      mail.smtp.connectiontimeout: 15000
+      mail.smtp.timeout: 30000
+      mail.smtp.writetimeout: 30000
+
+server:
+  activemq:
+    producer-connections: 8            # 旧 max-connections: 300 の代替
+    consumer-connections: 4            # Agent Pool・Queue Trigger 共有接続
+    log-prefetch: 20                   # ログ取り込み時の JVM ヒープ上限抑制
+    get-transaction-timeout-ms: 20000  # Agent の 30 秒 HTTP タイムアウト未満を維持
+    get-transaction-max-concurrent: 50 # ノードごとの同時取得上限
+
+application:
+  liquibase:
+    lock-wait-minutes: 60              # 初回オンラインインデックス作成時の待機時間（HA）
+  mail:
+    rate-limit-per-minute: 30          # cache.mode=1 時は Redis でクラスター全体制限
+    retry:
+      max-attempts: 5
+      backoff-millis: 5000,15000,35000,65000
+      jitter-percent: 20
+  trigger:
+    max-event-age-minutes: 30          # 古い即時イベントをスキップ（タイムアウトは回復対象）
+    timeout-sweep:
+      enabled: true
+      interval-ms: 60000
+      grace-seconds: 300
+      lookback-hours: 48
+  clean-data:
+    batch-size: 2000
+    sleep-ms: 100
+    search-sync-mode: PURGE            # 差分検索インデックス削除（全件再構築を回避）
+    log-search-sync-mode: PURGE
+  system-monitor:
+    enabled: false                     # オプトイン: 全ノードで true にすると有効化
+
+export-config:
+  log:
+    query-timeout-ms: 900000
+    max-concurrent: 4
+  queue:
+    max-concurrent: 8
+
+network:
+  http:
+    connect-timeout-ms: 15000
+    response-timeout-ms: 60000
+  webhook-http:
+    connect-timeout-ms: 5000
+    response-timeout-ms: 10000
+```
+
+:::tip System Monitor の有効化（`v5.0.0.5+`）
+**System Monitor** は既定で無効（`application.system-monitor.enabled: false`）です。有効にするには、すべての Center ノードで `enabled: true` を設定して Tomcat を再起動し、必要に応じて読み取り専用の DB メタデータ権限を付与してください。詳細は [System Monitor ユーザーガイド](/docs/center/latest/user-guide/how-to-use-by-function/operation-functions/system-monitor/system-monitor-guide.md) および [System Monitor 用データベース権限](/docs/center/latest/user-guide/how-to-use-by-function/operation-functions/system-monitor/database-permissions.md) を参照してください。
+:::
+
+### **9.4. 起動前チェックリスト**
+
+セクション 10 で Tomcat を起動する前に、以下を確認してください。
+
+1. **Tomcat バージョン:** Center パッケージに合わせて **Tomcat 10.1.x または 11.0.x**（JDK 17+）を使用していること。
+2. **`application.yml` を上書きしていないこと:** 新しい `5.x` WAR の `application.yml` を使用していること。
+3. **`spring.profiles.group` の削除:** `application-prod.yml` / `application-dev.yml` から削除済みであること。
+4. **Hibernate 7 ダイアレクトとドライバー:** 旧バージョン付きダイアレクトが残っておらず、`spring.jpa.database` と一致していること。
+5. **UTF-8 エンコーディング:** `spring.servlet.encoding.charset: utf-8` が設定されていること。
+6. **本番ログレベル:** `logging.level.ROOT` が `ERROR` であること（`DEBUG` でないこと）。
+7. **SMTP / HTTP タイムアウト:** `mail.smtp.*` および `network.http.*` のタイムアウトが設定されていること。
+8. **HA 環境（`cache.mode=1`）:** `application.web-socket.sync-event: true` が設定され、全ノードから Redis へ接続できること。
 
 ## **10. 起動、ライセンス有効化、動作確認**
 
