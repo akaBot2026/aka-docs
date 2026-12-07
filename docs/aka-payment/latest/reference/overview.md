@@ -11,6 +11,7 @@ displayed_sidebar: akaPaymentSidebar
 
 View the reference section.
 
+- [Access](access/overview.md)
 - [Admin](admin/overview.md)
 - [AI](ai/overview.md)
 - [Approvals](approvals/overview.md)

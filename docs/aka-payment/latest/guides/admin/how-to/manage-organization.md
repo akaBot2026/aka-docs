@@ -21,7 +21,7 @@ In Organization Structure, click Add unit or Add child unit, then add users and 
 
 1. In the sidebar, under **Administration**, open **Organization Structure** (1) (the unit tree on the left with a "Search units" box, and members on the right).
 
-   ![Organization page: (1) Organization Structure in the sidebar, the unit tree with a Search units box and (2) the + Add unit button; on the right are the members of the selected unit with the Add users button](/static/img/aka-payment-latest-admin-manage-organization.webp)
+   ![Organization page: (1) Organization Structure in the sidebar, the unit tree with a Search units box and (2) the + Add unit button; on the right are the members of the selected unit with the Add users button](/static/img/manage-organization.webp)
 
 2. Click **Add unit** (the + button, 2), or select **Add child unit** from a unit's **Actions** menu; select **Edit unit** to make changes.
 3. Enter the **Name**, **Code** (use uppercase letters, numbers, hyphens (-), or underscores), and **Description**, then click **Save**.

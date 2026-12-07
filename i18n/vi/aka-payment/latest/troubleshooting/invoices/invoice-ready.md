@@ -14,7 +14,7 @@ Hóa đơn đã qua các bước kiểm tra (hoặc được ghi đè, nhập ta
 **Kiểm tra:** Ở Quản lý hóa đơn, cột Trạng thái của hóa đơn hiện "Sẵn sàng" và ô chọn đầu dòng không bị khóa.
 
 
-![Tiêu đề trang chi tiết hóa đơn với nhãn trạng thái Sẵn sàng được đánh dấu](/static/img/aka-payment-latest-invoices-invoice-ready.webp)
+![Tiêu đề trang chi tiết hóa đơn với nhãn trạng thái Sẵn sàng được đánh dấu](/static/img/invoice-ready.webp)
 
 Hóa đơn tự đi qua các trạng thái Đã nhận → Đang phân loại → Đang đọc → Đang tra cứu (chỉ khi nguồn bật Kiểm tra trên Cổng HĐĐT) → Sẵn sàng, không cần ai thao tác. Nếu dừng ở "Cần nhập tay", "Gián đoạn" hoặc "Bị từ chối" thì phải xử lý thủ công (nhập tay, **Thử lại** hoặc **Ghi đè**) mới chuyển sang Sẵn sàng.
 

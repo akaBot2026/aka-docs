@@ -46,11 +46,11 @@ Người dùng muốn chọn nhiều hóa đơn đã đọc sẵn trong Quản l
 
 1. Kiểm tra [Hóa đơn ở trạng thái Sẵn sàng](../../troubleshooting/invoices/invoice-ready.md).
    Ở Quản lý hóa đơn, cột Trạng thái của hóa đơn hiện "Sẵn sàng" và ô chọn đầu dòng không bị khóa.
-   ![Tiêu đề trang chi tiết hóa đơn với nhãn trạng thái Sẵn sàng được đánh dấu](/static/img/aka-payment-latest-invoices-invoice-ready.webp)
+   ![Tiêu đề trang chi tiết hóa đơn với nhãn trạng thái Sẵn sàng được đánh dấu](/static/img/invoice-ready.webp)
    Nếu chưa đáp ứng: làm theo [Xem kết quả kiểm tra và xử lý hóa đơn bị dừng](how-to/review-check.md) bên dưới.
 2. [Xem kết quả kiểm tra và xử lý hóa đơn bị dừng](how-to/review-check.md) — chỉ khi [Hóa đơn ở trạng thái Sẵn sàng](../../troubleshooting/invoices/invoice-ready.md) chưa được đáp ứng
    1. Ở **Quản lý hóa đơn**, rê chuột lên số hóa đơn để xem mục **Kiểm tra** (1): **Là hóa đơn**, **Đọc hóa đơn**, rồi **Tra cứu cổng thuế** (khi chưa có kết quả, đang tra cứu hoặc dừng ở bước này) hoặc từng dòng kết quả Cổng HĐĐT. Mỗi mục có một kết quả:
-      ![Thẻ xem nhanh khi rê chuột lên số hóa đơn: Loại, Tệp, Thông tin từ nguồn và (1) mục Kiểm tra với Là hóa đơn: Đạt, Đọc hóa đơn: Đạt, Tra cứu cổng thuế: Không kiểm tra](/static/img/aka-payment-latest-invoices-review-check-hover.webp)
+      ![Thẻ xem nhanh khi rê chuột lên số hóa đơn: Loại, Tệp, Thông tin từ nguồn và (1) mục Kiểm tra với Là hóa đơn: Đạt, Đọc hóa đơn: Đạt, Tra cứu cổng thuế: Không kiểm tra](/static/img/review-check-hover.webp)
    2. Bấm vào dòng để mở hóa đơn. Khung kiểm tra ghi lý do dừng: "Không phải hóa đơn", "Không hợp lệ trên cổng thuế", hoặc "Dừng ở bước phân loại tệp / đọc hóa đơn / tra cứu cổng thuế", kèm **Kết quả tra cứu cổng thuế**.
    3. Trạng thái **Gián đoạn**: bấm **Thử lại** để chạy lại bước đã dừng.
    4. Trạng thái **Cần nhập tay** (hoặc Sẵn sàng nhưng đọc sai): sửa các trường ở thẻ **Thông tin hóa đơn**, **Thêm dòng** hàng hóa nếu cần, rồi bấm **Lưu**. Nếu nguồn của hóa đơn bật **Kiểm tra trên Cổng HĐĐT** (và hóa đơn chưa được nguồn xác thực sẵn), hóa đơn chuyển sang **Đang tra cứu** để tra cứu lại; nếu không, chuyển ngay sang **Sẵn sàng**.
@@ -58,10 +58,10 @@ Người dùng muốn chọn nhiều hóa đơn đã đọc sẵn trong Quản l
 3. [Chọn hóa đơn và tạo đề nghị thanh toán](how-to/create-request.md)
    1. Mở **Quản lý hóa đơn**, tab **Chưa tạo ĐNTT**.
    2. Tích ô đầu dòng (2) các hóa đơn **Sẵn sàng** cần thanh toán (tối đa 50), hoặc ô ở tiêu đề để chọn tất cả hóa đơn trên trang. Thanh lệnh hiện "Đã chọn N".
-      ![Tab Chưa tạo ĐNTT: (2) ô chọn của hai hóa đơn Sẵn sàng, thanh lệnh Đã chọn 2 với Bỏ chọn, (3) nút Tạo ĐNTT](/static/img/aka-payment-latest-invoices-create-request-select.webp)
+      ![Tab Chưa tạo ĐNTT: (2) ô chọn của hai hóa đơn Sẵn sàng, thanh lệnh Đã chọn 2 với Bỏ chọn, (3) nút Tạo ĐNTT](/static/img/create-request-select.webp)
    3. Bấm **Tạo ĐNTT** (3). Hộp thoại **Chọn loại yêu cầu** mở ra.
    4. Chọn **Loại yêu cầu** (4); điền các trường tổng quan mà loại đó hỏi (ví dụ mục đích yêu cầu, đối tượng thanh toán).
-      ![Hộp thoại Chọn loại yêu cầu: (4) ô Loại yêu cầu, các ô Mục đích yêu cầu và Đối tượng thanh toán, (5) nút Tạo ĐNTT](/static/img/aka-payment-latest-invoices-create-request-dialog.webp)
+      ![Hộp thoại Chọn loại yêu cầu: (4) ô Loại yêu cầu, các ô Mục đích yêu cầu và Đối tượng thanh toán, (5) nút Tạo ĐNTT](/static/img/create-request-dialog.webp)
    5. Bấm **Tạo ĐNTT** (5). Hệ thống tạo đề nghị nháp (có số chứng từ) và mở **Quy trình tạo** ở bước **Tổng quan** với các trường vừa điền; tổng đề nghị đã bằng tổng các hóa đơn.
    6. Bấm **Tiếp tục** sang **Bảng kê chi phí**: mỗi hóa đơn là một dòng chi phí với số hóa đơn, mô tả và tổng tiền điền sẵn. Xem lại, sửa rồi đi tiếp như khi tạo đề nghị: [Tạo đề nghị và điền đến bước Xem lại](../requests/how-to/create-draft.md), rồi nộp ở [Nộp đề nghị](../requests/how-to/submit.md).
 

@@ -89,11 +89,11 @@ After you create the Agent Pool, choose **one** of the two options below to send
 | Availability | On-premises, Center v4.0.0.5 or later. Not available on Center Cloud. | Center Cloud and on-premises |
 
 :::note
-On Center Cloud, the **Execution Target** tab in the *Create a new schedule* dialog lists only individual Agents, and there is no Agent Pool to select. In this case, use Option B.
+On Center Cloud, the **ExecutionTarget** tab in the *Create a new schedule* dialog lists only individual Agents, and there is no Agent Pool to select. In this case, use Option B. For more about Schedule on Center Cloud, see [Schedule (Center Cloud)](./how-to-use-by-function/operation-functions/automation/schedule-cloud.md).
 
 ![agent-pool-schedule-cloud-execution-target.png](/static/img/agent-pool-schedule-cloud-execution-target.png)
 
-To check, open **Automation > Schedule > Create New** and select the **Execution Target** tab. If the **Target Type** list contains **Agent Pool**, you can use Option A.
+To check, open **Automation > Schedule > Create New** and select the **Execution Target** tab (named **ExecutionTarget** on Center Cloud). If the **Target Type** list contains **Agent Pool**, you can use Option A.
 :::
 
 ### Option A: Trigger by using Schedule (on-premises only)

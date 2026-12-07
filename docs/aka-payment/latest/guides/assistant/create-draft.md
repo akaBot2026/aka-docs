@@ -45,7 +45,7 @@ Use the chat window and the /hoa-don, /ban-ke, and /nhap-tay skills to create a 
 2. [Enable assistant tools](../admin/how-to/enable-assistant-tools.md) — only if the [AI Assistant is enabled for your role](../../troubleshooting/assistant/tools-enabled.md) check is not met
    1. In the sidebar, under **Admin**, open **AI Settings** (administrators only, on desktop) and select the **Assistant** tab.
    2. Open **Assistant tools** (grouped into Requests and tasks, Read files, Lookup, Reports, Notification center, Compose requests, and Approvals). Use the **Search tools** field (2) to filter; hover over a tool name to see what it does and which roles it is for.
-      ![Assistant tools section expanded (38 tools): (2) Search tools field, (3) Select all tools checkbox and Sensitive labels, the Requests and tasks, Read files, Lookup, Reports, Notification center, Compose requests, and Approvals groups; (4) Save button next to Discard changes](/static/img/aka-payment-latest-admin-enable-assistant-tools.webp)
+      ![Assistant tools section expanded (38 tools): (2) Search tools field, (3) Select all tools checkbox and Sensitive labels, the Requests and tasks, Read files, Lookup, Reports, Notification center, Compose requests, and Approvals groups; (4) Save button next to Discard changes](/static/img/enable-assistant-tools.webp)
    3. Select individual tools, a group checkbox, or **Select all tools** (3). Tools labeled **Sensitive** (3) change data and always ask the user for confirmation in the chat window; **Reconcile requests** is only for operators and administrators.
    4. Click **Save** (4) ("Assistant tools saved."), or **Discard changes** to discard unsaved selections.
 3. [Create a request with the AI assistant](how-to/create-draft.md)

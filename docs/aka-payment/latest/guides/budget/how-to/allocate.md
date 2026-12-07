@@ -21,13 +21,13 @@ In Budget Management → Budget Allocation, select the year, month, and unit (an
 
 1. In the sidebar, under **Budget Management**, open **Budget Allocation** (1) (the "Budget" page; available to operators and administrators on desktop only).
 
-   ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields beside the Unit field, (3) Allocate button](/static/img/aka-payment-latest-budget-allocate-filters.webp)
+   ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields beside the Unit field, (3) Allocate button](/static/img/allocate-filters.webp)
 
 2. Select **Year**, **Month** (2), **Unit**, and **Project** if the budget is allocated by project.
 3. Click **Allocate** (3) to open the "New allocation" table for the selected period: rows represent budget items, and columns represent units. Leave a cell blank to keep its value unchanged; enter 0 to allocate zero. For project-based allocation, select **Project** first ("Select a project to get started.").
 4. Enter the amounts (4), then click **Save N changes** (4) (or **Cancel**).
 
-   ![New allocation table for period 11-2026: rows represent budget items, columns represent units; (4) an amount field and the Save N changes button](/static/img/aka-payment-latest-budget-allocate-new.webp)
+   ![New allocation table for period 11-2026: rows represent budget items, columns represent units; (4) an amount field and the Save N changes button](/static/img/allocate-new.webp)
 
 5. To edit or delete an existing row, use **Edit allocation** or **Delete allocation** on that row (deletion cannot be undone).
 6. To enable or disable project-based allocation, click the arrow next to **Allocate** → **Budget allocation dimensions** (Budget Item and Unit are always enabled). To enter multiple rows using Excel, see [Import budget allocations from Excel](import-allocations.md).

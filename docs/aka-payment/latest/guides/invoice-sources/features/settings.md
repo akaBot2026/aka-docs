@@ -14,7 +14,7 @@ Administration → Incoming Invoices: enable or disable sources, configure mailb
 **Required permission:** admin
 
 
-![Administration → Incoming Invoices page: the Unit field, the enabled User upload card with Accepted formats, Maximum file size, and Validate on e-Invoice Portal, and the Email, Scheduled download from GDT, and AkaConnect connection cards turned off](/static/img/aka-payment-latest-invoice-sources-settings.webp)
+![Administration → Incoming Invoices page: the Unit field, the enabled User upload card with Accepted formats, Maximum file size, and Validate on e-Invoice Portal, and the Email, Scheduled download from GDT, and AkaConnect connection cards turned off](/static/img/settings.webp)
 
 There are 5 sources: **User upload**, **Email** (IMAP), **Scheduled download from GDT** (scheduled downloads from the General Department of Taxation's e-invoice portal), **AkaConnect connection** (Gmail, Outlook), and **AkaPay account**. Invoices from enabled sources appear on the Invoice Management page. For the Email source, the page can save a mailbox and check the IMAP connection, but reading messages and adding invoices to the list is not yet supported (see [Receive invoices via an email mailbox (IMAP)](../connect-mailbox.md)).
 

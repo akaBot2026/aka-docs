@@ -19,6 +19,7 @@ displayed_sidebar: akaPaymentSidebar
 
 ## Được dùng trong các hướng dẫn
 
+- [Vai trò người dùng và quyền của từng vai trò](../access/roles.md) — AkaPayment có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
 - [Thêm hoặc mời người dùng](../../guides/admin/how-to/invite-user.md) — Ở Người dùng, bấm Thêm người dùng (kiểm tra từng email) hoặc Mời (nhiều email cùng vai trò).
 - [Thêm hoặc sửa nhóm phê duyệt](../../guides/admin/how-to/manage-approval-group.md) — Ở Nhóm phê duyệt, bấm Thêm nhóm phê duyệt, rồi thêm hoặc bớt thành viên.
 - [Thêm hoặc sửa một đơn vị trong cơ cấu tổ chức](../../guides/admin/how-to/manage-organization.md) — Ở Cơ cấu tổ chức, bấm Thêm đơn vị hoặc Thêm đơn vị con, rồi thêm người dùng và đặt trưởng bộ phận.

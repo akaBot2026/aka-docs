@@ -46,11 +46,11 @@ The request is created as a draft with expense items prefilled from the invoices
 
 1. Check that the [invoice status is Ready](../../troubleshooting/invoices/invoice-ready.md).
    In Invoice Management, the invoice's Status column displays "Ready" and its row checkbox is enabled.
-   ![Invoice detail page header with the Ready status label highlighted](/static/img/aka-payment-latest-invoices-invoice-ready.webp)
+   ![Invoice detail page header with the Ready status label highlighted](/static/img/invoice-ready.webp)
    If the requirements aren't met, follow [Review check results and resolve invoices that are blocked](how-to/review-check.md) below.
 2. [Review check results and resolve invoices that are blocked](how-to/review-check.md) — only if the [invoice status is Ready](../../troubleshooting/invoices/invoice-ready.md) requirement isn't met
    1. In **Invoice Management**, hover over the invoice number to view the **Checks** section (1): **Is an invoice**, **Read invoice**, then **Tax portal lookup** (when there is no result, the lookup is in progress, or it stopped at this step) or each e-invoice portal result. Each item has a result:
-      ![Quick-view card on hover over the invoice number: Type, File, Source information, and (1) Checks section with Is an invoice: Pass, Read invoice: Pass, Tax portal lookup: Not checked](/static/img/aka-payment-latest-invoices-review-check-hover.webp)
+      ![Quick-view card on hover over the invoice number: Type, File, Source information, and (1) Checks section with Is an invoice: Pass, Read invoice: Pass, Tax portal lookup: Not checked](/static/img/review-check-hover.webp)
    2. Click the row to open the invoice. The checks panel shows why processing stopped: "Not an invoice," "Invalid on the tax portal," or "Stopped at file classification / invoice reading / tax portal lookup," along with the **Tax portal lookup result**.
    3. For the **Interrupted** status, click **Retry** to rerun the step that stopped.
    4. For the **Manual entry required** status (or Ready status with incorrect extracted data), edit the fields in the **Invoice information** card, click **Add line** to add goods if needed, then click **Save**. If **Check on e-Invoice Portal** is enabled for the source (and the invoice hasn't already been verified by the source), the invoice changes to **Looking up** while the lookup runs again. Otherwise, it changes directly to **Ready**.
@@ -58,10 +58,10 @@ The request is created as a draft with expense items prefilled from the invoices
 3. [Select invoices and create a payment request](how-to/create-request.md)
    1. Open **Invoice Management** and select the **Not in a payment request** tab.
    2. Select the row checkboxes (2) for the **Ready** invoices to pay (up to 50), or select the checkbox in the header to select all invoices on the page. The action bar displays "N selected."
-      ![Not in a payment request tab: (2) checkboxes for two Ready invoices, action bar showing 2 selected with Clear selection, (3) Create Payment Request button](/static/img/aka-payment-latest-invoices-create-request-select.webp)
+      ![Not in a payment request tab: (2) checkboxes for two Ready invoices, action bar showing 2 selected with Clear selection, (3) Create Payment Request button](/static/img/create-request-select.webp)
    3. Click **Create Payment Request** (3). The **Select request type** dialog opens.
    4. Select a **Request Type** (4), then fill in the general fields requested for that type (for example, request purpose and payee).
-      ![Select request type dialog: (4) Request Type field, Request purpose and Payee fields, (5) Create Payment Request button](/static/img/aka-payment-latest-invoices-create-request-dialog.webp)
+      ![Select request type dialog: (4) Request Type field, Request purpose and Payee fields, (5) Create Payment Request button](/static/img/create-request-dialog.webp)
    5. Click **Create Payment Request** (5). The system creates a draft request (with a document number) and opens **Request creation workflow** at the **Overview** step with the fields you just filled in. The request total is the sum of the invoices.
    6. Click **Continue** to go to **Expense report**: each invoice appears as an expense item with its invoice number, description, and total prefilled. Review and edit as needed, then continue with the request creation process: [Create a request and complete it through the Review step](../requests/how-to/create-draft.md), then submit it as described in [Submit a request](../requests/how-to/submit.md).
 

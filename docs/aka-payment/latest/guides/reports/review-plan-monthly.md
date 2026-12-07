@@ -3,7 +3,7 @@ title: "View the Monthly Budget Plan"
 description: "Users want to view the budget allocated for each month of the year, by unit or budget item."
 id: review-plan-monthly
 sidebar_label: View the Monthly Budget Plan
-sidebar_position: 4
+sidebar_position: 5
 displayed_sidebar: akaPaymentSidebar
 ---
 
@@ -28,7 +28,7 @@ The Monthly Budget Plan report shows planned (allocated) amounts only; it does n
 1. [Open the Monthly Budget Plan report](how-to/review-plan-monthly.md)
    1. In the sidebar, open **Reports** (desktop only).
    2. Select **Monthly Budget Plan** (2) (the "Monthly Budget Plan report" page summarizes the budget plan by budget item or organizational unit for each month).
-      ![Monthly Budget Plan report: (2) Monthly Budget Plan item in the sidebar, (3) By Cost Center tab and Year field next to the Budget Item field; table with January through December and Total](/static/img/aka-payment-latest-reports-plan-monthly.webp)
+      ![Monthly Budget Plan report: (2) Monthly Budget Plan item in the sidebar, (3) By Cost Center tab and Year field next to the Budget Item field; table with January through December and Total](/static/img/plan-monthly.webp)
    3. Select the **By Cost Center** tab (3) (available only when budgets are allocated by unit) or **By Budget Item**, then select **Year** (3) (defaults to the current year).
    4. Filter by **Budget Item** (unit tab) or **Organizational Unit** (budget item tab), if needed.
    5. Review the January through December columns and the Total column (allocated amounts); use the download icon (**Export Excel**) to export, or the refresh icon to reload.

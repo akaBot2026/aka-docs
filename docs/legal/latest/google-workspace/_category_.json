@@ -1,0 +1,10 @@
+{
+  "label": "Google Workspace",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Privacy notice and terms for Google sign-in and Google connections in Akabot Suite."
+  }
+}

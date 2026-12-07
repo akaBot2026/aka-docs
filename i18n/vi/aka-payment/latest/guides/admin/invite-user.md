@@ -24,10 +24,16 @@ Thêm hoặc mời qua email, rồi đặt vai trò và đơn vị.
 
 - [Thêm hoặc mời người dùng](how-to/invite-user.md) — Ở Người dùng, bấm Thêm người dùng (kiểm tra từng email) hoặc Mời (nhiều email cùng vai trò).
 
+## Được dùng trong các hướng dẫn
+
+- [Vai trò người dùng và quyền của từng vai trò](../../reference/access/roles.md) — AkaPayment có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
+
 ## Trước khi bắt đầu
 
 - **[Không xóa hoặc vô hiệu hóa được khi còn đang được dùng](../../reference/admin/directory-delete-guards.md)**\
   Đơn vị còn đơn vị con, thành viên, đề nghị hoặc phân bổ thì không xóa được; nhóm còn thành viên hoặc đang được loại đề nghị dùng thì không xóa được.
+- **[Vai trò người dùng và quyền của từng vai trò](../../reference/access/roles.md)**\
+  AkaPayment có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
 
 ## Các bước
 
@@ -35,12 +41,12 @@ Thêm hoặc mời qua email, rồi đặt vai trò và đơn vị.
 
 1. [Thêm hoặc mời người dùng](how-to/invite-user.md)
    1. Ở thanh bên, mục **Quản trị**, mở **Người dùng** (1).
-      ![Trang Người dùng: (1) mục Người dùng ở thanh bên, (2) nút Thêm người dùng, (3) nút Mời; bảng Tên, Trạng thái, Hoạt động gần nhất, Đơn vị](/static/img/aka-payment-latest-admin-invite-user-list.webp)
+      ![Trang Người dùng: (1) mục Người dùng ở thanh bên, (2) nút Thêm người dùng, (3) nút Mời; bảng Tên, Trạng thái, Hoạt động gần nhất, Đơn vị](/static/img/invite-user-list.webp)
    2. Để thêm một người: bấm **Thêm người dùng** (2), nhập email rồi **Tiếp** (2). Làm theo kết quả kiểm tra:
-      ![Hộp thoại Thêm người dùng vào AkaPayment: (2) ô Email và nút Tiếp](/static/img/aka-payment-latest-admin-invite-user-dialog.webp)
+      ![Hộp thoại Thêm người dùng vào AkaPayment: (2) ô Email và nút Tiếp](/static/img/invite-user-dialog.webp)
    3. Để mời nhiều người: bấm **Mời** (3), nhập từng email (nhấn Enter để thêm email), chọn **Vai trò** (mặc định Thành viên) rồi **Lưu**; trang báo "Đã mời người dùng", họ tự đặt mật khẩu ở lần đăng nhập đầu tiên. Người được mời nhận email và tham gia theo Tham gia công ty từ lời mời (akabot-identity).
    4. Với dòng đang chờ, dùng **Gửi lại lời mời** hoặc **Thu hồi lời mời**.
-   5. Ở menu **Thao tác** của dòng, đặt **Nhóm phê duyệt**, **Đơn vị**, **Vai trò** (Thành viên, Vận hành, Quản trị), **Đặt lại mật khẩu ký** hoặc **Vô hiệu hóa** (**Kích hoạt lại** để bật lại).
+   5. Ở menu **Thao tác** của dòng, đặt **Nhóm phê duyệt**, **Đơn vị**, **Vai trò** (Thành viên, Vận hành, Quản trị; xem [quyền của từng vai trò](../../reference/access/roles.md)), **Đặt lại mật khẩu ký** hoặc **Vô hiệu hóa** (**Kích hoạt lại** để bật lại).
 
 ## Nếu có sự cố
 

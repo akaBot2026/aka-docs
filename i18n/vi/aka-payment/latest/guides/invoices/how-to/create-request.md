@@ -24,12 +24,12 @@ Tích các hóa đơn Sẵn sàng ở Quản lý hóa đơn, bấm Tạo ĐNTT, 
 1. Mở **Quản lý hóa đơn**, tab **Chưa tạo ĐNTT**.
 2. Tích ô đầu dòng (2) các hóa đơn **Sẵn sàng** cần thanh toán (tối đa 50), hoặc ô ở tiêu đề để chọn tất cả hóa đơn trên trang. Thanh lệnh hiện "Đã chọn N".
 
-   ![Tab Chưa tạo ĐNTT: (2) ô chọn của hai hóa đơn Sẵn sàng, thanh lệnh Đã chọn 2 với Bỏ chọn, (3) nút Tạo ĐNTT](/static/img/aka-payment-latest-invoices-create-request-select.webp)
+   ![Tab Chưa tạo ĐNTT: (2) ô chọn của hai hóa đơn Sẵn sàng, thanh lệnh Đã chọn 2 với Bỏ chọn, (3) nút Tạo ĐNTT](/static/img/create-request-select.webp)
 
 3. Bấm **Tạo ĐNTT** (3). Hộp thoại **Chọn loại yêu cầu** mở ra.
 4. Chọn **Loại yêu cầu** (4); điền các trường tổng quan mà loại đó hỏi (ví dụ mục đích yêu cầu, đối tượng thanh toán).
 
-   ![Hộp thoại Chọn loại yêu cầu: (4) ô Loại yêu cầu, các ô Mục đích yêu cầu và Đối tượng thanh toán, (5) nút Tạo ĐNTT](/static/img/aka-payment-latest-invoices-create-request-dialog.webp)
+   ![Hộp thoại Chọn loại yêu cầu: (4) ô Loại yêu cầu, các ô Mục đích yêu cầu và Đối tượng thanh toán, (5) nút Tạo ĐNTT](/static/img/create-request-dialog.webp)
 
 5. Bấm **Tạo ĐNTT** (5). Hệ thống tạo đề nghị nháp (có số chứng từ) và mở **Quy trình tạo** ở bước **Tổng quan** với các trường vừa điền; tổng đề nghị đã bằng tổng các hóa đơn.
 6. Bấm **Tiếp tục** sang **Bảng kê chi phí**: mỗi hóa đơn là một dòng chi phí với số hóa đơn, mô tả và tổng tiền điền sẵn. Xem lại, sửa rồi đi tiếp như khi tạo đề nghị: [Tạo đề nghị và điền đến bước Xem lại](../../requests/how-to/create-draft.md), rồi nộp ở [Nộp đề nghị](../../requests/how-to/submit.md).

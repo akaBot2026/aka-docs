@@ -38,9 +38,9 @@ Check each budget item and cost center.
    If this is not already satisfied, follow [Start a new request and complete the Overview step](how-to/start-draft.md) below.
 2. [Start a new request and complete the Overview step](how-to/start-draft.md) — only if [A draft request is open](../../troubleshooting/requests/draft-open.md) is not already satisfied
    1. Click **Create payment request** at the top of the page to open the default request type. Click the arrow beside it to open the list of enabled request types and find and select one (sample data: Payment, Advance, Advance settlement, Prepayment, Other payment; the actual list is configured by an administrator). A draft is created immediately.
-      ![Top of the My requests page: (1) the Create payment request button and the request type list opened from the arrow beside it (Payment, Advance, Advance settlement, Prepayment, Other payment)](/static/img/aka-payment-latest-requests-start-draft-button.webp)
+      ![Top of the My requests page: (1) the Create payment request button and the request type list opened from the arrow beside it (Payment, Advance, Advance settlement, Prepayment, Other payment)](/static/img/start-draft-button.webp)
    2. On the **1 Overview** step, enter the **Request purpose** (2); check the **Requester** (you), **Approving unit** (your unit), **Payee** (pre-filled), and other fields such as Request date, Document number, Company, Budget period, Payment deadline, and Request description. The Approving unit is also the default Cost center for expense lines.
-      ![Step 1, Overview, of the draft: (2) the Request purpose field; Requester, Approving unit, Budget period, and Payee are pre-filled; (3) the Continue button](/static/img/aka-payment-latest-requests-start-draft-overview.webp)
+      ![Step 1, Overview, of the draft: (2) the Request purpose field; Requester, Approving unit, Budget period, and Payee are pre-filled; (3) the Continue button](/static/img/start-draft-overview.webp)
    3. Click **Continue** (3) to go to the **2 Expense breakdown** step.
 3. [Check the budget before submitting](how-to/check-budget.md)
    1. On the **2 Expense breakdown** step, click the arrow beside **Add expense** (on mobile: the ⋯ menu), then select **Check budget**. This option is available only when budget checking is enabled for the request type.

@@ -16,7 +16,7 @@ In the sidebar, open Reports → Budget Plan vs. Actual, select a month range, a
 
 1. In the sidebar, open **Reports** (1).
 
-   ![Budget Plan vs. Actual report: (1) Reports group in the sidebar, (2) Budget Plan vs. Actual item, (3) By Cost Center tab next to By Budget Item and Detailed Report, (4) month selector next to the Budget Item field; columns Opening Balance, Spent, In Progress, Total Budget, Cumulative Total Budget, Usage %](/static/img/aka-payment-latest-reports-budget-vs-actual.webp)
+   ![Budget Plan vs. Actual report: (1) Reports group in the sidebar, (2) Budget Plan vs. Actual item, (3) By Cost Center tab next to By Budget Item and Detailed Report, (4) month selector next to the Budget Item field; columns Opening Balance, Spent, In Progress, Total Budget, Cumulative Total Budget, Usage %](/static/img/budget-vs-actual.webp)
 
 2. Select **Budget Plan vs. Actual** (2) (the "Budget Plan vs. Actual report" page).
 3. Switch between the **By Cost Center** (3), **By Budget Item**, and **Detailed Report** tabs.

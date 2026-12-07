@@ -14,7 +14,7 @@ Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo h�
 **Quyền cần có:** admin
 
 
-![Trang Quản trị → Hóa đơn đầu vào: ô Đơn vị, thẻ Người dùng tải lên đang bật với Định dạng chấp nhận, Dung lượng tối đa mỗi tệp và Kiểm tra trên Cổng HĐĐT, các thẻ Email, Tải định kỳ từ TCT, Kết nối AkaConnect đang tắt](/static/img/aka-payment-latest-invoice-sources-settings.webp)
+![Trang Quản trị → Hóa đơn đầu vào: ô Đơn vị, thẻ Người dùng tải lên đang bật với Định dạng chấp nhận, Dung lượng tối đa mỗi tệp và Kiểm tra trên Cổng HĐĐT, các thẻ Email, Tải định kỳ từ TCT, Kết nối AkaConnect đang tắt](/static/img/settings.webp)
 
 Có 5 nguồn: **Người dùng tải lên**, **Email** (IMAP), **Tải định kỳ từ TCT** (tải định kỳ từ Cổng HĐĐT của Tổng cục Thuế), **Kết nối AkaConnect** (Gmail, Outlook) và **Tài khoản AkaPay**. Hóa đơn từ các nguồn đang bật được đưa vào trang Quản lý hóa đơn. Riêng nguồn Email: trang lưu được hòm thư và kiểm tra kết nối IMAP, nhưng phần đọc thư và đưa hóa đơn vào danh sách chưa được hỗ trợ (xem [Nhận hóa đơn qua hòm thư email (IMAP)](../connect-mailbox.md)).
 

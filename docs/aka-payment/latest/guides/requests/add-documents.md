@@ -38,9 +38,9 @@ Shared documents are attached to all expense lines and used when reconciling eac
    If this condition is not met, follow [Start a new request and complete the Overview step](how-to/start-draft.md) below.
 2. [Start a new request and complete the Overview step](how-to/start-draft.md) — only if [A draft request is open](../../troubleshooting/requests/draft-open.md) has not been met
    1. Click **Create payment request** at the top of the page (opens the default request type); click the arrow beside it to open the list of enabled request types and select one (sample data: Payment, Advance, Advance settlement, Prepayment, Other payment; the actual list is configured by an administrator). A draft is created immediately.
-      ![Top of the My Requests page: (1) the Create payment request button and the list of request types opened from the arrow beside it (Payment, Advance, Advance settlement, Prepayment, Other payment)](/static/img/aka-payment-latest-requests-start-draft-button.webp)
+      ![Top of the My Requests page: (1) the Create payment request button and the list of request types opened from the arrow beside it (Payment, Advance, Advance settlement, Prepayment, Other payment)](/static/img/start-draft-button.webp)
    2. In step **1 Overview**, enter the **Request purpose** (2); check the **Requester** (you), **Approving unit** (your unit), **Payee** (pre-filled), and other fields such as Request date, Document number, Company, Budget period, Payment due date, and Request description. The Approving unit is also the default Cost center for expense lines.
-      ![Step 1 Overview of the draft: (2) the Request purpose field; Requester, Approving unit, Budget period, and Payee are pre-filled; (3) the Continue button](/static/img/aka-payment-latest-requests-start-draft-overview.webp)
+      ![Step 1 Overview of the draft: (2) the Request purpose field; Requester, Approving unit, Budget period, and Payee are pre-filled; (3) the Continue button](/static/img/start-draft-overview.webp)
    3. Click **Continue** (3) to go to step **2 Expense breakdown**.
 3. [Attach shared documents to the entire request](how-to/add-shared-documents.md)
    1. In step **2 Expense breakdown**, click **Shared documents** (the dialog says "Attached to all N expense lines and used when reconciling each line").

@@ -35,7 +35,7 @@ Cơ cấu đơn vị quyết định luồng phê duyệt và phạm vi xem đ�
 
 1. [Thêm hoặc sửa một đơn vị trong cơ cấu tổ chức](how-to/manage-organization.md)
    1. Ở thanh bên, mục **Quản trị**, mở **Cơ cấu tổ chức** (1) (cây đơn vị bên trái với ô "Tìm đơn vị", thành viên bên phải).
-      ![Trang Tổ chức: (1) mục Cơ cấu tổ chức ở thanh bên, cây đơn vị với ô Tìm đơn vị và (2) nút + Thêm đơn vị; bên phải là thành viên của đơn vị đang chọn với nút Thêm người dùng](/static/img/aka-payment-latest-admin-manage-organization.webp)
+      ![Trang Tổ chức: (1) mục Cơ cấu tổ chức ở thanh bên, cây đơn vị với ô Tìm đơn vị và (2) nút + Thêm đơn vị; bên phải là thành viên của đơn vị đang chọn với nút Thêm người dùng](/static/img/manage-organization.webp)
    2. Bấm **Thêm đơn vị** (nút +, 2), hoặc ở menu **Thao tác** của một đơn vị chọn **Thêm đơn vị con**; **Chỉnh sửa đơn vị** để sửa.
    3. Nhập **Tên**, **Mã** (dùng chữ in hoa, số, dấu gạch ngang (-) hoặc gạch dưới) và **Mô tả**, rồi **Lưu**.
    4. Chọn đơn vị rồi bấm **Thêm người dùng** để thêm thành viên; ở dòng thành viên dùng **Đặt làm trưởng bộ phận** để các bước duyệt giao cho trưởng bộ phận được chuyển đến người này, hoặc **Xóa khỏi đơn vị**.

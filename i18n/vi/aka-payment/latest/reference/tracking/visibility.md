@@ -19,4 +19,5 @@ Quy tắc xem: quản trị viên hoặc người vận hành; người tạo; n
 
 ## Được dùng trong các hướng dẫn
 
+- [Vai trò người dùng và quyền của từng vai trò](../access/roles.md) — AkaPayment có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
 - [Trao đổi và chia sẻ một đề nghị](../../guides/approvals/how-to/discuss-request.md) — Ở trang chi tiết đề nghị, viết ở mục Trao đổi hoặc bấm Chia sẻ để cho người khác xem.

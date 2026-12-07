@@ -21,7 +21,7 @@ Mở danh mục (Cấu hình → Danh mục dùng chung, hoặc Quản lý ngân
 
 1. Mở danh mục: ở thanh bên, mục **Cấu hình** → **Danh mục dùng chung** rồi chọn danh mục (1) (Nhà cung cấp, Ngân hàng, Loại chi phí, Tài khoản thụ hưởng…); riêng **Khoản mục ngân sách** và **Dự án** nằm ở mục **Quản lý ngân sách**.
 
-   ![Danh mục Nhà cung cấp: (1) mục Nhà cung cấp trong Danh mục dùng chung ở thanh bên, (2) ô Tìm kiếm, (3) nút Thêm nhà cung cấp cạnh mũi tên thao tác; bảng Tên, Mã số thuế, Điện thoại, Địa chỉ, Trạng thái](/static/img/aka-payment-latest-master-data-supplier-list.webp)
+   ![Danh mục Nhà cung cấp: (1) mục Nhà cung cấp trong Danh mục dùng chung ở thanh bên, (2) ô Tìm kiếm, (3) nút Thêm nhà cung cấp cạnh mũi tên thao tác; bảng Tên, Mã số thuế, Điện thoại, Địa chỉ, Trạng thái](/static/img/supplier-list.webp)
 
 2. Dùng ô **Tìm kiếm** (2) để tìm bản ghi đã có (Nhà cung cấp và Tài khoản thụ hưởng cần gõ vài ký tự; Tài khoản thụ hưởng lọc thêm theo loại).
 3. Bấm nút **Thêm …** (3) trên thanh công cụ (ví dụ **Thêm nhà cung cấp**: Tên, Mã số thuế, Địa chỉ, Điện thoại, Email và **Thêm tài khoản mới** cho tài khoản thụ hưởng; **Thêm khoản mục** / **Thêm dự án**: Tên, Mô tả), hoặc biểu tượng bút **Sửa bản ghi** ở dòng; bấm **Lưu**.

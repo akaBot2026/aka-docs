@@ -17,7 +17,7 @@ displayed_sidebar: akaPaymentSidebar
 1. Ở thanh bên mở **Báo cáo** (chỉ có trên máy tính).
 2. Chọn **Kế hoạch ngân sách hàng tháng** (2) (trang "Báo cáo kế hoạch ngân sách hàng tháng": tổng hợp kế hoạch ngân sách theo từng mục ngân sách hoặc đơn vị tổ chức theo mỗi tháng).
 
-   ![Báo cáo kế hoạch ngân sách hàng tháng: (2) mục Kế hoạch ngân sách hàng tháng ở thanh bên, (3) tab Theo đơn vị chịu chi phí và ô Năm cạnh ô Mục ngân sách; bảng Tháng 1 đến Tháng 12 và Tổng cộng](/static/img/aka-payment-latest-reports-plan-monthly.webp)
+   ![Báo cáo kế hoạch ngân sách hàng tháng: (2) mục Kế hoạch ngân sách hàng tháng ở thanh bên, (3) tab Theo đơn vị chịu chi phí và ô Năm cạnh ô Mục ngân sách; bảng Tháng 1 đến Tháng 12 và Tổng cộng](/static/img/plan-monthly.webp)
 
 3. Chọn tab **Theo đơn vị chịu chi phí** (3) (chỉ có khi ngân sách phân bổ theo đơn vị) hoặc **Theo mục ngân sách**, rồi chọn **Năm** (3) (mặc định năm hiện tại).
 4. Lọc theo **Mục ngân sách** (tab đơn vị) hoặc **Đơn vị tổ chức** (tab mục ngân sách) nếu cần.

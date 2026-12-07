@@ -15,13 +15,15 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
 
 - **[Cannot delete or disable while still in use](../../../reference/admin/directory-delete-guards.md)**\
   Units with child units, members, requests, or allocations cannot be deleted; groups with members or currently used by a request type cannot be deleted.
+- **[User roles and permissions](../../../reference/access/roles.md)**\
+  AkaPayment has three roles: Member, Operator, and Administrator. Unit heads have additional permissions over their unit. The table below lists what each role can do.
 
 
 ## Steps
 
 1. In the sidebar, under **Administration**, open **Users** (1).
 
-   ![Users page: (1) Users in the sidebar, (2) Add user button, (3) Invite button; Name, Status, Last activity, Unit table](/static/img/aka-payment-latest-admin-invite-user-list.webp)
+   ![Users page: (1) Users in the sidebar, (2) Add user button, (3) Invite button; Name, Status, Last activity, Unit table](/static/img/invite-user-list.webp)
 
 2. To add one user: click **Add user** (2), enter an email, then click **Next** (2). Follow the result of the check:
    - Already an AkaPayment user: no need to add them again.
@@ -29,11 +31,11 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
    - Has an account but isn't in the company: click **Send invitation**; they receive an email and join after accepting.
    - Doesn't have an account: enter **First name**, **Last name**, and **Temporary password** (at least 6 characters; they change the password when they first sign in), then click **Create account**; copy the password immediately because it is shown only once.
 
-   ![Add user to AkaPayment dialog: (2) Email field and Next button](/static/img/aka-payment-latest-admin-invite-user-dialog.webp)
+   ![Add user to AkaPayment dialog: (2) Email field and Next button](/static/img/invite-user-dialog.webp)
 
 3. To invite multiple people: click **Invite** (3), enter each email (press Enter to add an email), select a **Role** (Member by default), then click **Save**; the page displays "Users invited," and they set their own password the first time they sign in. Invited users receive an email and join using Join company from the invitation (akabot-identity).
 4. For a pending row, use **Resend invitation** or **Revoke invitation**.
-5. In the row's **Actions** menu, set the **Approval group**, **Unit**, and **Role** (Member, Operator, Administrator), **Reset signing password**, or **Disable** (**Reactivate** to enable the user again).
+5. In the row's **Actions** menu, set the **Approval group**, **Unit**, and **Role** (Member, Operator, Administrator; see [permissions for each role](../../../reference/access/roles.md)), **Reset signing password**, or **Disable** (**Reactivate** to enable the user again).
 
 ## Troubleshooting
 

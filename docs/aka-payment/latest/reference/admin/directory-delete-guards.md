@@ -19,6 +19,7 @@ A unit cannot be deleted while it has child units, members, requests, or allocat
 
 ## Used in these guides
 
+- [User roles and permissions for each role](../access/roles.md) — AkaPayment has three roles: Member, Operations, and Administrator. Unit heads have additional permissions on their unit. The table below lists what each role can do.
 - [Add or invite users](../../guides/admin/how-to/invite-user.md) — In Users, click Add user (to check each email) or Invite (to invite multiple email addresses with the same role).
 - [Add or edit an approval group](../../guides/admin/how-to/manage-approval-group.md) — In Approval groups, click Add approval group, then add or remove members.
 - [Add or edit a unit in the organization structure](../../guides/admin/how-to/manage-organization.md) — In Organization structure, click Add unit or Add child unit, then add users and assign a department head.

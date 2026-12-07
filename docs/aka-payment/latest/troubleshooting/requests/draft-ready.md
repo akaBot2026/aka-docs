@@ -14,7 +14,7 @@ On the Review step, the request shows the "Ready to submit" status, with no bloc
 **Check:** Open the request on the **Review** step (step 4): the label in the top-right corner of the Creation Workflow bar reads "Ready to submit," and the "Submit Request" button is enabled (the message "Some checks are still unresolved." is not shown).
 
 
-![Creation Workflow bar on step 4, Review: all four steps are complete and the Ready to submit label is displayed](/static/img/aka-payment-latest-requests-draft-ready.webp)
+![Creation Workflow bar on step 4, Review: all four steps are complete and the Ready to submit label is displayed](/static/img/draft-ready.webp)
 
 All steps are valid: the request includes expenses, the beneficiary matches the total expenses, all required supporting documents are attached, and (for reconciliation requests) reconciliation is complete.
 

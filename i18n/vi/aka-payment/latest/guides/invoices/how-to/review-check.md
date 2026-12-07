@@ -24,7 +24,7 @@ Mở hóa đơn, xem bước kiểm tra nào dừng; bấm Thử lại khi Gián
    - Đang chạy: Đang chờ, Đang chạy.
    - Xong: Đạt, Khớp một phần, Đã ghi đè, Không kiểm tra.
 
-   ![Thẻ xem nhanh khi rê chuột lên số hóa đơn: Loại, Tệp, Thông tin từ nguồn và (1) mục Kiểm tra với Là hóa đơn: Đạt, Đọc hóa đơn: Đạt, Tra cứu cổng thuế: Không kiểm tra](/static/img/aka-payment-latest-invoices-review-check-hover.webp)
+   ![Thẻ xem nhanh khi rê chuột lên số hóa đơn: Loại, Tệp, Thông tin từ nguồn và (1) mục Kiểm tra với Là hóa đơn: Đạt, Đọc hóa đơn: Đạt, Tra cứu cổng thuế: Không kiểm tra](/static/img/review-check-hover.webp)
 
 2. Bấm vào dòng để mở hóa đơn. Khung kiểm tra ghi lý do dừng: "Không phải hóa đơn", "Không hợp lệ trên cổng thuế", hoặc "Dừng ở bước phân loại tệp / đọc hóa đơn / tra cứu cổng thuế", kèm **Kết quả tra cứu cổng thuế**.
 3. Trạng thái **Gián đoạn**: bấm **Thử lại** để chạy lại bước đã dừng.

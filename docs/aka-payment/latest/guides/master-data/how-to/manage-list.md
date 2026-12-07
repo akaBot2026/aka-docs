@@ -21,7 +21,7 @@ Open the catalog (Settings → Shared Master Data, or Budget Management → Budg
 
 1. Open the catalog: in the sidebar, go to **Settings** → **Shared Master Data**, then select a catalog (1) (Suppliers, Banks, Expense Types, Beneficiary Accounts, etc.). **Budget Items** and **Projects** are under **Budget Management**.
 
-   ![Supplier catalog: (1) Suppliers under Shared Master Data in the sidebar, (2) Search box, (3) Add supplier button next to the actions dropdown; columns for Name, Tax ID, Phone, Address, and Status](/static/img/aka-payment-latest-master-data-supplier-list.webp)
+   ![Supplier catalog: (1) Suppliers under Shared Master Data in the sidebar, (2) Search box, (3) Add supplier button next to the actions dropdown; columns for Name, Tax ID, Phone, Address, and Status](/static/img/supplier-list.webp)
 
 2. Use the **Search** box (2) to find an existing record (for Suppliers and Beneficiary Accounts, enter a few characters; Beneficiary Accounts can also be filtered by type).
 3. Click **Add …** (3) on the toolbar (for example, **Add supplier**: Name, Tax ID, Address, Phone, Email, and **Add new account** for a beneficiary account; **Add budget item** / **Add project**: Name, Description), or click the pencil icon **Edit record** in the row; then click **Save**.

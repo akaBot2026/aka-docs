@@ -3,8 +3,8 @@ id: overview
 title: Overview
 sidebar_label: Overview
 sidebar_position: 1
+description: AkaPayment giúp nhân viên lập đề nghị thanh toán kèm hóa đơn và chứng từ, nộp theo luồng phê duyệt của đơn vị, và giúp người duyệt và kế toán xử lý, đối soát…
 displayed_sidebar: akaPaymentSidebar
-description: AkaPayment giúp nhân viên lập đề nghị thanh toán kèm hóa đơn và chứng từ, nộp theo luồng phê duyệt của đơn vị, và giúp người duyệt và kế toán xử lý, đối soát và…
 ---
 AkaPayment giúp nhân viên lập đề nghị thanh toán kèm hóa đơn và chứng từ, nộp theo luồng phê duyệt của đơn vị,
 và giúp người duyệt và kế toán xử lý, đối soát và ghi nhận chi tiền. Hóa đơn đầu vào được nhận từ tệp người dùng tải lên,
