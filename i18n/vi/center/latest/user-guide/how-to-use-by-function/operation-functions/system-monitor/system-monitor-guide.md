@@ -16,13 +16,15 @@ displayed_sidebar: centerSidebar
 - Nhận và quản lý **Cảnh báo** toàn cụm (banner giao diện, Email, Webhook Slack/Teams/NOC), bao gồm **Đóng (Acknowledge)** và **Mở lại** đồng bộ trên mọi node HA.
 - Tải **Log hệ thống** đã che thông tin nhạy cảm (`.gz`), xuất **Gói chẩn đoán** (`.zip`), thay đổi **Mức Log** runtime kèm tự hoàn nguyên theo TTL, và tinh chỉnh ngưỡng trực tiếp trên tab **Cấu hình** không cần khởi động lại Center.
 
+> **Gặp thuật ngữ khó hiểu?** Xem [Bảng thuật ngữ](#glossary) ở cuối trang.
+
 ### Yêu cầu truy cập & Mặc định
 
-- **Quyền truy cập:** `ROLE_ADMIN`. Tài khoản không có quyền Admin không thể truy cập **Giám sát hệ thống** trên thanh điều hướng bên trái (`/system-monitor`) hoặc `/api/admin/system/**`.
+- **Quyền truy cập:** `ROLE_ADMIN` (vai trò quản trị viên). Tài khoản không có quyền Admin không thể truy cập **Giám sát hệ thống** trên thanh điều hướng bên trái (`/system-monitor`) hoặc `/api/admin/system/**`.
 - **Trạng thái mặc định:** **Tắt** (`application.system-monitor.enabled: false`) để không phát sinh tài nguyên nền khi chưa có nhu cầu sử dụng.
 - **Chế độ hoạt động:**
-  - **Đơn lẻ (Standalone):** Thu thập thông số và lưu lịch sử cục bộ trên node hiện tại.
-  - **HA (Redis):** Tự động phát hiện các node đang chạy qua heartbeat Redis (`node-ttl-seconds: 180`, đánh dấu `STALE` sau `60s`), lấy metrics/log/thread dump xuyên node và đồng bộ cấu hình, trạng thái đóng cảnh báo toàn cụm.
+  - **Đơn lẻ (Standalone):** Center chạy trên một máy chủ duy nhất (một node). Thông số và lịch sử được lưu trên node đó.
+  - **HA (High Availability – Dự phòng cao, Redis):** Nhiều máy chủ Center (node) chạy cùng nhau. Mỗi node định kỳ gửi tín hiệu "còn sống" (*heartbeat*) qua Redis để các node nhìn thấy nhau. Node không có heartbeat quá `60s` bị đánh dấu `STALE`, và bị loại khỏi danh sách sau `180s` (`node-ttl-seconds`). Bạn xem được thông số, log và thread dump của mọi node ngay trên một trang; cấu hình và trạng thái đóng cảnh báo được đồng bộ toàn cụm.
 
 ---
 
@@ -74,10 +76,10 @@ application:
 | :--- | :--- | :--- |
 | **Process / System CPU** | `% CPU` tiến trình Center (`App`) và toàn máy chủ (`Server`), kèm số nhân CPU và load. | Cảnh báo `>= 85%`, Nghiêm trọng `>= 95%` (tính theo App CPU) |
 | **JVM Heap Memory** | Bộ nhớ Heap đang dùng so với giới hạn `-Xmx` và số luồng **Threads**. | Cảnh báo `>= 80%`, Nghiêm trọng `>= 90%` |
-| **HikariCP Pool** | Kết nối DB đang dùng / tối đa, kèm `Idle` và `Pending` (đang chờ). | Cảnh báo khi dùng cao; Nghiêm trọng khi `Pending > 0` |
+| **HikariCP Pool** | Nhóm kết nối database mà Center sử dụng (HikariCP): kết nối đang dùng / tối đa, kèm `Idle` (đang rảnh) và `Pending` (yêu cầu đang chờ kết nối trống). | Cảnh báo khi dùng cao; Nghiêm trọng khi `Pending > 0` |
 | **Disk Usage** | Mức đầy cao nhất trong các ổ đĩa máy chủ và dung lượng còn trống. | Cảnh báo `>= 80%`, Nghiêm trọng `>= 90%` |
-| **ActiveMQ Connections** | Số kết nối Producer (`P`) / Consumer (`C`), Leases và **Online Agents**. | Xác nhận kết nối broker và Agent ổn định |
-| **Webhook Breakers Open** | Số Webhook Circuit Breaker đang mở, lỗi HTTP `5xx` và hạn mức Mail còn lại. | Bình thường: `0` breaker mở |
+| **ActiveMQ Connections** | Kết nối tới ActiveMQ message broker (thành phần nhắn tin mà Center sử dụng): Producer (`P`, bên gửi) / Consumer (`C`, bên nhận), Leases và **Online Agents**. | Xác nhận kết nối broker và Agent ổn định |
+| **Webhook Breakers Open** | Số Webhook Circuit Breaker đang mở (circuit breaker tạm ngừng gọi tới địa chỉ webhook liên tục lỗi), số lỗi HTTP `5xx` (lỗi do máy chủ nhận trả về) và hạn mức Mail còn lại. | Bình thường: `0` breaker mở |
 
 6. Dùng thanh **Trend Range** **`(6)`** để chuyển khung thời gian biểu đồ (`1h`, `6h`, `24h`, `7d`).
 
@@ -90,13 +92,13 @@ application:
 **Thao tác:**
 1. Chọn khung thời gian ở **Trend Range** **`(1)`**:
    - **`1h`** hiển thị mẫu chi tiết mỗi 10 giây từ bộ nhớ RAM.
-   - **`6h`**, **`24h`**, **`7d`** truy vấn từ kho lịch sử **H2** nội bộ.
+   - **`6h`**, **`24h`**, **`7d`** đọc từ kho lịch sử cục bộ (một cơ sở dữ liệu **H2** nhúng do Center quản lý).
 2. Xem badge **H2 History** **`(2)`** ở góc phải để biết số ngày lưu trữ, dung lượng file và số mẫu đã lưu.
 3. Đối chiếu từng biểu đồ với các đường ngưỡng nét đứt Cảnh báo / Nghiêm trọng:
    - **`(3)` CPU:** So sánh `Process CPU %` và `System CPU %` (cảnh báo tính theo `Process CPU %`).
-   - **`(4)` JVM Heap:** Dạng răng cưa lên rồi tụt sau mỗi chu kỳ GC là bình thường; đáy răng cưa tăng dần là dấu hiệu áp lực bộ nhớ.
-   - **`(5)` DB connections (HikariCP):** Theo dõi `Active` và `Pending`. `Pending > 0` kéo dài nghĩa là DB pool đã cạn.
-   - **`(6)` JVM threads:** Theo dõi số luồng JVM; cần kiểm tra nếu số luồng tăng liên tục không giảm lại.
+   - **`(4)` JVM Heap:** Dạng răng cưa là bình thường: bộ nhớ tăng lên rồi tụt xuống mỗi khi Java giải phóng bộ nhớ không dùng (thu gom rác, GC). Nếu đáy răng cưa tăng dần theo thời gian, bộ nhớ đang thiếu.
+   - **`(5)` DB connections (HikariCP):** Theo dõi `Active` và `Pending`. Nếu `Pending` lớn hơn `0` kéo dài, mọi kết nối database đều đang bận và các yêu cầu phải chờ.
+   - **`(6)` JVM threads:** Theo dõi số luồng JVM (đơn vị xử lý đang chạy trong Center); cần kiểm tra nếu số luồng tăng liên tục và không trở về mức thông thường.
 
 ---
 
@@ -105,9 +107,9 @@ application:
 ![Ổ đĩa máy chủ và Async Thread Pools](/static/img/center-system-monitor-metrics-pools-storage.png)
 
 **Thao tác:**
-1. Xem **Server Storage Volumes** **`(1)`** để kiểm tra **Free / Total**, **Usage**, **Write Status** (`Writable` hay `Read-Only` qua write-probe định kỳ) và **Consumption / ETA**.
-2. Bấm mở **Async Thread Pools** **`(2)`** để xem chi tiết 8 nhóm luồng nền. Hệ thống khỏe có **`0 rejected`** và **Queue / Capacity** thấp (cảnh báo khi đạt `70%` hàng đợi, `5.000` task tồn đọng, hoặc toàn bộ luồng bận kèm task chờ).
-3. Bấm mở **Health Components** **`(3)`** để kiểm tra các thành phần Spring Boot Actuator (Database, Redis, ActiveMQ, Disk, Mail).
+1. Xem **Server Storage Volumes** **`(1)`** để kiểm tra **Free / Total**, **Usage**, **Write Status** (`Writable` hay `Read-Only`, kiểm tra bằng thử ghi định kỳ) và **Consumption / ETA** (tốc độ dùng dung lượng và thời gian ước tính đến khi đầy ổ).
+2. Bấm mở **Async Thread Pools** **`(2)`** để xem chi tiết 8 nhóm luồng nền (các nhóm tiến trình xử lý việc song song ở chế độ nền). Hệ thống khỏe có **`0 rejected`** (không có việc nào bị từ chối do hàng chờ đầy) và **Queue / Capacity** thấp (số việc đang chờ so với số việc tối đa được phép chờ). Cảnh báo khi hàng chờ đầy `70%`, khi có `5.000` việc đang chờ, hoặc khi toàn bộ luồng đều bận mà vẫn còn việc chờ.
+3. Bấm mở **Health Components** **`(3)`** để xem kết quả kiểm tra sức khỏe của từng thành phần cốt lõi (Database, Redis, ActiveMQ, Disk, Mail).
 
 | Tên Pool | Vai trò |
 | :--- | :--- |
@@ -129,8 +131,14 @@ application:
 **Thao tác:**
 1. Bấm tab **Diagnostics & Alerts** (**Chẩn đoán & Cảnh báo**) **`(1)`** (badge đỏ hiển thị số cảnh báo đang kích hoạt).
 2. Xem **Automated Root-Cause Diagnostics** **`(2)`** để biết các bất thường tự phát hiện gồm **Severity / Node**, **Summary**, **Evidence** và **Recommendation**.
-3. Xem **Dependency Latency Probes** **`(3)`** để kiểm tra độ trễ và trạng thái `UP`/`DOWN` của **Database**, **Redis (HA)** và **Storage Write Probe**.
-4. Xem **Database Health & Space** **`(4)`** để theo dõi độ trễ Ping DB, **Systemic DB Errors**, **Blocking Sessions**, **DB Log Space**, **Tablespaces** và trạng thái **CleanData**.
+3. Xem **Dependency Latency Probes** **`(3)`** (các lệnh gọi thử nhanh để đo tốc độ phản hồi của từng thành phần phụ thuộc) để kiểm tra thời gian phản hồi và trạng thái `UP`/`DOWN` của **Database**, **Redis (HA)** và **Storage Write Probe** (kiểm tra thử ghi định kỳ trên ổ lưu trữ).
+4. Xem **Database Health & Space** **`(4)`**:
+   - **Độ trễ Ping DB:** thời gian database trả lời một yêu cầu đơn giản.
+   - **Systemic DB Errors:** các lỗi database mà phép kiểm tra phát hiện được.
+   - **Blocking Sessions:** các phiên database đang phải chờ vì phiên khác đang giữ khóa (lock).
+   - **DB Log Space:** dung lượng các file log của database đang sử dụng.
+   - **Tablespaces:** vùng lưu trữ nơi database chứa dữ liệu.
+   - **CleanData:** trạng thái tác vụ dọn dữ liệu của Center.
 
 ---
 
@@ -139,10 +147,10 @@ application:
 ![Bảng lớn nhất và Phân tích Thread Dump](/static/img/center-system-monitor-diagnostics-largest-tables.png)
 
 **Thao tác:**
-1. Bấm **Sync** (**Đồng bộ**) **`(1)`** để đọc top 10 bảng lớn nhất theo yêu cầu (chỉ truy vấn metadata catalog, không quét dữ liệu bảng; giới hạn **tối đa 1 lần/phút toàn cụm HA**).
+1. Bấm **Sync** (**Đồng bộ**) **`(1)`** để đọc top 10 bảng lớn nhất theo yêu cầu. Center chỉ đọc thông tin kích thước bảng mà database đã lưu sẵn (không quét dữ liệu từng dòng), và Sync chỉ chạy được **tối đa 1 lần/phút trên toàn cụm**.
 2. Xem bảng **Largest Tables** **`(2)`** (`Rows (est.)`, `Data`, `Index`, `Total`) để phát hiện các bảng phình to nhanh (như bảng audit hoặc log).
    - Nếu tài khoản DB thiếu quyền chỉ đọc view hệ thống, khung **Quyền database chưa được cấp** sẽ xuất hiện kèm nút **Copy SQL** gửi DBA (Center không bao giờ tự chạy `GRANT`). Xem thêm [Quyền database cho System Monitor](./database-permissions.md).
-3. Bấm **Capture Thread Dump** **`(3)`** để chụp trạng thái luồng trên node đang chọn và phát hiện deadlock (`DEADLOCK DETECTED!`).
+3. Bấm **Capture Thread Dump** **`(3)`** để chụp nhanh xem mọi luồng (đơn vị xử lý) trên node đang chọn đang làm gì. Dùng khi Center chậm hoặc bị treo. Nếu hai hay nhiều luồng chặn nhau vĩnh viễn (*deadlock*), kết quả hiển thị `DEADLOCK DETECTED!`.
 
 ---
 
@@ -183,9 +191,9 @@ application:
 
 **Thao tác:**
 1. Nhập tên package hoặc class vào ô **Filter logger name...** **`(1)`** (ví dụ: `aka.rpa.orchestrator.service`).
-2. Chọn thời gian **Auto-revert TTL** **`(2)`** (mặc định **15 phút**, tối đa **60 phút**) để hệ thống tự hoàn nguyên mức log cũ, tránh quên tắt `DEBUG` làm đầy đĩa.
+2. Chọn thời gian **Auto-revert TTL** **`(2)`** (thời gian trước khi mức log tự trở về như cũ; mặc định **15 phút**, tối đa **60 phút**) để hệ thống tự hoàn nguyên mức log cũ, tránh quên tắt `DEBUG` làm đầy đĩa.
 3. Tick **Apply to all HA nodes** **`(3)`** nếu muốn áp dụng cho toàn cụm HA; bỏ chọn để chỉ áp dụng cho node hiện tại.
-4. Chọn mức mới ở **New Level** (`TRACE`, `DEBUG`, `INFO`, `WARN`, `ERROR`, `OFF`) và bấm **Apply** **`(4)`**. Cột **Temporary Override** sẽ hiển thị mức tạm thời và mốc **Reverts at**.
+4. Chọn mức mới ở **New Level** (từ chi tiết nhất đến ít nhất: `TRACE`, `DEBUG`, `INFO`, `WARN`, `ERROR`, `OFF`; `OFF` là không ghi log) và bấm **Apply** **`(4)`**. Cột **Temporary Override** sẽ hiển thị mức tạm thời và mốc **Reverts at**.
 
 ---
 
@@ -195,8 +203,8 @@ application:
 
 **Thao tác:**
 1. Kiểm tra các badge lưu trữ và đồng bộ **`(1)`** (`H2 Persisted`, `HA Redis Sync`, và `Customized` khi đã tùy chỉnh khác `application.yml`).
-2. Chỉnh ngưỡng trong mục **Alert Thresholds** **`(3)`** (CPU, JVM Heap, Disk Usage, Disk ETA, DB Ping, DB Log Space, DB Tablespace, CleanData Max Stale, Async Pool Queue %, số task tồn đọng và cảnh báo bão hòa luồng).
-3. Chỉnh **Alert Delivery & Anti-Spam** **`(4)`** (bật/tắt cảnh báo, **Sustained Breaches**, **Alert Cooldown**, **Email Recipients** cách nhau dấu phẩy, **Webhook URL**) và **History & Inspection Intervals** phía dưới.
+2. Chỉnh ngưỡng trong mục **Alert Thresholds** **`(3)`** (CPU, JVM Heap, Disk Usage, Disk ETA (số giờ còn lại trước khi đầy đĩa), DB Ping, DB Log Space, DB Tablespace, CleanData Max Stale (số ngày không có lần dọn dữ liệu hoàn tất), Async Pool Queue %, số task tồn đọng và cảnh báo bão hòa luồng).
+3. Chỉnh **Alert Delivery & Anti-Spam** **`(4)`** (bật/tắt cảnh báo; **Sustained Breaches**: số lần kiểm tra liên tiếp phải vượt ngưỡng trước khi phát cảnh báo; **Alert Cooldown**: thời gian chờ tối thiểu trước khi gửi lại cùng một cảnh báo; **Email Recipients** cách nhau dấu phẩy, **Webhook URL**) và **History & Inspection Intervals** phía dưới.
 4. Bấm **Save Settings** **`(2)`** để áp dụng tức thì toàn cụm mà **không cần khởi động lại**, hoặc bấm **Reset Defaults** **`(2)`** để khôi phục mặc định từ `application.yml`.
 
 > **Tham số chỉ đọc:** Các giới hạn bảo vệ RAM/luồng tải, `H2 Database Path`, `Log Directory` và chu kỳ scheduler ở cuối trang chỉ chỉnh được trong `application.yml` rồi khởi động lại.
@@ -236,3 +244,24 @@ application:
 | **Mục DB hiện `Permission needed`** | Tài khoản DB của ứng dụng thiếu quyền chỉ đọc view giám sát. Bấm **Copy SQL** trên màn hình gửi DBA hoặc xem [Quyền database cho System Monitor](./database-permissions.md). |
 | **Không nhận được Email / Webhook cảnh báo** | Vào **Diagnostics & Alerts** bấm **Send Test Alert**. Kiểm tra cấu hình SMTP của Center, **Email Recipients**, **Webhook URL** và chắc chắn đã bật **Enable automated alert evaluation & dispatch** trong **Settings**. |
 | **Bấm `Sync` ở Largest Tables không cập nhật ngay** | Đồng bộ dung lượng bảng giới hạn **tối đa 1 lần/phút toàn cụm** để bảo vệ DB. Chờ 60 giây rồi bấm **Sync** lại. |
+
+---
+
+## 5. Bảng thuật ngữ {#glossary}
+
+| Thuật ngữ | Ý nghĩa |
+| :--- | :--- |
+| **Node** | Một máy chủ Center. Chế độ Standalone có 1 node; chế độ HA có nhiều node. |
+| **HA (High Availability)** | Nhiều máy chủ Center chạy cùng nhau để hệ thống vẫn hoạt động khi một máy gặp sự cố. |
+| **Heartbeat / `STALE`** | Tín hiệu "còn sống" mà mỗi node gửi định kỳ. `STALE` nghĩa là tín hiệu đã không đến quá 60 giây. |
+| **JVM / Heap / GC** | Center chạy trên Java (JVM). *Heap* là vùng bộ nhớ Java sử dụng. *GC* (thu gom rác) là cơ chế Java tự dọn bộ nhớ không còn dùng. |
+| **Thread (luồng)** | Đơn vị xử lý chạy bên trong Center. Nhiều luồng chạy cùng lúc. |
+| **Thread Dump / Deadlock** | Ảnh chụp nhanh việc mọi luồng đang làm / tình huống các luồng chờ nhau vĩnh viễn. |
+| **HikariCP** | Thành phần quản lý nhóm kết nối database mà Center sử dụng. |
+| **ActiveMQ** | Message broker (thành phần nhắn tin) mà Center sử dụng. |
+| **Circuit breaker** | Công tắc an toàn tạm ngừng gọi tới một địa chỉ liên tục lỗi. |
+| **H2** | Cơ sở dữ liệu nhúng nhỏ, nơi System Monitor lưu lịch sử thông số. |
+| **Blocking Session** | Phiên database phải chờ vì phiên khác đang giữ khóa (lock). |
+| **Tablespace** | Vùng lưu trữ trong database nơi dữ liệu được lưu. |
+| **Redacted (đã che thông tin)** | Giá trị nhạy cảm (token, mật khẩu) được thay bằng ký tự che. |
+| **TTL** | "Time to live": khoảng thời gian một thiết lập tạm thời còn hiệu lực trước khi tự trở về như cũ. |

@@ -13,7 +13,7 @@ displayed_sidebar: centerSidebar
 Using akaBot Center **prior to v5.0.0.4**? See the [Trigger (Legacy)](./trigger.md) guide.
 :::
 
-**Triggers** let akaBot Center automatically react when something happens in your automation environment—for example, sending an email when a task fails, retrying a failed task, starting a task as soon as a new item enters a queue, or alerting your team when an Agent Pool backlog grows too large.
+**Triggers** let akaBot Center automatically react when something happens in your automation environment—for example, sending an email when a task fails, retrying a failed task, starting a task as soon as a new item enters a queue, or alerting your team when too many items are waiting in an Agent Pool.
 
 akaBot Center supports three types of Triggers:
 
@@ -21,14 +21,14 @@ akaBot Center supports three types of Triggers:
 | --- | --- | --- |
 | **Task** | Changes in task status (`Running`, `Pending`, `Stopping`, `Failed`, `Successful`, `Stopped`) or tasks waiting/running too long | Email the team when a task fails, automatically retry a failed task, stop a stuck task, start a follow-up task, or call an external system |
 | **Queue** | New items added to a specific Queue | Automatically start a task or process whenever a new item arrives in the queue |
-| **Agent Pool** | Number of queue items reaching a threshold on one or more Agent Pools | Send an alert email when pending or failed items exceed a limit, without spamming repeated alerts |
+| **Agent Pool** | Number of queue items reaching a threshold on one or more Agent Pools | Send an alert email when pending or failed items exceed a limit, without sending repeated alerts too often |
 
 ## What Changed by Version
 
 | Version | Key Changes |
 | --- | --- |
 | **`v5.0.0.4`** | - **Multiple Values in One Condition (`Is one of`):** Select up to **2,000** values in a single condition (States, Agents, Agent Groups, Workflows, Sources, or Agent Pools) instead of creating duplicate triggers.<br />- **Cleaner Condition Summaries:** Readable summaries on the list view and expandable details (`+N Show more` / `Show less`) on the Trigger detail page. |
-| **`v5.0.0.5`** | - **Active Schedule Filter and Live Search:** When choosing **Source = SCHEDULE**, the dropdown lists active schedules and lets you search directly by name. Older triggers referencing inactive schedules still display them cleanly when viewed or edited.<br />- **More Reliable Timeout Alerts:** Delayed or missed timeouts are automatically recovered, and triggers watching both **Pending** and **Running** track each state independently.<br />- **Smarter Email Delivery and Cooldown Protection:** Trigger emails are paced and automatically retried if the mail server is temporarily busy. Agent Pool alerts respect **Alert Cooldown (Minutes)** so duplicate emails are not sent.<br />- **Safer Queue Triggers:** Each incoming queue item is claimed once so duplicate tasks are not launched.<br />- **Accurate Zero-Retry Behavior:** Setting **Maximum of retries** to `0` now performs zero retries (previously, `0` still retried up to 10 times). |
+| **`v5.0.0.5`** | - **Active Schedule Filter and Live Search:** When choosing **Source = SCHEDULE**, the dropdown lists active schedules and lets you search directly by name. Older triggers referencing inactive schedules still display them cleanly when viewed or edited.<br />- **More Reliable Timeout Alerts:** Delayed or missed timeouts are automatically recovered, and triggers watching both **Pending** and **Running** track each state independently.<br />- **Smarter Email Delivery and Cooldown Protection:** Trigger emails are sent at a controlled pace (not all at once) and are sent again automatically if the mail server is temporarily busy. Agent Pool alerts respect **Alert Cooldown (Minutes)**, so you do not receive duplicate emails.<br />- **Safer Queue Triggers:** Each new queue item is handled by only one trigger run, so the same item never starts duplicate tasks.<br />- **Correct Behavior When Retries Is 0:** Setting **Maximum of retries** to `0` now performs zero retries (previously, `0` still retried up to 10 times). |
 
 ## Permissions
 
@@ -58,6 +58,13 @@ You must belong to an Organization Unit (OU) to view or manage triggers. Trigger
 
 ## Configuring Conditions
 
+A Task trigger works in one of two ways:
+
+- **Immediate trigger:** fires as soon as a task changes to one of the selected completed states (`Stopping`, `Failed`, `Successful`, `Stopped`).
+- **Timeout trigger:** fires when a task stays in `Running` or `Pending` longer than the **Timeout (m)** you set.
+
+Rules for conditions:
+
 - Multiple condition rows are joined with **And** (`When` on the first row, `And` on each additional row) — **all** rows must match for the trigger to fire.
 - Inside a single condition, selecting multiple values automatically changes the label from **Equal** to **Is one of** — matching **any** of the selected values is enough (up to **2,000** values per condition, available since **`v5.0.0.4`**).
 
@@ -78,7 +85,7 @@ You must belong to an Organization Unit (OU) to view or manage triggers. Trigger
 | **Agent** | Match tasks running on one or more selected Agents. | Cannot be combined with **Agent Group**. |
 | **Agent Group** | Match tasks belonging to one or more selected Agent Groups. | Cannot be combined with **Agent**. |
 | **Workflow** | Match one or more selected Workflows. | If **Agent Group** is also used, every chosen Workflow must belong to one of those Agent Groups. |
-| **Source** | Match tasks started by a **SCHEDULE** or by another **TRIGGER**. | Leave **Value** empty to match *any* schedule or *any* trigger. |
+| **Source** | Match tasks by how they were started: by a **SCHEDULE** (the task ran automatically on a schedule) or by another **TRIGGER** (the task was started by a different trigger). | Leave **Value** empty to match *any* schedule or *any* trigger. |
 
 ### Filtering Active Schedules in Source *(New in `v5.0.0.5`)*
 
@@ -135,12 +142,24 @@ You can add one or more activities (`Then` on the first row, `And` on additional
 
 When writing a **Send Mail** subject or body, you can insert placeholders that are filled in automatically when the email is sent:
 
-- **For Task Triggers:**
-  - Task info: `${jobId}`, `${jobKey}`, `${jobState}`, `${startTime}`, `${endTime}`, `${errorAndOtherInfo}`
-  - Workflow and Schedule: `${workFlowId}`, `${workFlowName}`, `${workFlowVersion}`, `${schedulesName}`
-  - Agent and User: `${agentId}`, `${agentName}`, `${agentGroupName}`, `${userName}`
-- **For Agent Pool Triggers:**
-  - `${agentPoolName}`, `${agentPoolKey}`, `${queueName}`, `${status}`, `${totalItem}`
+**For Task Triggers:**
+
+| Placeholder | Replaced with |
+| --- | --- |
+| `${jobId}` | ID of the task |
+| `${jobState}` | State of the task (for example `Failed`) |
+| `${startTime}` / `${endTime}` | Time the task started / ended |
+| `${workFlowId}` / `${workFlowName}` / `${workFlowVersion}` | ID, name, and version of the Workflow |
+| `${agentId}` / `${agentName}` / `${agentGroupName}` | ID and name of the Agent, and name of its Agent Group |
+| `${jobKey}`, `${errorAndOtherInfo}`, `${schedulesName}`, `${userName}` | Other task, schedule, and user details |
+
+**For Agent Pool Triggers:**
+
+| Placeholder | Replaced with |
+| --- | --- |
+| `${agentPoolName}` / `${agentPoolKey}` | Name and key of the Agent Pool |
+| `${queueName}` | Name of the Queue |
+| `${status}` / `${totalItem}` | Queue Status being counted, and the total number of items |
 
 ## Viewing Trigger Details and History
 
@@ -182,10 +201,10 @@ Check three things:
 Agent Pool triggers enforce **Alert Cooldown (Minutes)** and also prevent duplicate emails while a previous alert email is still being sent. Check **Trigger History** to see when the last alert was sent.
 
 ### Why did an immediate Task trigger show `Failed` with a `SKIPPED` message?
-If the system was under heavy load and a task event was delayed beyond the freshness limit (default **30 minutes**), immediate triggers are safely skipped so outdated actions do not run unexpectedly. Timeout triggers are never skipped by this check.
+If the system was under heavy load and a task event was delayed by more than **30 minutes** (default), an *immediate* trigger (one that fires when a task changes state) is skipped on purpose, so an outdated action does not run unexpectedly. *Timeout* triggers (those that wait for a task to stay in a state too long) are never skipped by this check.
 
 ### Why did a Pending timeout trigger not fire for a holiday-postponed schedule?
-Tasks postponed to the next working day are intentionally ignored by timeout checks until their scheduled start time arrives. Tasks that are already being stopped are also ignored.
+If a Schedule's run falls on a holiday and the task is postponed to the next working day, the timeout check ignores that task until its new start time arrives. Tasks that are already being stopped are also ignored.
 
 ### What happens if the email server is temporarily unavailable?
 Trigger emails are sent in the background with automatic retries and rate pacing. Temporary mail server issues are retried automatically without slowing down your tasks or workflows.
