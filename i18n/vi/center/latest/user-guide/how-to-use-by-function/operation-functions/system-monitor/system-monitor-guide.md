@@ -16,7 +16,7 @@ displayed_sidebar: centerSidebar
 - Nhận và quản lý **Cảnh báo** toàn cụm (banner giao diện, Email, Webhook Slack/Teams/NOC), bao gồm **Đóng (Acknowledge)** và **Mở lại** đồng bộ trên mọi node HA.
 - Tải **Log hệ thống** đã che thông tin nhạy cảm (`.gz`), xuất **Gói chẩn đoán** (`.zip`), thay đổi **Mức Log** runtime kèm tự hoàn nguyên theo TTL, và tinh chỉnh ngưỡng trực tiếp trên tab **Cấu hình** không cần khởi động lại Center.
 
-> **Gặp thuật ngữ khó hiểu?** Xem [Bảng thuật ngữ](#glossary) ở cuối trang.
+> **Gặp thuật ngữ khó hiểu?** Xem [Bảng thuật ngữ](#5-bảng-thuật-ngữ) ở cuối trang.
 
 ### Yêu cầu truy cập & Mặc định
 
@@ -247,7 +247,7 @@ application:
 
 ---
 
-## 5. Bảng thuật ngữ {#glossary}
+## 5. Bảng thuật ngữ
 
 | Thuật ngữ | Ý nghĩa |
 | :--- | :--- |
