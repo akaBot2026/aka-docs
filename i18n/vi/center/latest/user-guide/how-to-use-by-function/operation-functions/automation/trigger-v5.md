@@ -13,7 +13,7 @@ displayed_sidebar: centerSidebar
 Bạn đang sử dụng akaBot Center **trước phiên bản v5.0.0.4**? Xem tài liệu [Trigger (Phiên bản cũ)](./trigger.md).
 :::
 
-**Trigger** giúp akaBot Center tự động phản ứng khi có sự kiện xảy ra trong hệ thống tự động hóa — ví dụ như gửi email cảnh báo khi tác vụ lỗi, tự động chạy lại tác vụ thất bại, khởi chạy tác vụ ngay khi có dữ liệu mới vào Queue, hoặc cảnh báo đội vận hành khi lượng công việc tồn đọng trong Agent Pool vượt ngưỡng cho phép.
+**Trigger** giúp akaBot Center tự động phản ứng khi có sự kiện xảy ra trong hệ thống tự động hóa — ví dụ như gửi email cảnh báo khi tác vụ lỗi, tự động chạy lại tác vụ thất bại, khởi chạy tác vụ ngay khi có dữ liệu mới vào Queue, hoặc cảnh báo đội vận hành khi có quá nhiều mục đang chờ trong Agent Pool.
 
 akaBot Center hỗ trợ ba loại Trigger:
 
@@ -21,14 +21,14 @@ akaBot Center hỗ trợ ba loại Trigger:
 | --- | --- | --- |
 | **Task** | Thay đổi trạng thái tác vụ (`Running`, `Pending`, `Stopping`, `Failed`, `Successful`, `Stopped`) hoặc tác vụ chờ/chạy quá thời gian quy định | Gửi email khi tác vụ lỗi, tự động chạy lại tác vụ thất bại, dừng tác vụ bị treo, khởi chạy tác vụ kế tiếp hoặc gọi hệ thống bên ngoài |
 | **Queue** | Dữ liệu mới được thêm vào một Queue cụ thể | Tự động chạy tác vụ hoặc quy trình ngay khi có mục dữ liệu mới xuất hiện trong Queue |
-| **Agent Pool** | Số lượng mục hàng đợi đạt ngưỡng cấu hình trên một hoặc nhiều Agent Pool | Gửi email cảnh báo khi số mục chờ hoặc lỗi vượt giới hạn mà không gây lặp thông báo liên tục |
+| **Agent Pool** | Số lượng mục hàng đợi đạt ngưỡng cấu hình trên một hoặc nhiều Agent Pool | Gửi email cảnh báo khi số mục chờ hoặc lỗi vượt giới hạn mà không gửi cảnh báo lặp lại quá dày |
 
 ## Những thay đổi theo phiên bản
 
 | Phiên bản | Điểm mới chính |
 | --- | --- |
 | **`v5.0.0.4`** | - **Chọn nhiều giá trị trong cùng một điều kiện (`Is one of`):** Cho phép chọn tối đa **2.000** giá trị trong một điều kiện (State, Agent, Agent Group, Workflow, Source hoặc Agent Pool) thay vì phải tạo nhiều Trigger tách rời.<br />- **Tóm tắt điều kiện gọn gàng hơn:** Hiển thị dễ đọc trên màn hình danh sách và hỗ trợ mở rộng/thu gọn (`+N Show more` / `Show less`) ở trang chi tiết Trigger. |
-| **`v5.0.0.5`** | - **Lọc lịch đang hoạt động và tìm kiếm trực tiếp:** Khi chọn **Source = SCHEDULE**, danh sách tự động lọc các lịch đang hoạt động và hỗ trợ gõ tìm kiếm theo tên. Các Trigger cũ có chọn lịch đã ngừng hoạt động vẫn hiển thị đầy đủ khi xem hoặc chỉnh sửa.<br />- **Cảnh báo Timeout ổn định hơn:** Tự động phục hồi các cảnh báo quá giờ bị trễ và theo dõi độc lập cho từng trạng thái khi chọn đồng thời **Pending** và **Running**.<br />- **Gửi email thông minh và chống gửi trùng:** Email từ Trigger được điều tiết tốc độ và tự động thử lại khi máy chủ mail tạm bận. Cảnh báo Agent Pool tuân thủ thời gian chờ **Alert Cooldown (Minutes)** để tránh gửi trùng lặp.<br />- **Queue Trigger an toàn hơn:** Mỗi mục dữ liệu mới trong Queue chỉ được nhận xử lý một lần, tránh chạy trùng tác vụ.<br />- **Xử lý chính xác giá trị 0 lần thử lại:** Đặt **Maximum of retries** bằng `0` sẽ không tạo tác vụ chạy lại (trước đây giá trị `0` vẫn tự chạy lại tối đa 10 lần). |
+| **`v5.0.0.5`** | - **Lọc lịch đang hoạt động và tìm kiếm trực tiếp:** Khi chọn **Source = SCHEDULE**, danh sách tự động lọc các lịch đang hoạt động và hỗ trợ gõ tìm kiếm theo tên. Các Trigger cũ có chọn lịch đã ngừng hoạt động vẫn hiển thị đầy đủ khi xem hoặc chỉnh sửa.<br />- **Cảnh báo Timeout ổn định hơn:** Tự động phục hồi các cảnh báo quá giờ bị trễ và theo dõi độc lập cho từng trạng thái khi chọn đồng thời **Pending** và **Running**.<br />- **Gửi email thông minh và chống gửi trùng:** Email từ Trigger được gửi với tốc độ có kiểm soát (không gửi dồn cùng lúc) và được gửi lại tự động khi máy chủ mail tạm bận. Cảnh báo Agent Pool tuân thủ thời gian chờ **Alert Cooldown (Minutes)**, nên bạn không nhận email trùng lặp.<br />- **Queue Trigger an toàn hơn:** Mỗi mục dữ liệu mới trong Queue chỉ được một lần chạy Trigger xử lý, nên cùng một mục không bao giờ khởi chạy tác vụ trùng lặp.<br />- **Hành vi đúng khi số lần thử lại là 0:** Đặt **Maximum of retries** bằng `0` sẽ không tạo tác vụ chạy lại (trước đây giá trị `0` vẫn tự chạy lại tối đa 10 lần). |
 
 ## Phân quyền sử dụng
 
@@ -58,6 +58,13 @@ Người dùng cần thuộc một Đơn vị tổ chức (Organization Unit —
 
 ## Cấu hình điều kiện (Conditions)
 
+Một Task Trigger hoạt động theo một trong hai cách:
+
+- **Trigger tức thời (Immediate):** kích hoạt ngay khi tác vụ chuyển sang một trong các trạng thái đã kết thúc được chọn (`Stopping`, `Failed`, `Successful`, `Stopped`).
+- **Trigger theo Timeout:** kích hoạt khi tác vụ ở trạng thái `Running` hoặc `Pending` lâu hơn **Timeout (m)** bạn đã đặt.
+
+Quy tắc về điều kiện:
+
 - Nhiều dòng điều kiện được kết nối theo logic **Và** (**When** ở dòng đầu tiên, **And** ở các dòng tiếp theo) — **tất cả** các dòng đều phải thỏa mãn để Trigger kích hoạt.
 - Trong cùng một điều kiện, khi chọn từ 2 giá trị trở lên, nhãn sẽ tự đổi từ **Equal** sang **Is one of** — chỉ cần khớp **một trong các** giá trị đã chọn (tối đa **2.000** giá trị, hỗ trợ từ **`v5.0.0.4`**).
 
@@ -78,7 +85,7 @@ Người dùng cần thuộc một Đơn vị tổ chức (Organization Unit —
 | **Agent** | Khớp với tác vụ chạy trên một hoặc nhiều Agent được chọn. | Không thể dùng đồng thời với **Agent Group**. |
 | **Agent Group** | Khớp với tác vụ thuộc một hoặc nhiều Agent Group được chọn. | Không thể dùng đồng thời với **Agent**. |
 | **Workflow** | Khớp với một hoặc nhiều Workflow được chọn. | Nếu có chọn thêm **Agent Group**, mọi Workflow được chọn phải thuộc ít nhất một trong các Agent Group đó. |
-| **Source** | Khớp với tác vụ được khởi chạy từ **SCHEDULE** hoặc từ một **TRIGGER** khác. | Để trống ô **Value** nếu muốn khớp với *mọi* lịch chạy hoặc *mọi* Trigger. |
+| **Source** | Khớp với tác vụ theo cách được khởi chạy: từ **SCHEDULE** (tác vụ tự chạy theo lịch) hoặc từ một **TRIGGER** khác (tác vụ do một Trigger khác khởi chạy). | Để trống ô **Value** nếu muốn khớp với *mọi* lịch chạy hoặc *mọi* Trigger. |
 
 ### Lọc lịch đang hoạt động trong Source *(Mới từ `v5.0.0.5`)*
 
@@ -135,12 +142,24 @@ Bạn có thể cấu hình một hoặc nhiều hành động (**Then** ở dò
 
 Khi soạn tiêu đề hoặc nội dung trong **Send Mail**, bạn có thể chèn các biến sau để hệ thống tự động điền thông tin thực tế khi gửi:
 
-- **Cho Task Trigger:**
-  - Thông tin tác vụ: `${jobId}`, `${jobKey}`, `${jobState}`, `${startTime}`, `${endTime}`, `${errorAndOtherInfo}`
-  - Workflow và Lịch chạy: `${workFlowId}`, `${workFlowName}`, `${workFlowVersion}`, `${schedulesName}`
-  - Agent và Người dùng: `${agentId}`, `${agentName}`, `${agentGroupName}`, `${userName}`
-- **Cho Agent Pool Trigger:**
-  - `${agentPoolName}`, `${agentPoolKey}`, `${queueName}`, `${status}`, `${totalItem}`
+**Cho Task Trigger:**
+
+| Biến | Được thay bằng |
+| --- | --- |
+| `${jobId}` | ID của tác vụ |
+| `${jobState}` | Trạng thái của tác vụ (ví dụ `Failed`) |
+| `${startTime}` / `${endTime}` | Thời điểm tác vụ bắt đầu / kết thúc |
+| `${workFlowId}` / `${workFlowName}` / `${workFlowVersion}` | ID, tên và phiên bản của Workflow |
+| `${agentId}` / `${agentName}` / `${agentGroupName}` | ID và tên của Agent, tên Agent Group chứa Agent đó |
+| `${jobKey}`, `${errorAndOtherInfo}`, `${schedulesName}`, `${userName}` | Các thông tin khác về tác vụ, lịch chạy và người dùng |
+
+**Cho Agent Pool Trigger:**
+
+| Biến | Được thay bằng |
+| --- | --- |
+| `${agentPoolName}` / `${agentPoolKey}` | Tên và key của Agent Pool |
+| `${queueName}` | Tên Queue |
+| `${status}` / `${totalItem}` | Trạng thái Queue đang đếm và tổng số mục |
 
 ## Xem chi tiết và Lịch sử Trigger
 
@@ -182,10 +201,10 @@ Hãy kiểm tra 3 điểm sau:
 Agent Pool Trigger áp dụng thời gian chờ **Alert Cooldown (Minutes)** và chặn gửi trùng khi email cảnh báo trước đó vẫn đang được gửi đi. Kiểm tra **Trigger History** để xem mốc thời gian gửi cảnh báo gần nhất.
 
 ### Tại sao một Task Trigger tức thời lại báo `Failed` kèm thông báo `SKIPPED`?
-Khi hệ thống quá tải kéo dài và sự kiện tác vụ bị trễ quá ngưỡng thời gian tươi mới (mặc định **30 phút**), các Trigger tức thời sẽ được bỏ qua an toàn để tránh chạy hành động đã lỗi thời. Các Trigger theo dõi Timeout không bị bỏ qua bởi cơ chế này.
+Khi hệ thống quá tải kéo dài và sự kiện tác vụ bị trễ hơn **30 phút** (mặc định), Trigger *tức thời* (Trigger kích hoạt khi tác vụ đổi trạng thái) sẽ được bỏ qua có chủ đích để tránh chạy hành động đã lỗi thời. Trigger theo *Timeout* (Trigger chờ tác vụ ở một trạng thái quá lâu) không bị bỏ qua bởi cơ chế này.
 
 ### Tại sao Timeout cho trạng thái Pending không kích hoạt với lịch bị hoãn ngày lễ?
-Các tác vụ thuộc lịch bị hoãn sang ngày làm việc tiếp theo sẽ được bỏ qua kiểm tra Timeout cho đến khi đến giờ chạy dự kiến. Các tác vụ đang ở trạng thái yêu cầu dừng cũng được bỏ qua.
+Nếu lượt chạy của một Schedule rơi vào ngày lễ và tác vụ bị hoãn sang ngày làm việc tiếp theo, kiểm tra Timeout sẽ bỏ qua tác vụ đó cho đến khi đến giờ bắt đầu mới. Các tác vụ đang ở trạng thái yêu cầu dừng cũng được bỏ qua.
 
 ### Điều gì xảy ra nếu máy chủ gửi email tạm thời gián đoạn?
 Email từ Trigger được gửi chạy nền kèm cơ chế tự động thử lại và điều tiết tốc độ. Các lỗi gián đoạn tạm thời của máy chủ mail sẽ được hệ thống tự động thử gửi lại mà không làm chậm quá trình chạy tác vụ.

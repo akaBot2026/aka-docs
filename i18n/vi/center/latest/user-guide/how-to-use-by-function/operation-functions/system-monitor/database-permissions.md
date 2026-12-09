@@ -17,7 +17,15 @@ Nếu tài khoản thiếu quyền, **akaBot Center vẫn chạy bình thường
 - Việc cấp quyền là tùy chọn: các mục giám sát khác vẫn hoạt động bình thường.
 - Không quyền nào dưới đây là quyền DBA đầy đủ; mỗi quyền chỉ cho phép **đọc** thông tin giám sát.
 
-> Khi chép câu lệnh mẫu từ tài liệu này, thay `` `<app_db_user>` `` / `` `<app_login>` `` bằng tài khoản DB của ứng dụng (`spring.datasource.username`; hiển thị trên màn hình ở mục **Cấp cho**), và `` `<app_database>` `` bằng tên database.
+> Khi chép câu lệnh mẫu từ tài liệu này, thay `<app_db_user>` và `<app_login>` bằng tài khoản DB của ứng dụng (`spring.datasource.username`; hiển thị trên màn hình ở mục **Cấp cho**), và `<app_database>` bằng tên database.
+
+**Thuật ngữ dùng trong trang này**
+
+- **DBA:** quản trị viên database, người có quyền cấp quyền.
+- **Quyền (privilege) / `GRANT`:** quyền được cấp cho một tài khoản database, và câu lệnh SQL dùng để cấp quyền đó.
+- **Transaction log / WAL / binary log:** các file mà database dùng để ghi lại mọi thay đổi. SQL Server và Oracle gọi là transaction log và archive log, PostgreSQL gọi là WAL, MySQL/MariaDB gọi là binary log.
+- **Tablespace:** vùng lưu trữ trong database nơi dữ liệu được lưu.
+- **Blocking session:** phiên database phải chờ vì phiên khác đang giữ khóa (lock).
 
 ---
 
@@ -25,13 +33,13 @@ Nếu tài khoản thiếu quyền, **akaBot Center vẫn chạy bình thường
 
 | Database | Quyền | Mức độ | Mở khóa |
 | :--- | :--- | :--- | :--- |
-| **SQL Server** | `VIEW SERVER STATE` (2022+: `VIEW SERVER PERFORMANCE STATE`) | Nên có | `%` transaction log, cảnh báo log, blocking sessions của mọi kết nối |
+| **SQL Server** | `VIEW SERVER STATE` (2022+: `VIEW SERVER PERFORMANCE STATE`) | Nên có (màn hình có thể hiện là Tùy chọn khi đọc được `%` log) | `%` transaction log, cảnh báo log, blocking sessions của mọi kết nối |
 | **SQL Server** | `VIEW DATABASE STATE` + `VIEW DEFINITION` (2022+: `VIEW DATABASE PERFORMANCE STATE` + `VIEW SECURITY DEFINITION`) | Nên có | Bảng lớn nhất |
 | **Azure SQL Database** | `VIEW DATABASE STATE` | Nên có | `%` transaction log, cảnh báo log |
 | **Oracle** | `SELECT` trên `SYS.DBA_TABLESPACE_USAGE_METRICS` | Nên có | `%` dùng tablespace, cảnh báo tablespace |
-| **Oracle** | `SELECT` trên `SYS.V_$RECOVERY_FILE_DEST` | Nên có | `%` dùng Fast Recovery Area / archive log, cảnh báo |
-| **PostgreSQL** | role `pg_monitor` | Tùy chọn | Dung lượng thư mục WAL |
-| **MySQL** | `REPLICATION CLIENT` | Tùy chọn | Tổng dung lượng binary log |
+| **Oracle** | `SELECT` trên `SYS.V_$RECOVERY_FILE_DEST` | Nên có | `%` dùng Fast Recovery Area (vùng đĩa Oracle dùng để lưu bản sao lưu và archive log), cảnh báo |
+| **PostgreSQL** | role `pg_monitor` | Tùy chọn | Dung lượng thư mục WAL (write-ahead log) |
+| **MySQL** | `REPLICATION CLIENT` | Tùy chọn | Tổng dung lượng binary log (log ghi lại mọi thay đổi dữ liệu) |
 | **MariaDB** | `BINLOG MONITOR` (10.5+) | Tùy chọn | Tổng dung lượng binary log |
 
 **Không cần thêm quyền:** ping/độ trễ DB, sức khỏe CleanData, file dữ liệu SQL Server (`sys.database_files`), dung lượng DB PostgreSQL, và **Bảng lớn nhất** trên Oracle, PostgreSQL, MySQL/MariaDB.
@@ -39,6 +47,8 @@ Nếu tài khoản thiếu quyền, **akaBot Center vẫn chạy bình thường
 ---
 
 ## SQL Server
+
+**Login** là tài khoản dùng để đăng nhập vào instance SQL Server. **Database user** là danh tính của tài khoản đó bên trong một database. Hai loại này thường trùng tên, nhưng mỗi quyền bên dưới phải được cấp đúng đối tượng như chú thích trong câu lệnh.
 
 ```sql
 -- % transaction log + blocking của mọi kết nối. Cấp cho LOGIN, chạy bởi sysadmin
@@ -56,7 +66,7 @@ GRANT VIEW DEFINITION TO [<app_db_user>];
 -- GRANT VIEW SECURITY DEFINITION TO [<app_db_user>];
 ```
 
-- Nếu thiếu `VIEW SERVER STATE`, `sys.dm_exec_requests` chỉ trả về session hiện tại nên số blocking sessions gần như luôn bằng `0` mà không báo lỗi. Màn hình vẫn liệt kê quyền này ở mức **Tùy chọn** ngay cả khi đọc được `%` log.
+- Nếu thiếu `VIEW SERVER STATE`, `sys.dm_exec_requests` chỉ trả về session hiện tại nên số blocking sessions gần như luôn bằng `0` mà không báo lỗi. Màn hình có thể vẫn hiện quyền này ở mức **Tùy chọn** khi đọc được `%` log. Khi đó quyền này chủ yếu cần để xem blocking sessions của mọi kết nối.
 - Nếu tài khoản ứng dụng là `db_owner` hoặc owner của schema, thường đã có sẵn `VIEW DEFINITION`.
 
 ### Azure SQL Database

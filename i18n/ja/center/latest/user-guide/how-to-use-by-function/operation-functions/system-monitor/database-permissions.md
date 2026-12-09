@@ -17,7 +17,15 @@ displayed_sidebar: centerSidebar
 - 権限の付与は任意です。付与しなくても他の監視項目はすべて動作します。
 - いずれの権限もフル DBA 権限ではなく、監視メタデータの **読み取り専用** 権限です。
 
-> 本ドキュメントからコピーする場合は、`` `<app_db_user>` `` / `` `<app_login>` `` をアプリ用 DB アカウント（`spring.datasource.username`、画面の **付与先** に表示）、`` `<app_database>` `` をデータベース名に置き換えてください。
+> 本ドキュメントからコピーする場合は、`<app_db_user>` と `<app_login>` をアプリ用 DB アカウント（`spring.datasource.username`、画面の **付与先** に表示）、`<app_database>` をデータベース名に置き換えてください。
+
+**このページで使う用語**
+
+- **DBA:** データベース管理者。権限を付与できる担当者です。
+- **権限（privilege）/ `GRANT`:** データベースアカウントに与える許可と、それを与える SQL コマンドです。
+- **トランザクションログ / WAL / バイナリログ:** データベースがすべての変更を記録するファイルです。SQL Server と Oracle ではトランザクションログ・アーカイブログ、PostgreSQL では WAL、MySQL/MariaDB ではバイナリログと呼びます。
+- **表領域:** データベースがデータを保管する領域です。
+- **ブロック中セッション:** 他のセッションがロックを保持しているため待機しているデータベースセッション。
 
 ---
 
@@ -25,13 +33,13 @@ displayed_sidebar: centerSidebar
 
 | データベース | 権限 | 推奨度 | 有効になる項目 |
 | :--- | :--- | :--- | :--- |
-| **SQL Server** | `VIEW SERVER STATE`（2022+：`VIEW SERVER PERFORMANCE STATE`） | 推奨 | トランザクションログ使用率、ログアラート、全接続のブロック中セッション |
+| **SQL Server** | `VIEW SERVER STATE`（2022+：`VIEW SERVER PERFORMANCE STATE`） | 推奨（ログ使用率を読み取れる場合、画面では任意と表示されることがあります） | トランザクションログ使用率、ログアラート、全接続のブロック中セッション |
 | **SQL Server** | `VIEW DATABASE STATE` + `VIEW DEFINITION`（2022+：`VIEW DATABASE PERFORMANCE STATE` + `VIEW SECURITY DEFINITION`） | 推奨 | 最大のテーブル |
 | **Azure SQL Database** | `VIEW DATABASE STATE` | 推奨 | トランザクションログ使用率、ログアラート |
 | **Oracle** | `SYS.DBA_TABLESPACE_USAGE_METRICS` の `SELECT` | 推奨 | 表領域使用率、表領域アラート |
-| **Oracle** | `SYS.V_$RECOVERY_FILE_DEST` の `SELECT` | 推奨 | Fast Recovery Area / アーカイブログ使用率、アラート |
-| **PostgreSQL** | `pg_monitor` ロール | 任意 | WAL ディレクトリ容量 |
-| **MySQL** | `REPLICATION CLIENT` | 任意 | バイナリログ合計容量 |
+| **Oracle** | `SYS.V_$RECOVERY_FILE_DEST` の `SELECT` | 推奨 | Fast Recovery Area（Oracle がバックアップとアーカイブログを保管するディスク領域）/ アーカイブログ使用率、アラート |
+| **PostgreSQL** | `pg_monitor` ロール | 任意 | WAL（先行書き込みログ）ディレクトリ容量 |
+| **MySQL** | `REPLICATION CLIENT` | 任意 | バイナリログ合計容量（データ変更をすべて記録するログ） |
 | **MariaDB** | `BINLOG MONITOR`（10.5+） | 任意 | バイナリログ合計容量 |
 
 **追加権限が不要な項目:** DB Ping／遅延、CleanData 健全性、SQL Server データファイル（`sys.database_files`）、PostgreSQL DB 容量、および Oracle / PostgreSQL / MySQL / MariaDB の **最大のテーブル**。
@@ -39,6 +47,8 @@ displayed_sidebar: centerSidebar
 ---
 
 ## SQL Server
+
+**ログイン（login）** は SQL Server インスタンスにサインインするためのアカウントです。**データベースユーザー** は、そのアカウントが 1 つのデータベース内で持つ ID です。両者は通常同じ名前ですが、以下の各権限はコメントに示すとおり正しい対象に付与する必要があります。
 
 ```sql
 -- トランザクションログ使用率 + 全接続のブロック監視。LOGIN に付与（sysadmin が実行）
@@ -56,7 +66,7 @@ GRANT VIEW DEFINITION TO [<app_db_user>];
 -- GRANT VIEW SECURITY DEFINITION TO [<app_db_user>];
 ```
 
-- `VIEW SERVER STATE` がない場合、`sys.dm_exec_requests` は現在のセッションのみを返すため、エラーにはならずブロック中セッション数がほぼ `0` になります。
+- `VIEW SERVER STATE` がない場合、`sys.dm_exec_requests` は現在のセッションのみを返すため、エラーにはならずブロック中セッション数がほぼ `0` になります。ログ使用率を読み取れる場合、画面ではこの権限が **任意** と表示されることがあります。その場合、この権限は主に全接続のブロック中セッションを確認するために必要です。
 - アカウントが `db_owner` またはスキーマ所有者の場合、`VIEW DEFINITION` は通常すでに付与されています。
 
 ### Azure SQL Database
