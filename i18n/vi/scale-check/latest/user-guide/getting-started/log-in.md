@@ -3,13 +3,13 @@ id: log-in
 title: Đăng nhập hệ thống
 sidebar_label: Đăng nhập
 sidebar_position: 1
-description: Hướng dẫn đăng nhập vào AkaCheck.
+description: Hướng dẫn đăng nhập vào Intelligent Invoice Processing Agent.
 displayed_sidebar: scaleCheckSidebar
 ---
 
 # Đăng nhập hệ thống
 
-1. Truy cập đường dẫn [AkaCheck](https://check.akanext.com/login).
+1. Truy cập đường dẫn [Intelligent Invoice Processing Agent](https://check.akanext.com/login).
 2. Nhập tên đăng nhập và mật khẩu.
 3. Sau khi đăng nhập thành công, hệ thống hiển thị trang làm việc chính với menu chức năng bên trái.
 

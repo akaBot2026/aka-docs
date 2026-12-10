@@ -9,7 +9,7 @@ displayed_sidebar: scaleCheckSidebar
 
 # Log in to the System
 
-1. Open the AkaCheck link provided by the administrator.
+1. Open the Intelligent Invoice Processing Agent link provided by the administrator.
 2. Enter your username and password.
 3. After a successful login, the main workspace appears with the navigation menu on the left.
 

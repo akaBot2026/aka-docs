@@ -1,18 +1,18 @@
 ---
 id: overview
-title: AkaCheck
+title: Intelligent Invoice Processing Agent
 sidebar_label: Overview
 sidebar_position: 1
-description: Introduction to AkaCheck
+description: Introduction to Intelligent Invoice Processing Agent
 displayed_sidebar: scaleCheckSidebar
 ---
 
-# AkaCheck
+# Intelligent Invoice Processing Agent
 
 ## Introduction 
-AkaCheck is a Core Service Invoice Platform that provides e-invoice processing services through APIs and independent microservices. Instead of using one large all-in-one system, AkaCheck offers separate services that businesses can use individually or combine into invoice processing flows based on their needs.
+Intelligent Invoice Processing Agent is a Core Service Invoice Platform that provides e-invoice processing services through APIs and independent microservices. Instead of using one large all-in-one system, Intelligent Invoice Processing Agent offers separate services that businesses can use individually or combine into invoice processing flows based on their needs.
 
-AkaCheck helps businesses:
+Intelligent Invoice Processing Agent helps businesses:
 - Automate e-invoice processing.
 - Reduce manual work when downloading, looking up, and verifying invoices.
 - Standardize invoice data before sending it to ERP or accounting software.
