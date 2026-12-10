@@ -303,6 +303,14 @@ On the **new server**, keep Tomcat stopped:
 
 ## **8. Migrate the Application Configuration**
 
+You can migrate `application.yml`, `application-dev.yml`, and `application-prod.yml` either with the Windows migration script (**Option A**) or manually (**Option B** — recommended for Linux/RedHat servers, in-place upgrades, or restricted environments where external scripts cannot be run).
+
+:::danger Never Overwrite New 5.x YAML Files with Old 4.x Files
+Center `5.x` upgrades the runtime to **Spring Boot 4** and **Hibernate 7**. Copying a `4.x` `application.yml` or `application-prod.yml` directly into Center `5.x` will cause startup crashes or silent regressions (such as broken UTF-8 encoding or broken gateway routes). Always start from the **new `5.x` files** in `NEW_TOMCAT\webapps\ROOT\WEB-INF\classes\config` and carry over only your environment-specific values.
+:::
+
+### **8.1. Option A — Migrate Using the Windows Script**
+
 Download and extract the [Application Configuration Migration Tool](https://ws3.akabot.com/s/GVlG0mQ2AqMyxEz), for example to `D:\migration-application-config-tool`.
 
 | Tool folder | Files to place inside it |
@@ -324,16 +332,147 @@ After **Migration completed successfully**, copy the three files from `result` i
 
 ![Copy the generated YAML files from result](/static/img/center-migrate-copy-result-config.png)
 
-## **9. Check Settings before Starting Center**
+### **8.2. Option B — Manual Configuration Migration (`v4.x` to `v5.x`)**
 
-The tool copies connection details from the old server, so check them before starting Center. Find `spring.profiles.active` in `application.yml` or the Tomcat **Java Options**. If it is `prod`, check `application-prod.yml`; if it is `dev`, check `application-dev.yml`:
+If you migrate manually (or want to audit the script's output), start from the fresh `5.x` files in `NEW_TOMCAT\webapps\ROOT\WEB-INF\classes\config`, copy your custom connection values (database, ActiveMQ, Redis, SMTP, storage paths, LDAP/OAuth2/Vault, public URL), and verify every breaking change below.
 
-- Under `datasource`, enter the database address, port, name, username, and password saved in Section 6. If keeping the current database, keep its connection details and check that the new Center server can connect.
-- In the new file, enable the JDBC driver and JPA settings listed for your database type. These settings tell Center how to connect to and use the database. If the connection uses a certificate, check that the new Center server trusts it.
+#### **Required Breaking Changes (`v4.x` to `v5.0.0.0+`)**
+
+| File | Old `v4.x` Setting | Required `v5.x` Setting | Impact if Not Updated |
+| --- | --- | --- | --- |
+| `application-prod.yml` | `spring.profiles.group.dev: [...]` inside `application-prod.yml` | **Remove** `spring.profiles.group` from profile-specific files | **Startup crash** (`InvalidConfigDataPropertyException`). |
+| `application-prod.yml` | `spring.jpa.database-platform` using versioned dialects (`SQLServer2012Dialect`, `Oracle10gDialect`, `MySQL5InnoDBDialect`) | Use unversioned Hibernate 7 dialects:<br />- MSSQL: `org.hibernate.dialect.SQLServerDialect`<br />- Oracle: `org.hibernate.dialect.OracleDialect`<br />- MySQL: `org.hibernate.dialect.MySQLDialect`<br />- MariaDB: `org.hibernate.dialect.MariaDBDialect`<br />- PostgreSQL: `org.hibernate.dialect.PostgreSQLDialect` | **Startup crash** (`ClassNotFoundException` in Hibernate 7). |
+| `application-prod.yml` | `spring.jpa.database: sql-server` | Use exact enum names: `SQL_SERVER`, `ORACLE`, `MYSQL` *(for both MySQL and MariaDB)*, or `POSTGRESQL` | Startup failure or wrong SQL dialect. |
+| `application-prod.yml` | MySQL URL paired with `org.mariadb.jdbc.Driver` | Match driver and URL:<br />- MySQL: `com.mysql.cj.jdbc.Driver` + `jdbc:mysql://...`<br />- MariaDB: `org.mariadb.jdbc.Driver` + `jdbc:mariadb://...` | JDBC driver mismatch errors. |
+| `application-prod.yml` | `server.servlet.encoding.charset: utf-8`<br />`server.servlet.encoding.force-response: true` | Move to `spring.servlet.encoding.charset: utf-8` and `spring.servlet.encoding.force-response: true` | Old key is ignored; non-ASCII (VI/JA) responses may display garbled text. |
+| `application-prod.yml` | `management.metrics.export.prometheus.enabled` | Move to `management.prometheus.metrics.export.enabled` | Prometheus export setting is silently ignored. |
+| `application.yml` | `spring.jpa.hibernate.naming.implicit-strategy: org.springframework.boot.orm.jpa.hibernate.SpringImplicitNamingStrategy` | Keep new `v5.x` value: `org.springframework.boot.hibernate.SpringImplicitNamingStrategy` | **Startup crash** (`ClassNotFoundException`). |
+| `application.yml` | `spring.cloud.gateway.mvc.routes` | Keep new `v5.x` prefix: `spring.cloud.gateway.server.webmvc.routes` | Gateway routes (`/data-service/**`, `/insights/**`, `/integration-service/**`) return `404`. |
+| `application.yml` | `spring.jackson.serialization.write_dates_as_timestamps: false` | Keep new `v5.x` Jackson 3 keys: `spring.jackson.use-jackson2-defaults: true` and `spring.jackson.datatype.datetime.WRITE_DATES_AS_TIMESTAMPS: false` | Date/time JSON serialization regressions. |
+| `application.yml` | `management.endpoint.jhimetrics.enabled: true` | Keep new `v5.x` value: `management.endpoint.jhimetrics.access: unrestricted` | Metrics endpoint fails to bind or stays disabled. |
+
+#### **Removed or Ignored Legacy Keys**
+
+| Legacy Key | Status in `v5.x` | Action |
+| --- | --- | --- |
+| `spring.mvc.pathmatch.matching-strategy: ant_path_matcher` | Removed in `v5.0.0.0` | Remove from custom configs. |
+| `spring.jpa.properties.hibernate.id.new_generator_mappings` | Removed in `v5.0.0.0` | Remove from custom configs. |
+| `spring.devtools.livereload.enabled` | Removed in `v5.0.0.0` | Remove from custom configs. |
+| `server.activemq.max-connections: 300` | Ignored with WARN in `v5.0.0.5+` | Replaced by `server.activemq.producer-connections` (default `8`). |
+| `server.activemq.consumer.*.prefetch-size` | Removed & ignored in `v5.0.0.5+` | Managed safely in code; remove old overrides. |
+
+## **9. Check and Tune Settings before Starting Center**
+
+### **9.1. Core Connection and Environment Settings**
+
+Find `spring.profiles.active` in `application.yml` or Tomcat **Java Options**. If it is `prod`, edit `application-prod.yml`; if `dev`, edit `application-dev.yml`:
+
+- **Database (`spring.datasource` and `spring.jpa`):** Enter the database address, port, name, username, and password saved in Section 6, and confirm the matching JDBC driver, `spring.jpa.database`, and unversioned Hibernate 7 `database-platform` dialect from Section 8.2. If the database uses TLS/SSL, verify the new server trusts its certificate.
+- **ActiveMQ (`server.activemq`):** Confirm broker URL (`tcp://<host>:61616`), username, and password match your ActiveMQ setup.
+- **Redis / High Availability (`cache.mode`):** Keep `0` for standalone; set `1` and verify Redis host/port/password for HA clusters.
+- **Storage & Public URL:** Verify `filestorage` / `indexes` paths and Center's public URL.
 
 ![Review the datasource URL and credentials for your database; the screenshot shows example values](/static/img/center-migrate-check-db-config-and-edit.png)
 
-Also check the ActiveMQ broker URL and credentials, file storage paths, and Center public URL.
+### **9.2. Recommended Settings for `v5.0.0.0` – `v5.0.0.4`**
+
+Check these settings in `application-prod.yml` (or `application.yml`) when upgrading from `v4.x`:
+
+| Setting | Recommended Value | Notes |
+| --- | --- | --- |
+| `logging.level.ROOT` | `ERROR` | Prevents excessive disk usage if your old `v4.x` file still had `DEBUG`. |
+| `application.web-socket.sync-event` | `true` *(HA only)* / `false` *(Standalone)* | Required for real-time UI updates across nodes when `cache.mode=1`. |
+| `retention.workflow.enable` | `true` | Daily scheduled retention job (`cron: "0 0 2 * * ?"`, `default-days: 30`, `default-log-only: true`). |
+| `calendar-setting.make-up-workday.*` | `sync-cron: "0 5 0 * * *"`, `lookahead-days: 14` | Synchronizes make-up workday schedules (`time-zone: ""` uses server default). |
+| `settings.audit-logs.*` | `default-filter-days: 30`, `max-filter-days: 60` | Controls Audit Log filter and Excel export date range limits. |
+| `help.*` | Center/Studio links | Populates the UI **Help** menu (`support-tickets`, `documentation`, `center-download`, `center-release-notes`). |
+
+### **9.3. New Configuration Options in `v5.0.0.5+`**
+
+All new `v5.0.0.5+` properties ship with safe built-in defaults so Center can start immediately. For detailed explanations, defaults, and tuning guidance across **all commonly used parameters** (Database, HikariCP, ActiveMQ, Redis/HA, SMTP, LDAP/OAuth2, MFA, Triggers, Clean Data, Exports, Webhooks, and System Monitor), see [Configuration Reference (5.x)](./configuration-reference-5x.md).
+
+Review and adjust the key `v5.0.0.5+` blocks below in `application-prod.yml` for production stability or to enable opt-in features:
+
+```yaml
+spring:
+  datasource:
+    hikari:
+      # Must exceed export-config.log.query-timeout-ms (900000 ms)
+      leak-detection-threshold: 960000
+      # Uncomment on Oracle to bound dead TCP sockets:
+      # data-source-properties:
+      #   oracle.jdbc.ReadTimeout: 960000
+      #   oracle.net.CONNECT_TIMEOUT: 10000
+  mail:
+    properties:
+      mail.smtp.connectiontimeout: 15000
+      mail.smtp.timeout: 30000
+      mail.smtp.writetimeout: 30000
+
+server:
+  activemq:
+    producer-connections: 8            # Replaces legacy max-connections: 300
+    consumer-connections: 4            # Shared connections for Agent Pool & Queue Triggers
+    log-prefetch: 20                   # Bounds JVM heap usage for log ingestion
+    get-transaction-timeout-ms: 20000  # Keep below Agent 30s HTTP timeout
+    get-transaction-max-concurrent: 50 # Per-node claim concurrency cap
+
+application:
+  liquibase:
+    lock-wait-minutes: 60              # Wait time during first-upgrade online index builds (HA)
+  mail:
+    rate-limit-per-minute: 30          # Cluster-wide via Redis when cache.mode=1
+    retry:
+      max-attempts: 5
+      backoff-millis: 5000,15000,35000,65000
+      jitter-percent: 20
+  trigger:
+    max-event-age-minutes: 30          # Skips stale immediate events; timeouts still recover
+    timeout-sweep:
+      enabled: true
+      interval-ms: 60000
+      grace-seconds: 300
+      lookback-hours: 48
+  clean-data:
+    batch-size: 2000
+    sleep-ms: 100
+    search-sync-mode: PURGE            # Incremental search index purge (avoids full reindex)
+    log-search-sync-mode: PURGE
+  system-monitor:
+    enabled: false                     # Opt-in: set true on every node to enable System Monitor
+
+export-config:
+  log:
+    query-timeout-ms: 900000
+    max-concurrent: 4
+  queue:
+    max-concurrent: 8
+
+network:
+  http:
+    connect-timeout-ms: 15000
+    response-timeout-ms: 60000
+  webhook-http:
+    connect-timeout-ms: 5000
+    response-timeout-ms: 10000
+```
+
+:::tip Enabling System Monitor (`v5.0.0.5+`)
+**System Monitor** is disabled by default (`application.system-monitor.enabled: false`). To enable it, set `enabled: true` on every Center node, restart Tomcat, and grant read-only database metadata permissions if you want DB space and largest-table diagnostics. See [System Monitor User Guide](/docs/center/latest/user-guide/how-to-use-by-function/operation-functions/system-monitor/system-monitor-guide.md) and [Database Permissions for System Monitor](/docs/center/latest/user-guide/how-to-use-by-function/operation-functions/system-monitor/database-permissions.md).
+:::
+
+### **9.4. Pre-Start Configuration Checklist**
+
+Before starting Tomcat in Section 10, verify:
+
+1. **Tomcat version matches package:** Tomcat **10.1.x or 11.0.x** (matching the supplied Center package) with JDK 17+.
+2. **No `v4.x` `application.yml` overwrite:** `application.yml` comes from the new `5.x` WAR.
+3. **No `spring.profiles.group`** remains inside `application-prod.yml` or `application-dev.yml`.
+4. **Hibernate 7 dialect & driver match:** Unversioned dialect (`SQLServerDialect`, `OracleDialect`, `MySQLDialect`, `MariaDBDialect`, `PostgreSQLDialect`) and matching `spring.jpa.database` enum are set.
+5. **UTF-8 encoding moved:** `spring.servlet.encoding.charset: utf-8` is set (not `server.servlet.encoding.*`).
+6. **Production log level:** `logging.level.ROOT` is `ERROR` (not `DEBUG`).
+7. **SMTP & HTTP timeouts present:** `mail.smtp.*` timeouts and `network.http.*` timeouts are configured.
+8. **HA nodes (if `cache.mode=1`):** `application.web-socket.sync-event: true` is set, and Redis connectivity is verified on every node.
 
 ## **10. Start Center, Activate the License, and Verify**
 

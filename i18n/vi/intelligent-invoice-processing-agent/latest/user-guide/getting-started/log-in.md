@@ -16,7 +16,6 @@ displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 
 > Nếu bạn là người dùng mới và chưa có tài khoản, hãy liên hệ với Quản trị viên hệ thống (Admin) của công ty bạn để được cấp quyền truy cập.
 
-![dangnhap-Intelligent Invoice Processing Agent](/static/img/dangnhap-scalecheck.png)
 
 ## Vai trò của người dùng
 

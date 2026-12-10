@@ -13,7 +13,6 @@ displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 2. Enter your username and password.
 3. After a successful login, the main workspace appears with the navigation menu on the left.
 
-![scale-check-login](/static/img/scale-check-login.png)
 
 ## User Roles
 

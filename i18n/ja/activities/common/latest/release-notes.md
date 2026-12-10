@@ -9,6 +9,23 @@ displayed_sidebar: activitiesSidebar
 
 # リリースノート
 
+## v5.0.0
+
+ビルド日: 2026 年 11 月 30 日
+
+**新機能**
+
+- **Use Application/Browser**、**Navigate Browser**、**Get URL**、**Inject JavaScript**、**Check Element**、**Keyboard Shortcuts**、**Drag and Drop**、**Mouse Scroll**、**Text Exists**、**Key Press Trigger**、**Element Scope** を追加しました。
+- Akabot、Tesseract、Windows、Google Cloud、Microsoft Azure の OCR エンジンに対応するテキスト、画像、OCR ターゲット アクティビティを追加しました。
+- 自動アンカー、ファジー検索、セレクター内の変数/式、Windows、Java、SAP、Web の互換セレクターに対応するターゲット/アンカー自動化を追加しました。
+- Remote Desktop および Citrix セッション内での指定と実行に Remote Runtime を使用できるようにしました。
+
+**改善と修正**
+
+- ホバー選択、一時停止、検証、アンカー編集、UI Explorer 連携、マルチ モニター/モニターごとの DPI に対応するよう Indicate と Selection Options を再設計しました。
+- Chromium、IE モード、Java、SAP、UIA、MSAA、Table Extraction、クロス オリジン iframe、ブラウザー回復の信頼性を改善しました。
+- ローカルおよびリモート ターゲットのセレクター、スケール、クリック、入力、待機、終了、強調表示、ブラウザー タブに関する問題を修正しました。
+
 ## v4.8.0.1
 
 ビルド日: 2026年8月25日

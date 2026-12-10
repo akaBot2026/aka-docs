@@ -15,6 +15,8 @@ Use the links below to download Akabot Studio installers. Each row corresponds t
 
 | Version     | Build date    | Download                                                                     |
 | ----------- | ------------- | ---------------------------------------------------------------------------- |
+| v3.3.0.0    | Nov 30, 2026  | [Download](https://ws3.akabot.com/s/xX8eIiYEumEajFz)                         |
+| v3.2.7.1    | Nov 03, 2026  | [Download](https://ws3.akabot.com/s/mj9QJ8Tuf5I3r2Q)                         |
 | v3.2.7.0    | Oct 26, 2026  | [Download](https://ws3.akabot.com/s/CfwvWv7lnbt8yA2)                         |
 | v3.2.6.0    | Oct 18, 2026  | [Download](https://ws3.akabot.com/s/kg13K06pRYmMYO8)                         |
 | v3.2.5.0    | Oct 14, 2026  | [Download](https://ws3.akabot.com/s/vPmUgpcp1qW2cOh)                         |
@@ -24,6 +26,7 @@ Use the links below to download Akabot Studio installers. Each row corresponds t
 | v3.2.2.0    | Aug 20, 2026  | [Download](https://ws3.akabot.com/s/MCaSXdmASdgS5DB)                         |
 | v3.2.1.0    | Aug 06, 2026  | [Download](https://ws3.akabot.com/s/fTw4exfg6CyWKkv)                         |
 | v3.2.0.0    | Jul 31, 2026  | [Download](https://ws3.akabot.com/s/p2nAmp2hAK8uOPL)                         |
+| v2.2.0.15   | Dec 01, 2026  | [Download](https://ws3.akabot.com/s/DmjnPnXLO2b83NB)                         |
 | v2.2.0.14   | Jul 16, 2026  | [Download](https://ws3.akabot.com/s/viRRORLdKdnugwm)                         |
 | v2.2.0.13   | Jun 17, 2026  | [Download](https://ws3.akabot.com/s/XtLAL29x3vAt4Gu)                         |
 | v2.2.0.12   | May 25, 2026  | [Download](https://ws3.akabot.com/s/JA95evQz7ZOvT4l)                         |

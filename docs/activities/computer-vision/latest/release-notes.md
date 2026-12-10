@@ -9,6 +9,21 @@ displayed_sidebar: activitiesSidebar
 
 # Release Notes
 
+## **v3.3.0**
+
+Build date: Nov 30, 2026
+
+**Added and changed**
+
+- Added UIA, MSAA, browser, Internet Explorer, and multi-screen targeting with the Common 5.0 indication experience.
+- The local CV server is session-aware and restarts when the required model or method changes.
+- Added configurable Start/Stop Server activities in the CV Local Server package.
+- Removed the legacy Selector Window, obsolete conversion/quit toolbox activities, and the RestSharp dependency.
+
+**Fixed**
+
+- Fixed local-server port conflicts, CV Dropdown Select, CV Screen Scope disposal, similar-control anchor matching, selector highlighting, IE screenshots, and simulated Win32 clicks.
+
 ## **v3.2.0.1**
 
 Build date: Sep 29, 2026

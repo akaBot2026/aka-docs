@@ -9,6 +9,15 @@ displayed_sidebar: activitiesSidebar
 
 # Release Notes
 
+## v3.5.0
+
+Build date: Nov 30, 2026
+
+- Added **Excel Process Scope** and Modern activities for cells, ranges, workbooks, charts, pivot tables, lookup, sorting, formatting, CSV export, and PDF export.
+- Organized Modern activities into Cell, Chart, Pivot Table, Range, and Workbook toolbox groups.
+- Classic activities are no longer blocked by design-time scope constraints; **Invoke VBA** is valid inside **Use Excel File**.
+- Fixed filtered used-range reads, locked-workbook errors, row deletion with headers, pivot-table creation, invalid table names, localized validation text, and Excel reconnect timing.
+
 ## v3.4.0.3
 
 Build date: Oct 26, 2026

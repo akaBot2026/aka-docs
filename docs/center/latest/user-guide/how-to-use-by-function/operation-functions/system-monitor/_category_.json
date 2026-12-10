@@ -1,0 +1,10 @@
+{
+  "label": "System Monitor",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Monitor real-time metrics, run diagnostics, manage cluster alerts, inspect logs, and configure System Monitor."
+  }
+}
