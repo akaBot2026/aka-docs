@@ -1,0 +1,10 @@
+{
+  "label": "Intelligent Invoice Processing Agent",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Hướng dẫn sử dụng Intelligent Invoice Processing Agent cho việc cài đặt, dịch vụ và tích hợp."
+  }
+}

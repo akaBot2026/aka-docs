@@ -1,0 +1,10 @@
+{
+  "label": "Intelligent Document Processing Agent",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Intelligent Document Processing Agent User Guide for pipelines, document processing, and integrations."
+  }
+}

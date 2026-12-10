@@ -1,0 +1,10 @@
+{
+  "label": "Intelligent Invoice Processing Agent",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Intelligent Invoice Processing Agent User Guide for setup, services, and integrations."
+  }
+}

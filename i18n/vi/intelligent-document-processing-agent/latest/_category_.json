@@ -1,0 +1,10 @@
+{
+  "label": "Intelligent Document Processing Agent",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Hướng dẫn sử dụng Intelligent Document Processing Agent cho Pipeline, xử lý tài liệu và tích hợp."
+  }
+}
