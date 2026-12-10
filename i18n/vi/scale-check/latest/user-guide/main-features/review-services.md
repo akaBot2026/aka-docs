@@ -44,11 +44,11 @@ Vào Quản lý dịch vụ > Hộp thư hoá đơn để nhận hóa đơn từ
 
 - Tab **Cấu hình alias**: Bấm **Đăng ký** để tạo một địa chỉ email alias nội bộ (ví dụ `tenkhachhang@ubot.vn`), gắn với một quy trình xử lý (pipeline) và tùy chọn theo chi nhánh. Cung cấp địa chỉ này cho nhà cung cấp — email họ gửi tới sẽ tự động vào Hộp thư đến. Mỗi tài khoản được cấp một số lượng alias giới hạn (ví dụ 2/5 alias), có thể bật/tắt kích hoạt từng alias.
 
-![invoice-mailbox-alias-scalecheck](/static/img/invoice-mailbox-alias-scalecheck.png)
+![invoice-mailbox-alias-scalecheck-vi](/static/img/invoice-mailbox-alias-scalecheck-vi.png)
 
 - Tab **Hộp thư đến**: Các email nhận được và trạng thái xử lý hiển thị ở đây, có thể lọc theo trạng thái và ngày nhận.
 
-![invoice-mailbox-scalecheck](/static/img/invoice-mailbox-scalecheck.png)
+![invoice-mailbox-scalecheck-vi](/static/img/invoice-mailbox-scalecheck-vi.png)
 
 ### Tải hóa đơn NCC
 Vào Quản lý dịch vụ > Tải hóa đơn NCC để theo dõi các yêu cầu tải hóa đơn từ nhà cung cấp.
@@ -93,11 +93,11 @@ Vào Quản lý dịch vụ > Tải lên hóa đơn để tải lên thủ công
 4. Giữ nguyên tùy chọn **Kiểm tra trùng với hoá đơn đã tồn tại** nếu muốn hệ thống bỏ qua hóa đơn đã có sẵn.
 5. Bấm Chạy xử lý.
 
-![upload-invoice-scalecheck](/static/img/upload-invoice-scalecheck.png)
+![upload-invoice-scalecheck-vi](/static/img/upload-invoice-scalecheck-vi.png)
 
 6. Mỗi lần tải lên được ghi lại trong Lịch sử xử lý bên dưới. Bấm biểu tượng con mắt ở một dòng để mở **Chi tiết run**, theo dõi tiến độ từng bước và xuất kết quả ra Excel. Ví dụ dưới đây, quy trình đã tự chạy đủ 6 bước: trích xuất nội dung hóa đơn, verify chữ ký số, đối chiếu bên mua, tra cứu hoá đơn TCT và tra cứu NNT — đây chính là các dịch vụ được mô tả ở Giai đoạn 2 bên dưới, bạn không cần chạy lại thủ công.
 
-![upload-invoice-run-detail-scalecheck](/static/img/upload-invoice-run-detail-scalecheck.png)
+![upload-invoice-run-detail-scalecheck-vi](/static/img/upload-invoice-run-detail-scalecheck-vi.png)
 
 7. Bấm biểu tượng kính lúp ở cột **Chi tiết** trên một bước trong bảng "Chi tiết Item" để xem đầy đủ dữ liệu vào (Dữ liệu vào) và kết quả trả về (Kết quả trả về) của riêng bước đó.
 
@@ -112,11 +112,11 @@ Vào Quản lý dịch vụ > OCR hoá đơn để bóc tách dữ liệu từ h
 
 1. Tab **Yêu cầu OCR**: Liệt kê các tệp đã gửi OCR, gồm tên tệp, số trang, số hóa đơn tách được, trạng thái xử lý (chờ xử lý, đang bóc tách, hoàn thành, thất bại) và thời gian tải lên. Có thể lọc theo tên tệp và khoảng thời gian.
 
-![ocr-invoice-scalecheck](/static/img/ocr-invoice-scalecheck.png)
+![ocr-invoice-scalecheck-vi](/static/img/ocr-invoice-scalecheck-vi.png)
 
 2. Bấm **Tải hoá đơn** để chọn file PDF/ảnh. Bạn có thể tùy chọn cho file chạy tiếp qua một pipeline ngay sau khi OCR (ví dụ pipeline kiểm tra thêm chữ ký số), hoặc để **"Không dùng pipeline — chỉ OCR"** nếu chỉ cần bóc tách dữ liệu. Lưu ý thao tác này sẽ trừ credit theo số trang hoá đơn, cộng thêm các bước pipeline nếu có chọn.
 
-![ocr-invoice-upload-scalecheck](/static/img/ocr-invoice-upload-scalecheck.png)
+![ocr-invoice-upload-scalecheck-vi](/static/img/ocr-invoice-upload-scalecheck-vi.png)
 
 3. Nếu chọn chạy qua pipeline, bấm biểu tượng sơ đồ (bên cạnh biểu tượng con mắt) để mở **Chi tiết run** — cũng gồm các bước tương tự Tải lên hóa đơn. Bước "OCR bóc tách hoá đơn" sẽ dừng ở trạng thái **Chờ xác nhận OCR** cho đến khi bạn xác nhận dữ liệu bóc tách ở tab Danh sách hoá đơn, các bước sau đó (đối chiếu bên mua, tra cứu hoá đơn TCT, tra cứu NNT...) mới tiếp tục chạy.
 
@@ -124,11 +124,11 @@ Vào Quản lý dịch vụ > OCR hoá đơn để bóc tách dữ liệu từ h
 
 4. Tab **Danh sách hoá đơn**: Sau khi OCR hoàn tất, hóa đơn được bóc tách sẽ hiển thị ở đây. Hóa đơn cần rà soát sẽ có trạng thái **Cần xác nhận** — mở hóa đơn để xác nhận dữ liệu bóc tách là chính xác.
 
-![ocr-invoice-list-scalecheck](/static/img/ocr-invoice-list-scalecheck.png)
+![ocr-invoice-list-scalecheck-vi](/static/img/ocr-invoice-list-scalecheck-vi.png)
 
 5. Bấm biểu tượng con mắt để mở **Chi tiết hoá đơn OCR**: bên trái là ảnh hóa đơn gốc (có thể chuyển trang nếu hóa đơn nhiều trang), bên phải là các trường dữ liệu đã bóc tách kèm % độ tin cậy cho từng trường (Thông tin chung và Hàng hoá dịch vụ). Sửa lại trường nào chưa đúng, rồi bấm **Xác nhận sửa** để lưu.
 
-![ocr-invoice-confirm-detail-scalecheck](/static/img/ocr-invoice-confirm-detail-scalecheck.png)
+![ocr-invoice-confirm-detail-scalecheck-vi](/static/img/ocr-invoice-confirm-detail-scalecheck-vi.png)
 
 6. Sau khi xác nhận, hóa đơn chuyển sang trạng thái **Xác nhận thành công** và được ghi nhận vào hệ thống.
 

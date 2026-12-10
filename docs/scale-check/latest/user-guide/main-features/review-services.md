@@ -75,7 +75,7 @@ Go to Service Management > Tax Authority Invoice Download to set up tax authorit
 
 - **Run History**: Check each run result, including found invoices, new invoices, downloaded invoices, duplicates, errors, and credit usage.
 
-![run-history-scalecheck](/static/img/run-history-scalecheck.png)
+![run-history-tct-scalecheck](/static/img/run-history-tct-scalecheck.png)
 
 - **Downloaded Invoices**: Search and review invoices downloaded from the tax authority.
 
