@@ -1,13 +1,13 @@
 ---
 id: auto-mapping-matching
-title: Manage Matching Sets
-sidebar_label: Manage Matching Sets
+title: Matching Sets
+sidebar_label: Matching Sets
 sidebar_position: 3
 description: Review auto-mapped document sets, monitor auto-matching progress, manually adjust matches, and approve or reject reconciled results.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Manage Matching Sets
+# Matching Sets
 
 This guide shows you how to review mapped document sets, monitor automatic matching, make manual adjustments, and finalize matching results in Autonomous Payment Agent.
 
