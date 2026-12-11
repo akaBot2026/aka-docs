@@ -18,7 +18,6 @@ This guide shows you how to monitor your plan limits, track document and storage
 3. In the left menu, choose **Subscription Management**.
 
 ![Subscription](/static/img/sp_subs.png)
-![Subscription](/static/img/sp_subs_tab.png)
 ## Usage summary
 
 The top of the page shows your current usage in three cards:
