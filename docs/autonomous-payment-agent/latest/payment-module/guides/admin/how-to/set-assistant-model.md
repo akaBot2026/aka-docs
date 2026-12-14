@@ -16,7 +16,7 @@ In AI Settings, on the Assistant tab, select Autonomous Payment Agent - Payment 
 
 1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop) and select the **Assistant** tab (1).
 
-   ![AI Settings page: (1) AI Settings in the sidebar and the Assistant tab; the Assistant model card with (2) the two options Autonomous Payment Agent - Payment module AI (Recommended) and Your AI provider, and the Save button; below are the Assistant instructions and Assistant display sections](/static/img/set-assistant-model.webp)
+   ![AI Settings page: (1) AI Settings in the sidebar and the Assistant tab; the Assistant model card with (2) the two options Autonomous Payment Agent - Payment module AI (Recommended) and Your AI provider, and the Save button; below are the Assistant instructions and Assistant display sections](/static/img/set-assistant-model-payment-module.webp)
 
 2. In the **Assistant model** card (which may differ from the AI used to process documents), select **Autonomous Payment Agent - Payment module AI** (recommended) or **Your AI provider** (2).
 3. If you select your own provider: select a **Provider**, select or enter a **Model** (it must support tool calling), and enter an **API key**. To change **Reasoning effort** (Default (provider), Low, Medium, High), open **Advanced**; this setting is available only for OpenAI without a Base URL, Anthropic, and Google Gemini.

@@ -21,7 +21,7 @@ Mở Việc cần xử lý và bấm Duyệt trên dòng, hoặc mở đề ngh�
 
 1. Mở **Việc cần xử lý** ở thanh bên; trang "Công việc của tôi" mở ở tab **Chờ xử lý** (1).
 
-   ![Trang Công việc của tôi: (1) tab Chờ xử lý, (2) ô Tìm kiếm, (3) nút Duyệt ở cuối dòng](/static/img/approve-task-list.webp)
+   ![Trang Công việc của tôi: (1) tab Chờ xử lý, (2) ô Tìm kiếm, (3) nút Duyệt ở cuối dòng](/static/img/approve-task-list-payment-module.webp)
 
 2. Tìm việc bằng ô **Tìm kiếm** (2) hoặc các bộ lọc **Tất cả công việc**, **Tất cả đơn vị**, **Tất cả hạn xử lý** nếu cần.
 3. Bấm **Duyệt** (3) ở cuối dòng, hoặc bấm vào đề nghị để mở trang chi tiết rồi bấm **Duyệt** ở thẻ "Việc của bạn" (ở danh sách có hộp thoại hỏi lại "Duyệt `{mã}`?").

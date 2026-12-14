@@ -39,7 +39,7 @@ The assistant's model is independent of the document processing model; a custom 
 
 1. [Choose an AI model for the assistant](how-to/set-assistant-model.md)
    1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop), then select the **Assistant** tab (1).
-      ![AI Settings page: (1) AI Settings in the sidebar and the Assistant tab; the Assistant model card with (2) the two options Autonomous Payment Agent - Payment module AI (Recommended) and Your AI provider, and the Save button; the Assistant instructions and Assistant display settings sections below](/static/img/set-assistant-model.webp)
+      ![AI Settings page: (1) AI Settings in the sidebar and the Assistant tab; the Assistant model card with (2) the two options Autonomous Payment Agent - Payment module AI (Recommended) and Your AI provider, and the Save button; the Assistant instructions and Assistant display settings sections below](/static/img/set-assistant-model-payment-module.webp)
    2. In the **Assistant model** card (which may differ from the document processing AI), select **Autonomous Payment Agent - Payment module AI** (recommended) or **Your AI provider** (2).
    3. If you select a custom provider: select a **Provider**, select or enter a **Model** (which must support tool calling), and enter an **API key**. To change the **Thinking level** (Default (provider's setting), Low, Medium, High), open **Advanced**; this setting is available only for OpenAI without a Base URL, Anthropic, and Google Gemini.
    4. Click **Save**. For a custom provider, the button displays "Checking model…"; the model is saved only if it passes the check.

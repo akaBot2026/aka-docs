@@ -35,7 +35,7 @@ Shared rules are stored in a library: edit a rule once to apply the change to ev
 
 1. [Create and edit shared reconciliation rules](how-to/manage-reconciliation-rule.md)
    1. In the sidebar, under **Configuration**, open **Shared Rules** (1) (available only to operators and administrators, on desktop only; the table shows Code, Name, In Use = number of request types, and Status; search using the **Search** field, or turn on **Show archived rules** to include archived rules).
-      ![Shared Rules page: (1) Shared Rules in the sidebar, the Search field, the Show archived rules toggle, and (2) the Add shared rule button; the table shows Code, Name, In Use, and Status](/static/img/reconciliation-rule-list.webp)
+      ![Shared Rules page: (1) Shared Rules in the sidebar, the Search field, the Show archived rules toggle, and (2) the Add shared rule button; the table shows Code, Name, In Use, and Status](/static/img/reconciliation-rule-list-payment-module.webp)
    2. Click **Add shared rule** (2), or click **Edit shared rule** in a rule's row.
    3. Enter the **Code** (only when creating a rule; a suggestion is provided), **Name**, and **Check Instructions** (3); type `@` in the instructions field to insert a document or request variable (for example, "The seller's tax code \{\{doc.invoice.sellerTaxCode}} must match the supplier tax code \{\{input.supplierTaxCode}}.").
       ![Add shared rule dialog: (3) the Code field (suggestion: rule-01), Name field, and Check Instructions field with a hint to type @; (4) the Save button](/static/img/reconciliation-rule-dialog.webp)

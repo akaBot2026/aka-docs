@@ -16,7 +16,7 @@ Trong Hồ sơ cá nhân, tab Chữ ký, vẽ hoặc tải ảnh chữ ký và �
 
 1. Bấm thẻ người dùng (1) ở góc dưới thanh bên → **Hồ sơ cá nhân**.
 
-   ![Trang Hồ sơ cá nhân: (1) thẻ người dùng ở góc dưới thanh bên, (2) tab Chữ ký cạnh Thông báo và Tùy chọn](/static/img/set-signature-open.webp)
+   ![Trang Hồ sơ cá nhân: (1) thẻ người dùng ở góc dưới thanh bên, (2) tab Chữ ký cạnh Thông báo và Tùy chọn](/static/img/set-signature-open-payment-module.webp)
 
 2. Chọn tab **Chữ ký** (2) ("Ảnh này được dùng khi bạn ký duyệt").
 3. Bấm **Vẽ chữ ký** (3), ký trong khung bằng chuột, bàn di chuột hoặc ngón tay (**Xóa nét vẽ** để vẽ lại), rồi **Dùng chữ ký này**; hoặc **Tải chữ ký** (**Thay ảnh khác** khi đã có) để chọn ảnh PNG, JPEG hoặc WEBP, tối đa 256 KB; **Gỡ chữ ký** để xóa.

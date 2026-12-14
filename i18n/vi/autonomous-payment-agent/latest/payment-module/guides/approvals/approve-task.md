@@ -39,7 +39,7 @@ Bạn có một bước phê duyệt được giao và muốn duyệt đề ngh�
 
 1. [Duyệt một việc được giao](how-to/approve-task.md)
    1. Mở **Việc cần xử lý** ở thanh bên; trang "Công việc của tôi" mở ở tab **Chờ xử lý** (1).
-      ![Trang Công việc của tôi: (1) tab Chờ xử lý, (2) ô Tìm kiếm, (3) nút Duyệt ở cuối dòng](/static/img/approve-task-list.webp)
+      ![Trang Công việc của tôi: (1) tab Chờ xử lý, (2) ô Tìm kiếm, (3) nút Duyệt ở cuối dòng](/static/img/approve-task-list-payment-module.webp)
    2. Tìm việc bằng ô **Tìm kiếm** (2) hoặc các bộ lọc **Tất cả công việc**, **Tất cả đơn vị**, **Tất cả hạn xử lý** nếu cần.
    3. Bấm **Duyệt** (3) ở cuối dòng, hoặc bấm vào đề nghị để mở trang chi tiết rồi bấm **Duyệt** ở thẻ "Việc của bạn" (ở danh sách có hộp thoại hỏi lại "Duyệt `{mã}`?").
    4. Nếu bước có trường riêng bắt buộc, điền chúng trước (nút Duyệt bị khóa cho đến khi điền đủ). Nếu bước cho phép điều chỉnh phân bổ ngân sách và cần sửa khoản mục hoặc đơn vị chịu chi phí, làm theo [Điều chỉnh phân bổ ngân sách khi duyệt](how-to/adjust-allocation.md) trước khi duyệt.

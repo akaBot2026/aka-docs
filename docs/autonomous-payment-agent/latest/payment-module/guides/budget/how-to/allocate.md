@@ -21,7 +21,7 @@ In Budget Management → Budget Allocation, select the year, month, and unit (an
 
 1. In the sidebar, under **Budget Management**, open **Budget Allocation** (1) (the "Budget" page; available to operators and administrators on desktop only).
 
-   ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields beside the Unit field, (3) Allocate button](/static/img/allocate-filters.webp)
+   ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields beside the Unit field, (3) Allocate button](/static/img/allocate-filters-payment-module.webp)
 
 2. Select **Year**, **Month** (2), **Unit**, and **Project** if the budget is allocated by project.
 3. Click **Allocate** (3) to open the "New allocation" table for the selected period: rows represent budget items, and columns represent units. Leave a cell blank to keep its value unchanged; enter 0 to allocate zero. For project-based allocation, select **Project** first ("Select a project to get started.").
