@@ -119,7 +119,9 @@ Thỏa thuận này được điều chỉnh và giải thích theo pháp luật
 
 Các Bên đồng ý thêm rằng mọi thủ tục tố tụng trọng tài được tiến hành theo mục này, bao gồm sự tồn tại của bất kỳ thủ tục tố tụng trọng tài nào, thông tin được tiết lộ trong quá trình tố tụng trọng tài đó, và bất kỳ dàn xếp, đàm phán, thảo luận, đề xuất và phán quyết liên quan, sẽ được coi là Thông tin Bảo mật như đã định nghĩa ở trên. Tuy nhiên, các Bên có thể tiết lộ thông tin đó cho tòa án có thẩm quyền, khi cần thiết để yêu cầu thi hành bất kỳ phán quyết nào do trọng tài viên đưa ra.
 
-**Tuân thủ xuất khẩu.** Bên được cấp phép xác nhận rằng Phần mềm có thể chịu sự điều chỉnh của các quy định kiểm soát xuất khẩu tại các quốc gia nơi hoạt động, và Bên được cấp phép theo đây tuyên bố và đồng ý sẽ không trực tiếp hoặc gián tiếp xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng Phần mềm trái với luật hoặc quy định của bất kỳ cơ quan chính phủ nào khác có thẩm quyền đối với việc xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng đó.
+## Tuân thủ xuất khẩu
+
+Bên được cấp phép xác nhận rằng Phần mềm có thể chịu sự điều chỉnh của các quy định kiểm soát xuất khẩu tại các quốc gia nơi hoạt động, và Bên được cấp phép theo đây tuyên bố và đồng ý sẽ không trực tiếp hoặc gián tiếp xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng Phần mềm trái với luật hoặc quy định của bất kỳ cơ quan chính phủ nào khác có thẩm quyền đối với việc xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng đó.
 
 ## Chuyển nhượng
 
