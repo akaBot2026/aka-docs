@@ -9,6 +9,26 @@ displayed_sidebar: activitiesSidebar
 
 # Release notes
 
+## v5.0.1
+
+Build date: Dec 11, 2026
+
+**New features**
+
+- Added **Output to** options to **Take Screenshot**: save to a file, return an image, or copy to the clipboard. File output supports overwriting, indexed names, or date-and-time suffixes, with a **Saved file path** output. Added **Delay before screenshot**. New activities default to Clipboard; existing workflows retain their image-output behavior until an output option is selected.
+- Added **Mouse position** editing in **Selection Options** for **Click**, **Hover**, **Mouse Scroll**, and both source and destination targets of **Drag and Drop**. Choose the center or a corner, adjust horizontal and vertical offsets, and preview the point on the target. Mouse positioning requires **Input method: Default (hardware)**.
+
+**Improvements and fixes**
+
+- Improved indicated-target screenshots on activity cards to show surrounding application content, target and anchor highlights, and the configured mouse position.
+- Improved selector validation and highlighting in **Selection Options**: matching boxes appear together, stale highlights are cleared, and target/anchor overlays return when re-indication is canceled.
+- Fixed anchored UIA and MSAA targets using only the first strict-selector match, locally and through Remote Runtime. Fixed anchored Java targets missing matches in later panels.
+- Improved compatible Java fuzzy selectors, including anchored targets, and reduced search delays when unrelated Java applications contain large tables.
+- Fixed **Type Into** with **Simulate** on enabled, read-only, single-line Java fields to replace the value instead of appending. Date/time values are committed when the field supports it; failures on disabled fields now include a clearer diagnostic.
+- Fixed **Use Application/Browser** ignoring **WindowResize** for browser windows.
+- Fixed compatible desktop selectors inside **Use Application/Browser** failing to find Firefox download dialogs, and Firefox dialog selectors failing when accessibility roles change. Added a title-based fallback for download tabs left at `about:blank`.
+- Fixed Shift combinations with arrow, Home, End, Page Up, Page Down, Insert, and Delete keys in **Send Hotkey**, **Keyboard Shortcuts**, and **Type Into**. Fixed the `win` key name to send the correct extended key code for Remote Desktop, Citrix, and other scan-code-based input handlers.
+
 ## v5.0.0
 
 Build date: Nov 30, 2026
