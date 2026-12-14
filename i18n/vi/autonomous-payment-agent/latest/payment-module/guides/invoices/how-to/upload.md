@@ -23,7 +23,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 1. Mở **Quản lý hóa đơn** (1) ở thanh bên.
 
-   ![Trang Quản lý hóa đơn: (1) mục Quản lý hóa đơn ở thanh bên, (2) nút Tải lên trên thẻ nguồn Người dùng tải lên](/static/img/upload-source-card.webp)
+   ![Trang Quản lý hóa đơn: (1) mục Quản lý hóa đơn ở thanh bên, (2) nút Tải lên trên thẻ nguồn Người dùng tải lên](/static/img/upload-source-card-payment-module.webp)
 
 2. Trên thẻ nguồn **Người dùng tải lên** ("Tệp XML/PDF do người dùng tải lên"), bấm **Tải lên** (2). Hộp thoại **Tải hóa đơn lên** mở ra.
 3. Kéo thả hoặc chọn tệp (3): XML, PDF, ảnh PNG/JPEG/HEIC/HEIF, hoặc tệp zip chứa chúng (tối đa 200 tệp). Danh sách **Tệp đã chọn** hiện từng tệp; tệp không hợp lệ hiện lý do, bấm dấu X để gỡ. Muốn thêm tệp, kéo thả hoặc **chọn tệp** lần nữa ở ô **Thêm tệp** phía trên danh sách.

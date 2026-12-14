@@ -21,7 +21,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 1. Ở thanh bên, mục **Quản lý ngân sách**, mở **Phân bổ ngân sách** (1) (trang "Ngân sách"; chỉ người vận hành và quản trị viên, chỉ trên máy tính).
 
-   ![Trang Ngân sách: (1) mục Phân bổ ngân sách ở thanh bên, (2) ô Năm và Tháng cạnh ô Đơn vị, (3) nút Phân bổ](/static/img/allocate-filters.webp)
+   ![Trang Ngân sách: (1) mục Phân bổ ngân sách ở thanh bên, (2) ô Năm và Tháng cạnh ô Đơn vị, (3) nút Phân bổ](/static/img/allocate-filters-payment-module.webp)
 
 2. Chọn **Năm**, **Tháng** (2), **Đơn vị**, và **Dự án** nếu ngân sách được phân bổ theo dự án.
 3. Bấm **Phân bổ** (3) để mở bảng "Phân bổ mới" cho kỳ đã chọn: hàng là khoản mục, cột là đơn vị; ô để trống thì không đổi; nhập 0 nghĩa là phân bổ bằng 0. Khi phân bổ theo dự án, chọn **Dự án** trước ("Chọn dự án để bắt đầu.").

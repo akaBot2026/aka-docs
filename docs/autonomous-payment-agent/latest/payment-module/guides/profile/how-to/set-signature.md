@@ -16,7 +16,7 @@ In Personal Profile, open the Signature tab to draw or upload a signature image 
 
 1. Click the user card (1) at the bottom of the sidebar → **Personal Profile**.
 
-   ![Personal Profile page: (1) user card at the bottom of the sidebar, (2) Signature tab next to Notifications and Preferences](/static/img/set-signature-open.webp)
+   ![Personal Profile page: (1) user card at the bottom of the sidebar, (2) Signature tab next to Notifications and Preferences](/static/img/set-signature-open-payment-module.webp)
 
 2. Select the **Signature** tab (2) ("This image is used when you approve").
 3. Click **Draw signature** (3), sign in the box with your mouse, trackpad, or finger (**Clear drawing** to start over), then click **Use this signature**; or click **Upload signature** (**Change image** if one is already set) to select a PNG, JPEG, or WEBP image up to 256 KB; click **Remove signature** to delete it.

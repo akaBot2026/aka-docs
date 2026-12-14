@@ -60,7 +60,7 @@ Availability requirements: check the plan and permission requirements
    7. Click **Save changes**. If you have a unit selected and have changed a setting that applies to the entire organization, the **Apply to all business units?** dialog lists the changes; click **Save and apply to all**. The confirmation message "Invoice source settings saved" appears.
 3. [Upload invoice files to Invoice Management](how-to/upload.md)
    1. Open **Invoice Management** (1) from the sidebar.
-      ![Invoice Management page: (1) Invoice Management in the sidebar, (2) Upload button on the User Uploads source card](/static/img/upload-source-card.webp)
+      ![Invoice Management page: (1) Invoice Management in the sidebar, (2) Upload button on the User Uploads source card](/static/img/upload-source-card-payment-module.webp)
    2. On the **User Uploads** source card ("XML/PDF files uploaded by users"), click **Upload** (2). The **Upload invoices** dialog opens.
    3. Drag and drop files or select them (3): XML, PDF, PNG/JPEG/HEIC/HEIF images, or a ZIP file containing these formats (up to 200 files). The **Selected files** list shows each file; invalid files display a reason. Click X to remove a file. To add more files, drag and drop them or click **select files** again in the **Add files** area above the list.
       ![Upload invoices dialog: (3) "Drag files here, or select files" area, (4) Upload button](/static/img/upload-dialog.webp)

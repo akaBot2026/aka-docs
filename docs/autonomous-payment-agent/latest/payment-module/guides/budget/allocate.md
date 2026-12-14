@@ -39,7 +39,7 @@ Limits are the basis for the request's Remaining amount and Budget Check.
 
 1. [Allocate a budget for a period](how-to/allocate.md)
    1. In the sidebar, under **Budget Management**, open **Budget Allocation** (1) (the "Budget" page; operators and administrators only, desktop only).
-      ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields next to the Entity field, (3) Allocate button](/static/img/allocate-filters.webp)
+      ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields next to the Entity field, (3) Allocate button](/static/img/allocate-filters-payment-module.webp)
    2. Select **Year**, **Month** (2), **Entity**, and **Project** if the budget is allocated by project.
    3. Click **Allocate** (3) to open the "New Allocation" table for the selected period: rows are categories, columns are entities; leave a cell blank to keep its value unchanged; enter 0 to allocate zero. For project-based allocation, select **Project** first ("Select a project to get started.").
    4. Enter the amounts (4), then click **Save N changes** (4) (or **Cancel**).

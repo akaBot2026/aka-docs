@@ -23,7 +23,7 @@ In Invoice Management, click Upload on the User uploads card, select XML/PDF/ima
 
 1. Open **Invoice Management** (1) in the sidebar.
 
-   ![Invoice Management page: (1) Invoice Management in the sidebar, (2) Upload button on the User uploads source card](/static/img/upload-source-card.webp)
+   ![Invoice Management page: (1) Invoice Management in the sidebar, (2) Upload button on the User uploads source card](/static/img/upload-source-card-payment-module.webp)
 
 2. On the **User uploads** source card ("XML/PDF files uploaded by users"), click **Upload** (2). The **Upload invoices** dialog opens.
 3. Drag and drop or select files (3): XML, PDF, PNG/JPEG/HEIC/HEIF images, or a ZIP file containing these formats (up to 200 files). The **Selected files** list displays each file. Invalid files show a reason; click X to remove them. To add more files, drag and drop them or click **select files** again in the **Add files** area above the list.
