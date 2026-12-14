@@ -123,7 +123,9 @@ The EULA will be governed by and construed in accordance with the laws of where 
 
 The Parties further agree that all arbitral proceedings conducted pursuant to this section, including the existence of any arbitral proceedings, information disclosed in the course of such arbitral proceedings, and any settlements, negotiations, discussions, proposals, and awards related thereto shall be considered the Confidential Information as defined above. The Parties may, however, disclose such information to an appropriate court, as is necessary to seek enforcement of any award rendered by the arbitrator.
 
-**Export Compliance.** The Licensee acknowledges that the Software may be subject to export control regulations in countries in which they operate, and the Licensee hereby declares and agrees that it will not directly or indirectly export, import, transmit or use the Software contrary to the laws or regulations of any other governmental entity that has jurisdiction over such export, import, transmission or use.
+## Export Compliance
+
+The Licensee acknowledges that the Software may be subject to export control regulations in countries in which they operate, and the Licensee hereby declares and agrees that it will not directly or indirectly export, import, transmit or use the Software contrary to the laws or regulations of any other governmental entity that has jurisdiction over such export, import, transmission or use.
 
 ## Assignment
 
