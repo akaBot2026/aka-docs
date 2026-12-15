@@ -1,0 +1,10 @@
+{
+  "label": "Reference",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Rules, limits and conditions that govern pipelines, documents, the API, webhooks, models, users and quota."
+  }
+}

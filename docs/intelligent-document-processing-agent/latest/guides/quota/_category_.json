@@ -1,0 +1,10 @@
+{
+  "label": "Quota",
+  "position": 14,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Check how much quota is left; Get more extraction quota"
+  }
+}

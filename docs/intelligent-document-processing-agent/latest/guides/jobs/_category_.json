@@ -1,0 +1,10 @@
+{
+  "label": "Jobs",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Stop a job that is processing; Retry a failed job; Check the status of a job"
+  }
+}

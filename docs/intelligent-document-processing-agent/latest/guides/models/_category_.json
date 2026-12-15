@@ -1,0 +1,10 @@
+{
+  "label": "AI Models",
+  "position": 11,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Connect my AI provider account; Use a newly released AI model; Remove a model API key; Rotate a model API key"
+  }
+}

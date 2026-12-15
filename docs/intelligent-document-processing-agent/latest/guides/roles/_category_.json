@@ -1,0 +1,10 @@
+{
+  "label": "Roles",
+  "position": 13,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Create a custom role; Change a role's permissions"
+  }
+}

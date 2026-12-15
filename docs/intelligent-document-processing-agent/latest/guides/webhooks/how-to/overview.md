@@ -1,0 +1,15 @@
+---
+title: "How-to"
+description: "View how-to for Webhooks."
+id: overview
+sidebar_label: "How-to"
+sidebar_position: 1
+displayed_sidebar: intelligentDocumentProcessingAgentSidebar
+---
+
+# How-to
+
+View how-to for Webhooks.
+
+- [Configure the pipeline webhook](configure.md)
+- [Inspect webhook deliveries](inspect-delivery.md)

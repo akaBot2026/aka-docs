@@ -1,9 +1,9 @@
 ---
-id: overview
 title: "Intelligent Document Processing Agent"
-sidebar_label: Overview
-sidebar_position: 1
 description: "AI document extraction: build pipelines that classify documents and extract structured data, review results, and deliver them to your systems by API or webhook."
+id: overview
+sidebar_label: "Overview"
+sidebar_position: 1
 displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 ---
 
@@ -13,10 +13,10 @@ Intelligent Document Processing Agent reads documents such as invoices, receipts
 
 ## Start here
 
-- [Create a document-extraction pipeline](./pipeline/goal-create.md)
-- [Extract data from a document](./documents/goal-extract.md)
-- [Review and correct extraction results](./documents/goal-review.md)
-- [Review my notifications](./notifications/goal-review.md)
-- [Integrate Intelligent Document Processing Agent into my system via API](./api/goal-integrate.md)
-- [Connect my AI provider account](./models/goal-add-api-key.md)
-- [Give a colleague access to Intelligent Document Processing Agent](./users/goal-add-user.md)
+- [Create a document-extraction pipeline](guides/pipeline/create.md)
+- [Extract data from a document](guides/documents/extract.md)
+- [Review and correct extraction results](guides/documents/review.md)
+- [Review my notifications](guides/notifications/review.md)
+- [Integrate Intelligent Document Processing Agent into my system via API](guides/api/integrate.md)
+- [Connect my AI provider account](guides/models/add-api-key.md)
+- [Give a colleague access to Intelligent Document Processing Agent](guides/users/add-user.md)

@@ -1,0 +1,10 @@
+{
+  "label": "How-to",
+  "position": 99,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Create a role; Edit a custom role"
+  }
+}

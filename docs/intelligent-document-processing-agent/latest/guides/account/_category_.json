@@ -1,0 +1,10 @@
+{
+  "label": "Account",
+  "position": 15,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Change the interface language; Change my password; Switch to dark mode; Work in another company"
+  }
+}
