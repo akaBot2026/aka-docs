@@ -28,15 +28,7 @@ akaBot Center では次の 2 つの領域で AWS Secrets Manager を利用でき
 | **Agent 資格情報** | **AWS Secrets Manager** を選択し、**Secret Name** を指定します（パスワード入力不要）。 | Agent がハートビートを送信してジョブを受信する際、Center が AWS から実際のユーザー名とパスワードを取得し、暗号化して Agent に送信します。 |
 | **Asset（`AWS_SECRET`）** | Type に **`AWS_SECRET`** を選択し、**Secret Name** を指定します（**Common Value** または **Value Per Agent**）。 | Workflow が **Get Asset** を呼び出すと、Center が AWS からすべてのキー・バリューを取得し、JSON 文字列として返却します。 |
 
-```mermaid
-flowchart LR
-    Admin["管理者 / ユーザー"] -->|"1. UI で Secret Name を選択"| Center["akaBot Center"]
-    Center -->|"2. Secret Name のみ保存"| DB[("データベース")]
-    Agent["akaBot Agent"] -->|"3. ハートビート / Get Asset"| Center
-    Center -->|"4. Secret Name で実値を取得"| AWS["AWS Secrets Manager"]
-    AWS -->|"5. 資格情報または JSON を返却"| Center
-    Center -->|"6. Agent へ安全に送信"| Agent
-```
+![AWS Secrets Manager 連携概要フロー](/static/img/center-aws-secrets-flow-overview.png)
 
 ---
 
@@ -110,84 +102,19 @@ Workflow が `AWS_SECRET` タイプの Asset に対して **Get Asset** を実�
 
 ### 4.1. UI 設定フロー（`Choose secret key`）
 
-```mermaid
-sequenceDiagram
-    actor User as 管理者 / ユーザー
-    participant Center as akaBot Center
-    participant DB as データベース
-    participant AWS as AWS Secrets Manager
-
-    User->>Center: Agent または Asset の作成/編集画面を開く
-    Center-->>User: 有効な Secrets Manager 種別（AWS_SECRET）を返却
-    User->>Center: AWS Secrets Manager を選択し Choose secret key をクリック
-    Center->>AWS: 設定済み root-path で ListSecrets を呼び出し
-    AWS-->>Center: シークレット名の一覧を返却（名前のみ、パスワードなし）
-    Center-->>User: フォルダおよび Secret Name 一覧を表示
-    User->>Center: Secret Name を選択し Save をクリック
-    Center->>DB: Secret Name のみ DB に保存
-    Center-->>User: 保存完了を通知
-```
+![UI 設定フロー - Choose secret key](/static/img/center-aws-secrets-flow-ui-select.png)
 
 ### 4.2. Agent ハートビートと資格情報取得フロー
 
-```mermaid
-sequenceDiagram
-    participant Agent as akaBot Agent
-    participant Center as akaBot Center
-    participant DB as データベース
-    participant AWS as AWS Secrets Manager
-
-    Agent->>Center: 定期ハートビートを送信（robotKey 付き）
-    Center->>DB: Agent 構成を確認（secretsManagerType = AWS_SECRET）
-    DB-->>Center: 保存済みの Secret Name を返却
-    Center->>AWS: GetSecretValue(Secret Name) を呼び出し
-    AWS-->>Center: username と password を含む JSON を返却
-    Center->>Center: マッピングに従って読み取りパスワードを暗号化
-    Center-->>Agent: ユーザー名、暗号化パスワード、待機ジョブを返却
-    Agent->>Agent: Windows セッションにサインインしてジョブを実行
-```
+![Agent ハートビートと資格情報取得フロー](/static/img/center-aws-secrets-flow-heartbeat.png)
 
 ### 4.3. Workflow の `Get Asset` フロー
 
-```mermaid
-sequenceDiagram
-    participant Agent as akaBot Agent / Studio
-    participant Center as akaBot Center
-    participant DB as データベース
-    participant AWS as AWS Secrets Manager
-
-    Agent->>Center: Get Asset を呼び出し（assetName, robotKey）
-    Center->>DB: Asset を検索（Common Value または Value Per Agent）
-    DB-->>Center: Asset を返却（type = AWS_SECRET, value = Secret Name）
-    Center->>AWS: GetSecretValue(Secret Name) を呼び出し
-    AWS-->>Center: キー・バリューのペアを返却
-    Center->>Center: JSON 文字列へシリアライズ（type = STRING）
-    Center-->>Agent: JSON 文字列を返却
-    Agent->>Agent: JSON をデシリアライズして Workflow で利用
-```
+![Workflow Get Asset フロー](/static/img/center-aws-secrets-flow-get-asset.png)
 
 ### 4.4. Workflow の `Set Asset` とシークレットローテーションフロー
 
-```mermaid
-sequenceDiagram
-    actor Admin as 管理者 / DevOps
-    participant Agent as akaBot Agent / Studio
-    participant Center as akaBot Center
-    participant DB as データベース
-    participant AWS as AWS Secrets Manager
-
-    Note over Agent,DB: ケース A - Workflow が Set Asset を呼び出す場合
-    Agent->>Center: Set Asset を呼び出し（assetName, 新しい値）
-    Center->>DB: DB 内の Secret Name のみを上書き
-    Note right of Center: AWS Secrets Manager には書き込まない
-    Center-->>Agent: true を返却
-
-    Note over Admin,AWS: ケース B - AWS でパスワード / 値を更新する場合
-    Admin->>AWS: AWS コンソールでシークレット値を更新（または自動ローテーション）
-    Admin->>Center: 定期更新（1 時間）を待つか Refresh Cache API を呼び出し
-    Center->>Center: ローカルシークレットキャッシュをクリア
-    Note right of Center: 次回のハートビートまたは Get Asset で新しい値を AWS から取得
-```
+![Workflow Set Asset とシークレットローテーションフロー](/static/img/center-aws-secrets-flow-set-asset-rotation.png)
 
 ---
 

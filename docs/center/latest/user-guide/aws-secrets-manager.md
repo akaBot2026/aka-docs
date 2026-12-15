@@ -28,15 +28,7 @@ akaBot Center supports AWS Secrets Manager in two areas:
 | **Agent Credentials** | Select **AWS Secrets Manager** and pick a **Secret Name** (no password input required). | When the Agent sends a heartbeat and receives a job, Center retrieves the real username and password from AWS, encrypts the password, and sends it to the Agent to sign in and run the job. |
 | **Assets (`AWS_SECRET`)** | Create an Asset with Type **`AWS_SECRET`** and pick a **Secret Name** (**Common Value** or **Value Per Agent**). | When a Workflow calls **Get Asset**, Center retrieves all key-value pairs from AWS and returns them as a JSON string. |
 
-```mermaid
-flowchart LR
-    Admin["Admin / User"] -->|"1. Select Secret Name in UI"| Center["akaBot Center"]
-    Center -->|"2. Store Secret Name only"| DB[("Database")]
-    Agent["akaBot Agent"] -->|"3. Heartbeat / Get Asset"| Center
-    Center -->|"4. Fetch real value by Secret Name"| AWS["AWS Secrets Manager"]
-    AWS -->|"5. Return credentials or JSON"| Center
-    Center -->|"6. Deliver securely to Agent"| Agent
-```
+![AWS Secrets Manager Integration Overview](/static/img/center-aws-secrets-flow-overview.png)
 
 ---
 
@@ -110,84 +102,19 @@ The **Set Asset** activity does **not** write values back to AWS Secrets Manager
 
 ### 4.1. UI Configuration Flow (`Choose secret key`)
 
-```mermaid
-sequenceDiagram
-    actor User as Admin / User
-    participant Center as akaBot Center
-    participant DB as Database
-    participant AWS as AWS Secrets Manager
-
-    User->>Center: Open Create/Edit Agent or Asset form
-    Center-->>User: Return enabled Secrets Manager types (AWS_SECRET)
-    User->>Center: Select AWS Secrets Manager and click Choose secret key
-    Center->>AWS: Call ListSecrets with configured root-path
-    AWS-->>Center: Return list of Secret Names (names only, no passwords)
-    Center-->>User: Display folders and Secret Names
-    User->>Center: Pick a Secret Name and click Save
-    Center->>DB: Save Secret Name only
-    Center-->>User: Saved successfully
-```
+![UI Configuration Flow - Choose Secret Key](/static/img/center-aws-secrets-flow-ui-select.png)
 
 ### 4.2. Agent Heartbeat & Credential Retrieval Flow
 
-```mermaid
-sequenceDiagram
-    participant Agent as akaBot Agent
-    participant Center as akaBot Center
-    participant DB as Database
-    participant AWS as AWS Secrets Manager
-
-    Agent->>Center: Send periodic Heartbeat (with robotKey)
-    Center->>DB: Read Agent configuration (secretsManagerType = AWS_SECRET)
-    DB-->>Center: Return saved Secret Name
-    Center->>AWS: Call GetSecretValue(Secret Name)
-    AWS-->>Center: Return JSON with username and password
-    Center->>Center: Map username/password and encrypt password
-    Center-->>Agent: Return Username, encrypted Password, and pending Jobs
-    Agent->>Agent: Sign in to Windows session and execute Job
-```
+![Agent Heartbeat and Credential Retrieval Flow](/static/img/center-aws-secrets-flow-heartbeat.png)
 
 ### 4.3. Workflow `Get Asset` Flow
 
-```mermaid
-sequenceDiagram
-    participant Agent as akaBot Agent / Studio
-    participant Center as akaBot Center
-    participant DB as Database
-    participant AWS as AWS Secrets Manager
-
-    Agent->>Center: Call Get Asset (assetName, robotKey)
-    Center->>DB: Look up Asset (Common Value or Value Per Agent)
-    DB-->>Center: Return Asset (type = AWS_SECRET, value = Secret Name)
-    Center->>AWS: Call GetSecretValue(Secret Name)
-    AWS-->>Center: Return secret key-value pairs
-    Center->>Center: Serialize to JSON string (type = STRING)
-    Center-->>Agent: Return JSON string value
-    Agent->>Agent: Deserialize JSON and use values in Workflow
-```
+![Workflow Get Asset Flow](/static/img/center-aws-secrets-flow-get-asset.png)
 
 ### 4.4. Workflow `Set Asset` & Secret Rotation Flow
 
-```mermaid
-sequenceDiagram
-    actor Admin as Admin / DevOps
-    participant Agent as akaBot Agent / Studio
-    participant Center as akaBot Center
-    participant DB as Database
-    participant AWS as AWS Secrets Manager
-
-    Note over Agent,DB: Case A - Workflow calls Set Asset
-    Agent->>Center: Call Set Asset (assetName, new value)
-    Center->>DB: Overwrite Secret Name in DB only
-    Note right of Center: Does NOT write to AWS Secrets Manager
-    Center-->>Agent: Return true
-
-    Note over Admin,AWS: Case B - Updating / Rotating Secret Values in AWS
-    Admin->>AWS: Update secret value in AWS Console (or automatic rotation)
-    Admin->>Center: Wait for scheduled cache refresh (1h) or call Refresh Cache API
-    Center->>Center: Clear local secret cache
-    Note right of Center: Next Heartbeat or Get Asset fetches the new value from AWS
-```
+![Workflow Set Asset and Secret Rotation Flow](/static/img/center-aws-secrets-flow-set-asset-rotation.png)
 
 ---
 
