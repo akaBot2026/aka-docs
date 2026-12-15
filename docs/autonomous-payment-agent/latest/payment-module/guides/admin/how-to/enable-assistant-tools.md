@@ -30,11 +30,11 @@ In AI Settings, on the Assistant tab, under Assistant tools, select the tools to
 
 ## Result
 
-- [AI Assistant is enabled for your role](../../../troubleshooting/assistant/tools-enabled.md) — An admin has enabled at least one assistant tool available to your role, so the AI Assistant button appears.
+- [AI Assistant enabled](../../../troubleshooting/assistant/tools-enabled.md) — An admin has enabled at least one assistant tool available to your role, so the AI Assistant button appears.
 
 ## Used in these guides
 
-- [AI Assistant skills](../../assistant/features/skills.md) — Ready-made recipes with steps written in natural language. Users run them using slash commands in the chat panel, and admins manage them.
+- [Assistant skills](../../assistant/features/skills.md) — Ready-made recipes with steps written in natural language. Users run them using slash commands in the chat panel, and admins manage them.
 - [Enable AI Assistant and choose what it can do](../enable-assistant-tools.md) — Admins can enable AI Assistant for users and select the tools it can use (read files, look up information, create drafts, approve, and more).
-- [Add or edit an assistant skill](manage-assistant-skill.md) — In AI Settings, on the Assistant tab, under Skills, click Add skill or the pencil icon to edit; enable, disable, restore, or delete a skill in its row.
-- [AI Assistant is enabled for your role](../../../troubleshooting/assistant/tools-enabled.md) — An admin has enabled at least one assistant tool available to your role, so the AI Assistant button appears.
+- [Edit assistant skills](manage-assistant-skill.md) — In AI Settings, on the Assistant tab, under Skills, click Add skill or the pencil icon to edit; enable, disable, restore, or delete a skill in its row.
+- [AI Assistant enabled](../../../troubleshooting/assistant/tools-enabled.md) — An admin has enabled at least one assistant tool available to your role, so the AI Assistant button appears.

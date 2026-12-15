@@ -1,13 +1,13 @@
 ---
-title: "Create a Request and Fill It Through the Review Step"
+title: "Fill in a request"
 description: "After opening a new request, add expenses in Expense Details, fill in the payment information, and continue to the Review step."
 id: create-draft
-sidebar_label: Create a Request and Fill It Through the Review Step
+sidebar_label: Fill in a request
 sidebar_position: 7
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Create a Request and Fill It Through the Review Step
+# Fill in a request
 
 After opening a new request, add expenses in Expense Details, fill in the payment information, and continue to the Review step.
 
@@ -19,7 +19,7 @@ After opening a new request, add expenses in Expense Details, fill in the paymen
 
 ## Steps
 
-1. At step **2 Expense Details**, click **Add expense** to add a row manually, or click the arrow next to it to choose an option: [Add an expense from an invoice](add-invoice-expense.md), [Import a document bundle as expense rows](import-bundle.md), [Apply allocations to all expenses](apply-expense-defaults.md). You can also attach documents to the entire request using [Attach shared documents to the entire request](add-shared-documents.md).
+1. At step **2 Expense Details**, click **Add expense** to add a row manually, or click the arrow next to it to choose an option: [Add an expense from an invoice](add-invoice-expense.md), [Import a document bundle as expense rows](import-bundle.md), [Apply allocations to all expenses](apply-expense-defaults.md). You can also attach documents to the entire request using [Attach shared docs](add-shared-documents.md).
 
    ![Step 2 Expense Details: (1) Add expense button and the adjacent arrow menu with Add from invoice, Import document bundle, Bulk reconciliation, Apply to all expenses, and Check budget](/static/img/create-draft-expenses-payment-module.webp)
 
@@ -45,11 +45,11 @@ After opening a new request, add expenses in Expense Details, fill in the paymen
 
 ## Result
 
-- [Draft request ready to submit](../../../troubleshooting/requests/draft-ready.md) — At the Review step, the request displays the "Ready to submit" status and has no blocking checks.
+- [Ready to submit](../../../troubleshooting/requests/draft-ready.md) — At the Review step, the request displays the "Ready to submit" status and has no blocking checks.
 
 ## Used in these guides
 
-- [Create a payment request](../create-draft.md) — For users who want to create a new payment request and save it as a draft.
-- [Select invoices and create a payment request](../../invoices/how-to/create-request.md) — Select invoices with the Ready status in Invoice Management, click Create payment request, select a Request type, and click Create payment request; each invoice becomes an expense in the draft.
+- [Creating a request](../create-draft.md) — For users who want to create a new payment request and save it as a draft.
+- [Create from invoices](../../invoices/how-to/create-request.md) — Select invoices with the Ready status in Invoice Management, click Create payment request, select a Request type, and click Create payment request; each invoice becomes an expense in the draft.
 - [Duplicate a request](clone-request.md) — In My Requests, click the copy icon (Duplicate) on a row to create a new draft from an existing request, especially one that was rejected.
-- [Draft request ready to submit](../../../troubleshooting/requests/draft-ready.md) — At the Review step, the request displays the "Ready to submit" status and has no blocking checks.
+- [Ready to submit](../../../troubleshooting/requests/draft-ready.md) — At the Review step, the request displays the "Ready to submit" status and has no blocking checks.

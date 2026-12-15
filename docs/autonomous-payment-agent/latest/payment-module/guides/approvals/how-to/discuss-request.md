@@ -1,19 +1,19 @@
 ---
-title: "Discuss and share a request"
+title: "Discuss or share"
 description: "On the request details page, post in Discussion or click Share to let others view it."
 id: discuss-request
-sidebar_label: Discuss and share a request
+sidebar_label: Discuss or share
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Discuss and share a request
+# Discuss or share
 
 On the request details page, post in Discussion or click Share to let others view it.
 
 ## Before you begin
 
-- **[Who can view a request](../../../reference/tracking/visibility.md)**\
+- **[Request visibility](../../../reference/tracking/visibility.md)**\
   Administrators, operators, the creator, assigned approvers or followers, people in the relevant organizational unit hierarchy, and people the request is shared with can view it; others cannot.
 
 
@@ -26,9 +26,9 @@ On the request details page, post in Discussion or click Share to let others vie
 
 ## Troubleshooting
 
-- Draft requests cannot be shared ("Only submitted requests can be shared"). For details about who can view a request, see [Who can view a request](../../../reference/tracking/visibility.md).
+- Draft requests cannot be shared ("Only submitted requests can be shared"). For details about who can view a request, see [Request visibility](../../../reference/tracking/visibility.md).
 
 
 ## Used in these guides
 
-- [Comment on or share a request](../discuss-request.md) — For users who want to discuss a request or let a colleague view it.
+- [Discussion and sharing](../discuss-request.md) — For users who want to discuss a request or let a colleague view it.

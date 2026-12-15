@@ -1,13 +1,13 @@
 ---
-title: "Enable or disable incoming invoice sources"
+title: "Source settings"
 description: "Administrators can choose which sources send invoices to Invoice Management (uploads, email, the e-invoice portal, AkaConnect, or Autonomous Payment Agent) and configure formats, sync frequency, and e-invoice portal checks."
 id: configure
-sidebar_label: Enable or disable incoming invoice sources
+sidebar_label: Source settings
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Enable or disable incoming invoice sources
+# Source settings
 
 Administrators can choose which sources send invoices to Invoice Management (uploads, email, the e-invoice portal, AkaConnect, or Autonomous Payment Agent) and configure formats, sync frequency, and e-invoice portal checks.
 
@@ -52,4 +52,4 @@ Availability requirements: check the plan and permission requirements
 ### [Enable or disable invoice sources and save settings](how-to/configure.md)
 
 - Which settings apply organization-wide and which are per-unit: [Invoice source settings: organization-wide or per-unit](../../reference/invoice-sources/unit-scope.md).
-- Enabling a source is not enough to receive invoices through email, the e-invoice portal, AkaConnect, or Autonomous Payment Agent: you must also configure a mailbox or account. See [Add a mailbox for receiving invoices via IMAP](how-to/connect-mailbox.md), [Download invoices on a schedule from the General Department of Taxation e-invoice portal](how-to/connect-tax-portal.md), [Connect a Gmail/Outlook mailbox via AkaConnect](how-to/connect-akaconnect.md), and [Connect an Autonomous Payment Agent account using an API key](how-to/connect-akapay.md).
+- Enabling a source is not enough to receive invoices through email, the e-invoice portal, AkaConnect, or Autonomous Payment Agent: you must also configure a mailbox or account. See [Add a mailbox for receiving invoices via IMAP](how-to/connect-mailbox.md), [Download invoices on a schedule from the General Department of Taxation e-invoice portal](how-to/connect-tax-portal.md), [Connect AkaConnect](how-to/connect-akaconnect.md), and [Connect APA account](how-to/connect-akapay.md).

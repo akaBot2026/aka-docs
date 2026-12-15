@@ -1,13 +1,13 @@
 ---
-title: "Handle rejected, interrupted, or manually entered invoices"
+title: "Invoice checks"
 description: "Learn why an invoice is not Ready and how to handle it: retry, enter invoice details manually, or override the check result."
 id: review-check
-sidebar_label: Handle rejected, interrupted, or manually entered invoices
+sidebar_label: Invoice checks
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Handle rejected, interrupted, or manually entered invoices
+# Invoice checks
 
 Learn why an invoice is not Ready and how to handle it: retry, enter invoice details manually, or override the check result.
 
@@ -24,7 +24,7 @@ Each invoice goes through three checks: Is an invoice, Read invoice, and Tax por
 ## How to
 
 - [Review check results and handle invoices that are stuck](how-to/review-check.md) — Open the invoice to see which check stopped; click Retry when it is Interrupted, or enter the invoice details manually and click Save when Manual input required.
-- [Override invoice check results](how-to/overrule-check.md) — On a Rejected or Interrupted invoice, click Override, enter a reason (optional), and confirm; the invoice proceeds, and the user who overrode it and the reason are recorded.
+- [Override a check](how-to/overrule-check.md) — On a Rejected or Interrupted invoice, click Override, enter a reason (optional), and confirm; the invoice proceeds, and the user who overrode it and the reason are recorded.
 
 ## Before you start
 
@@ -41,7 +41,7 @@ Each invoice goes through three checks: Is an invoice, Read invoice, and Tax por
    2. Click the row to open the invoice. The check panel shows why processing stopped: "Not an invoice," "Invalid on the tax portal," or "Stopped at file classification / invoice reading / tax portal lookup," along with the **Tax portal lookup result**.
    3. For **Interrupted** status: click **Retry** to rerun the check that stopped.
    4. For **Manual input required** status (or Ready when the extracted data is incorrect): edit the fields in the **Invoice information** card, click **Add row** to add an item if needed, then click **Save**. If **Validate on e-Invoice Portal** is enabled for the source (and the invoice has not already been verified by the source), the invoice changes to **Looking up** while it is checked again; otherwise, it changes to **Ready** immediately.
-   5. For **Rejected** status, or if you believe the invoice is still valid: override it as described in [Override invoice check results](how-to/overrule-check.md).
+   5. For **Rejected** status, or if you believe the invoice is still valid: override it as described in [Override a check](how-to/overrule-check.md).
 
 ## Troubleshooting
 
@@ -53,4 +53,4 @@ Each invoice goes through three checks: Is an invoice, Read invoice, and Tax por
 
 ## Alternative
 
-- [Override invoice check results](how-to/overrule-check.md)
+- [Override a check](how-to/overrule-check.md)

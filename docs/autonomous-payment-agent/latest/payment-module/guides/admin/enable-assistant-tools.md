@@ -1,13 +1,13 @@
 ---
-title: "Enable the AI assistant and choose what it can do"
+title: "AI assistant access"
 description: "Administrators can enable the AI assistant for users and choose which tools (read files, look up information, draft, approve, and more) it can use."
 id: enable-assistant-tools
-sidebar_label: Enable the AI assistant and choose what it can do
+sidebar_label: AI assistant access
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Enable the AI assistant and choose what it can do
+# AI assistant access
 
 Administrators can enable the AI assistant for users and choose which tools (read files, look up information, draft, approve, and more) it can use.
 
@@ -27,11 +27,11 @@ By default, the assistant has no tools and is hidden from everyone. Enabled tool
 
 ## See also
 
-- [Manage AI assistant skills](manage-assistant-skill.md) — Administrators can add, edit, disable, or restore a skill (a / command) so the assistant follows the company's processes.
+- [Skill management](manage-assistant-skill.md) — Administrators can add, edit, disable, or restore a skill (a / command) so the assistant follows the company's processes.
 
 ## Used in these guides
 
-- [Manage AI assistant skills](manage-assistant-skill.md) — Administrators can add, edit, disable, or restore a skill (a / command) so the assistant follows the company's processes.
+- [Skill management](manage-assistant-skill.md) — Administrators can add, edit, disable, or restore a skill (a / command) so the assistant follows the company's processes.
 
 ## Steps
 

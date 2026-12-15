@@ -1,13 +1,13 @@
 ---
-title: "Reject a request"
+title: "Rejecting requests"
 description: "The approver disagrees with and permanently rejects an assigned request."
 id: reject-request
-sidebar_label: Reject a request
+sidebar_label: Rejecting requests
 sidebar_position: 7
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Reject a request
+# Rejecting requests
 
 The approver disagrees with and permanently rejects an assigned request.
 
@@ -26,7 +26,7 @@ The approver decides not to approve the request.
 
 ## Before you begin
 
-- **[Rules for approving, rejecting, returning, and delegating](../../reference/approvals/action-rules.md)**\
+- **[Approval action rules](../../reference/approvals/action-rules.md)**\
   Returning a request requires a reason; delegating requires selecting another recipient; rejecting does not require a reason; approval may require a signature.
 
 ## Steps
@@ -42,4 +42,4 @@ The approver decides not to approve the request.
 
 ### [Reject a request](how-to/reject-request.md)
 
-- A rejected request cannot be edited or resubmitted; the creator must create a new one using [Clone a request](../requests/how-to/clone-request.md). See [Rules for approving, rejecting, returning, and delegating](../../reference/approvals/action-rules.md).
+- A rejected request cannot be edited or resubmitted; the creator must create a new one using [Clone a request](../requests/how-to/clone-request.md). See [Approval action rules](../../reference/approvals/action-rules.md).

@@ -1,13 +1,13 @@
 ---
-title: "User Roles and Permissions"
+title: "Roles and permissions"
 description: "Autonomous Payment Agent - Payment module has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do."
 id: roles
-sidebar_label: User Roles and Permissions
+sidebar_label: Roles and permissions
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# User Roles and Permissions
+# Roles and permissions
 
 Autonomous Payment Agent - Payment module has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do.
 
@@ -78,7 +78,7 @@ Who can approve a step does not depend on their role: the person assigned to tha
 
 Notes:
 
-1. See [Who Can View a Request](../tracking/visibility.md): the creator, anyone assigned to approve or track it, people in the relevant department tree, and anyone it has been shared with.
+1. See [Request visibility](../tracking/visibility.md): the creator, anyone assigned to approve or track it, people in the relevant department tree, and anyone it has been shared with.
 2. An administrator enables each tool and selects the roles allowed to use it under **AI Settings → Assistant**. By default, the reconciliation tool is available only to Operations and Admins. The assistant can only do what the user can do in the interface.
 3. See [Who Can View and Work with Incoming Invoices](../invoices/access.md). Users who do not belong to a department can only see invoices they uploaded.
 

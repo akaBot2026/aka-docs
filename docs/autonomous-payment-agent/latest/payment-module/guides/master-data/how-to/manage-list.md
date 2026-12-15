@@ -1,13 +1,13 @@
 ---
-title: "Add or edit a catalog record"
+title: "Edit a record"
 description: "Open the catalog (Settings → Shared Master Data, or Budget Management → Budget Items / Projects), click Add or Edit record on the row, then Save."
 id: manage-list
-sidebar_label: Add or edit a catalog record
+sidebar_label: Edit a record
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Add or edit a catalog record
+# Edit a record
 
 Open the catalog (Settings → Shared Master Data, or Budget Management → Budget Items / Projects), click Add or Edit record on the row, then Save.
 
@@ -35,5 +35,5 @@ Open the catalog (Settings → Shared Master Data, or Budget Management → Budg
 
 ## Used in these guides
 
-- [Update shared master data](../manage-list.md) — Administrators who want to add or edit catalog records: suppliers, banks, expense types, budget items, and projects.
-- [Allocate a budget for a period](../../budget/how-to/allocate.md) — In Budget Management → Budget Allocation, select the year, month, unit (and project), click Allocate, then enter amounts by budget item and unit.
+- [Master data records](../manage-list.md) — Administrators who want to add or edit catalog records: suppliers, banks, expense types, budget items, and projects.
+- [Allocate a budget](../../budget/how-to/allocate.md) — In Budget Management → Budget Allocation, select the year, month, unit (and project), click Allocate, then enter amounts by budget item and unit.

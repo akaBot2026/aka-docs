@@ -1,13 +1,13 @@
 ---
-title: "Record as Paid"
+title: "Mark as paid"
 description: "An operator or admin opens an approved request and clicks Mark Paid; this action cannot be undone."
 id: mark-paid
-sidebar_label: Record as Paid
+sidebar_label: Mark as paid
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Record as Paid
+# Mark as paid
 
 An operator or admin opens an approved request and clicks Mark Paid; this action cannot be undone.
 
@@ -25,4 +25,4 @@ An operator or admin opens an approved request and clicks Mark Paid; this action
 
 ## Used in these guides
 
-- [Mark a request as paid](../mark-paid.md) — Accounting wants to mark an approved request as paid.
+- [Marking as paid](../mark-paid.md) — Accounting wants to mark an approved request as paid.

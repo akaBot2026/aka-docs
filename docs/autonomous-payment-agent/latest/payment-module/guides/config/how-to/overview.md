@@ -11,6 +11,6 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the how-to section.
 
-- [Create and edit shared reconciliation rules](manage-reconciliation-rule.md)
+- [Edit shared rules](manage-reconciliation-rule.md)
 - [Configure and publish request types](publish-request-type.md)
-- [Restore a request type version](restore-request-type.md)
+- [Restore a version](restore-request-type.md)

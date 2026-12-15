@@ -1,13 +1,13 @@
 ---
-title: "Submit a payment request for approval"
+title: "Submitting requests"
 description: "The creator has finished filling out the request and wants to submit it for approval."
 id: submit
-sidebar_label: Submit a payment request for approval
+sidebar_label: Submitting requests
 sidebar_position: 11
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Submit a payment request for approval
+# Submitting requests
 
 The creator has finished filling out the request and wants to submit it for approval.
 
@@ -23,7 +23,7 @@ Move the request from draft into the approval workflow.
 
 ## Used in these guides
 
-- [Autonomous Payment Agent - Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
+- [Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
 
 ## Before you start
 
@@ -47,7 +47,7 @@ Move the request from draft into the approval workflow.
       ![Step 1, Overview, of the draft: (2) the Request purpose field; Requester, Approving unit, Budget period, and Payee are pre-filled; (3) the Continue button](/static/img/start-draft-overview-payment-module.webp)
    3. Click **Continue** (3) to go to **2 Expense details**.
 3. [Create a request and fill it out through the Review step](how-to/create-draft.md) — only if [Draft request is ready to submit](../../troubleshooting/requests/draft-ready.md) has not been met
-   1. In **2 Expense details**, click **Add expense** to add a line manually, or click the arrow beside it to [Add an expense from an invoice](how-to/add-invoice-expense.md), [Import a document bundle as expense lines](how-to/import-bundle.md), or [Apply allocations to all expenses](how-to/apply-expense-defaults.md). You can attach documents to the entire request using [Attach shared documents to the entire request](how-to/add-shared-documents.md).
+   1. In **2 Expense details**, click **Add expense** to add a line manually, or click the arrow beside it to [Add an expense from an invoice](how-to/add-invoice-expense.md), [Import a bundle](how-to/import-bundle.md), or [Apply allocations to all expenses](how-to/apply-expense-defaults.md). You can attach documents to the entire request using [Attach shared docs](how-to/add-shared-documents.md).
       ![Step 2, Expense details: (1) the Add expense button and the arrow menu beside it with Add from invoice, Import document bundle, Bulk reconcile, Apply to all expenses, and Check budget](/static/img/create-draft-expenses-payment-module.webp)
    2. For a manually added line, enter the **Expense description** and **Total amount**; expand the line to check **Allocation**: **Budget item** (pre-filled with the first line's item or the first active item), **Cost center** (pre-filled based on the Approving unit), **Project** (only if the budget is managed by project), and Employee. Attach an invoice using **Attach invoice**.
    3. Click **Continue**. The draft is saved automatically as you make changes (the label "Saving..." changes to "Saved" next to the request type name).

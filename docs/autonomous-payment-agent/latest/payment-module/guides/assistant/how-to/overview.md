@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the how-to section.
 
-- [Create a request with the AI assistant](create-draft.md)
+- [Create with assistant](create-draft.md)

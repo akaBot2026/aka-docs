@@ -39,6 +39,6 @@ At the Review step, click Submit request. The system opens the first approval st
 
 ## Used in these guides
 
-- [Submit a payment request for approval](../submit.md) — The requester has completed the form and wants to submit the request for approval.
-- [Select invoices and create a payment request](../../invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create Payment Request, choose a Request Type, and click Create Payment Request. Each invoice becomes an expense in the draft.
+- [Submitting requests](../submit.md) — The requester has completed the form and wants to submit the request for approval.
+- [Create from invoices](../../invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create Payment Request, choose a Request Type, and click Create Payment Request. Each invoice becomes an expense in the draft.
 - [Create a request and complete it through the Review step](create-draft.md) — After opening a new request, add expenses in the Expense Breakdown, enter payment details, and proceed to the Review step.

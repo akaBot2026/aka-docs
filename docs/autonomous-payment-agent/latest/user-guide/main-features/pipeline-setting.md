@@ -1,13 +1,13 @@
 ---
 id: pipeline-setting
-title: Pipeline Setting
-sidebar_label: Pipeline Setting
+title: Pipelines
+sidebar_label: Pipelines
 sidebar_position: 1
 description: Configure dynamic and flexible AP matching rules with Autonomous Payment Agent pipelines, from workflow creation to outbound delivery.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Pipeline Setting
+# Pipelines
 
 This guide shows you how to build a matching pipeline in Autonomous Payment Agent. A pipeline lets you configure mapping and matching rules that are dynamic and flexible. Autonomous Payment Agent already includes several common pipelines with basic default settings, so you can start quickly or customize an existing one to fit your business.
 

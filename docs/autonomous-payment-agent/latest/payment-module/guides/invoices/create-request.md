@@ -1,13 +1,13 @@
 ---
-title: "Create a Payment Request from Existing Invoices in Invoice Management"
+title: "Requests from invoices"
 description: "Users want to select multiple invoices already processed in Invoice Management and create a payment request, with each invoice as an expense item."
 id: create-request
-sidebar_label: Create a Payment Request from Existing Invoices in Invoice Management
+sidebar_label: Requests from invoices
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Create a Payment Request from Existing Invoices in Invoice Management
+# Requests from invoices
 
 Users want to select multiple invoices already processed in Invoice Management and create a payment request, with each invoice as an expense item.
 
@@ -17,21 +17,21 @@ Users want to select multiple invoices already processed in Invoice Management a
 - Users want to group multiple invoices from a vendor into one payment request.
 
 
-The request is created as a draft with expense items prefilled from the invoices. Users can review it, complete it, and submit it as described in [Create a payment request](../requests/create-draft.md).
+The request is created as a draft with expense items prefilled from the invoices. Users can review it, complete it, and submit it as described in [Creating a request](../requests/create-draft.md).
 
 
 ## Ways to do this
 
-- [Select invoices and create a payment request](how-to/create-request.md) — Select Ready invoices in Invoice Management, click Create Payment Request, choose a Request Type, and click Create Payment Request. Each invoice becomes an expense item in the draft.
+- [Create from invoices](how-to/create-request.md) — Select Ready invoices in Invoice Management, click Create Payment Request, choose a Request Type, and click Create Payment Request. Each invoice becomes an expense item in the draft.
 
 ## See also
 
-- [Create a payment request](../requests/create-draft.md) — Users want to create a new payment request and save it as a draft.
+- [Creating a request](../requests/create-draft.md) — Users want to create a new payment request and save it as a draft.
 
 ## Used in these guides
 
-- [Create a payment request](../requests/create-draft.md) — Users want to create a new payment request and save it as a draft.
-- [Autonomous Payment Agent - Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
+- [Creating a request](../requests/create-draft.md) — Users want to create a new payment request and save it as a draft.
+- [Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
 
 ## Before you begin
 
@@ -42,7 +42,7 @@ The request is created as a draft with expense items prefilled from the invoices
 
 ## Steps
 
-[Select invoices and create a payment request](how-to/create-request.md)
+[Create from invoices](how-to/create-request.md)
 
 1. Check that the [invoice status is Ready](../../troubleshooting/invoices/invoice-ready.md).
    In Invoice Management, the invoice's Status column displays "Ready" and its row checkbox is enabled.
@@ -54,8 +54,8 @@ The request is created as a draft with expense items prefilled from the invoices
    2. Click the row to open the invoice. The checks panel shows why processing stopped: "Not an invoice," "Invalid on the tax portal," or "Stopped at file classification / invoice reading / tax portal lookup," along with the **Tax portal lookup result**.
    3. For the **Interrupted** status, click **Retry** to rerun the step that stopped.
    4. For the **Manual entry required** status (or Ready status with incorrect extracted data), edit the fields in the **Invoice information** card, click **Add line** to add goods if needed, then click **Save**. If **Check on e-Invoice Portal** is enabled for the source (and the invoice hasn't already been verified by the source), the invoice changes to **Looking up** while the lookup runs again. Otherwise, it changes directly to **Ready**.
-   5. For the **Rejected** status, or if you believe the invoice is still usable, override the result as described in [Override invoice check results](how-to/overrule-check.md).
-3. [Select invoices and create a payment request](how-to/create-request.md)
+   5. For the **Rejected** status, or if you believe the invoice is still usable, override the result as described in [Override a check](how-to/overrule-check.md).
+3. [Create from invoices](how-to/create-request.md)
    1. Open **Invoice Management** and select the **Not in a payment request** tab.
    2. Select the row checkboxes (2) for the **Ready** invoices to pay (up to 50), or select the checkbox in the header to select all invoices on the page. The action bar displays "N selected."
       ![Not in a payment request tab: (2) checkboxes for two Ready invoices, action bar showing 2 selected with Clear selection, (3) Create Payment Request button](/static/img/create-request-select.webp)
@@ -73,7 +73,7 @@ The request is created as a draft with expense items prefilled from the invoices
 - Saving doesn't continue and required fields are highlighted in red: when an invoice needs a lookup on the e-invoice portal, the Seller Tax ID, Invoice template number, Invoice symbol, Invoice number, and Total payment amount fields must all be filled in (field names follow the Invoice document type catalog).
 - You can't edit an invoice that has already been added to a request. See [Requirements for creating a payment request from invoices](../../reference/invoices/create-request-rules.md).
 
-### [Select invoices and create a payment request](how-to/create-request.md)
+### [Create from invoices](how-to/create-request.md)
 
 - The checkbox or Create Payment Request button is disabled, or you see "Some invoices haven't finished processing" / "The invoice is already in payment request …": see [Requirements for creating a payment request from invoices](../../reference/invoices/create-request-rules.md).
 - If you close the page before finishing, the draft has already been created. Reopen it under **Payment Requests** → **My Requests**.

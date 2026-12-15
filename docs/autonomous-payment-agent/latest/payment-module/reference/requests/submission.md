@@ -29,8 +29,8 @@ Only the creator can submit, either from a draft or a returned request.
 
 ## Used in these guides
 
-- [Budget overrun rules](../budget/overrun.md) — Set Budget Check for each request type to Off, Warning, or Block; the default is Warning, and the Payment type is currently set to Warning.
+- [Overrun rules](../budget/overrun.md) — Set Budget Check for each request type to Off, Warning, or Block; the default is Warning, and the Payment type is currently set to Warning.
 - [Requirements for continuing through the request creation process](draft-validation.md) — Each step in the creation process has required fields; if any are incomplete, clicking Continue displays "Please fix the highlighted fields."
 - [Reconcile an expense's supporting documents](../../guides/reconciliation/how-to/check-expense.md) — For request types with reconciliation enabled, click Reconcile on an expense line (or Bulk reconcile), then review the result; the system also reconciles automatically at certain times.
-- [Edit and resubmit a returned request](../../guides/requests/how-to/resubmit-returned.md) — Open the returned request, click Edit and resubmit, make changes based on the reason, then click Submit request; only the returned step is reopened.
+- [Resubmit a request](../../guides/requests/how-to/resubmit-returned.md) — Open the returned request, click Edit and resubmit, make changes based on the reason, then click Submit request; only the returned step is reopened.
 - [Submit a request](../../guides/requests/how-to/submit.md) — In the Review step, click Submit request; the system opens the first approval step and locks the request.

@@ -1,13 +1,13 @@
 ---
-title: "Open the Monthly Budget Plan Report"
+title: "Open Monthly Budget Plan"
 description: "In the sidebar, open Reports → Monthly Budget Plan, select a year, and view the amounts allocated for each month by organizational unit or budget item."
 id: review-plan-monthly
-sidebar_label: Open the Monthly Budget Plan Report
+sidebar_label: Open Monthly Budget Plan
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Open the Monthly Budget Plan Report
+# Open Monthly Budget Plan
 
 In the sidebar, open Reports → Monthly Budget Plan, select a year, and view the amounts allocated for each month by organizational unit or budget item.
 
@@ -25,7 +25,7 @@ In the sidebar, open Reports → Monthly Budget Plan, select a year, and view th
 
 ## Troubleshooting
 
-- "No data for this period.": No allocations for the selected year match the filters. Select a different year or clear the filters, or allocate a budget in [Allocate a budget for a period](../../budget/how-to/allocate.md).
+- "No data for this period.": No allocations for the selected year match the filters. Select a different year or clear the filters, or allocate a budget in [Allocate a budget](../../budget/how-to/allocate.md).
 
 
 ## Used in these guides

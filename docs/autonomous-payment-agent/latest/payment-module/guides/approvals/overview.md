@@ -12,10 +12,10 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 View the approvals section.
 
 - [Edit the budget allocation for a request under review](adjust-allocation.md)
-- [Approve a request assigned to me](approve-task.md)
+- [Approving requests](approve-task.md)
 - [Automate replies to tasks assigned to me](automate-reply.md)
 - [Delegate an approval task](delegate-task.md)
 - [Discuss or share a request](discuss-request.md)
-- [Reject a request](reject-request.md)
-- [Return a request for more information](return-request.md)
+- [Rejecting requests](reject-request.md)
+- [Returning requests](return-request.md)
 - [How-to guides](how-to/overview.md)

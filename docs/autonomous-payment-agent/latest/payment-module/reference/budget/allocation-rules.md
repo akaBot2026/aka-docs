@@ -1,13 +1,13 @@
 ---
-title: "Budget Allocation Import Rules"
+title: "Allocation import rules"
 description: "Amounts must be non-negative; each combination can appear only once per batch; a batch can contain up to 5,000 rows; notes can contain up to 1,024 characters."
 id: allocation-rules
-sidebar_label: Budget Allocation Import Rules
+sidebar_label: Allocation import rules
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Budget Allocation Import Rules
+# Allocation import rules
 
 Amounts must be non-negative; each combination can appear only once per batch; a batch can contain up to 5,000 rows; notes can contain up to 1,024 characters.
 
@@ -19,5 +19,5 @@ Amounts must be non-negative. When allocation by project is enabled, each row mu
 
 ## Used in these guides
 
-- [Allocate a budget for a period](../../guides/budget/how-to/allocate.md) — Go to Budget Management → Budget Allocation, select the year, month, unit (and project), then click Allocate to enter amounts by item and unit.
-- [Import budget allocations from Excel](../../guides/budget/how-to/import-allocations.md) — In Budget Allocation, download the template, fill it in, click Import from Excel, review the preview, then click Apply.
+- [Allocate a budget](../../guides/budget/how-to/allocate.md) — Go to Budget Management → Budget Allocation, select the year, month, unit (and project), then click Allocate to enter amounts by item and unit.
+- [Import from Excel](../../guides/budget/how-to/import-allocations.md) — In Budget Allocation, download the template, fill it in, click Import from Excel, review the preview, then click Apply.

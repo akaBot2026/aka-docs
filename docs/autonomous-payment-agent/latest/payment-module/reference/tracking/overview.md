@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the tracking section.
 
-- [Who can view a request](visibility.md)
+- [Request visibility](visibility.md)

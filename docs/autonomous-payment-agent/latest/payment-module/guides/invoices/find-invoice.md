@@ -1,13 +1,13 @@
 ---
-title: "Find and view an incoming invoice"
+title: "Finding invoices"
 description: "Users want to find an invoice that has been received (by upload, email, e-invoice portal, AkaConnect, or Autonomous Payment Agent) and view the original file, extracted information, and source."
 id: find-invoice
-sidebar_label: Find and view an incoming invoice
+sidebar_label: Finding invoices
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Find and view an incoming invoice
+# Finding invoices
 
 Users want to find an invoice that has been received (by upload, email, e-invoice portal, AkaConnect, or Autonomous Payment Agent) and view the original file, extracted information, and source.
 
@@ -24,7 +24,7 @@ The Invoice Management page lists all incoming invoices you have permission to v
 
 ## How to
 
-- [Filter the list and open an invoice](how-to/find-invoice.md) — In Invoice Management, select a tab, search by invoice number/supplier/tax code, filter by date, status, source, and amount (and by unit if you're an administrator), then open an invoice.
+- [Find an invoice](how-to/find-invoice.md) — In Invoice Management, select a tab, search by invoice number/supplier/tax code, filter by date, status, source, and amount (and by unit if you're an administrator), then open an invoice.
 
 ## Before you start
 
@@ -33,9 +33,9 @@ The Invoice Management page lists all incoming invoices you have permission to v
 
 ## Steps
 
-[Filter the list and open an invoice](how-to/find-invoice.md)
+[Find an invoice](how-to/find-invoice.md)
 
-1. [Filter the list and open an invoice](how-to/find-invoice.md)
+1. [Find an invoice](how-to/find-invoice.md)
    1. Open **Invoice Management** from the sidebar. The top of the page displays a card for each enabled source, with its most recent sync time. If no sources are enabled, no cards are displayed.
    2. Select the **No PR Created**, **PR Created**, or **All** tab. Administrators and operators can select a unit from the unit selector in the upper-right corner (clear the selection to view all units).
    3. Enter a search term in the search box (invoice number, supplier, tax code), filter by **Supplier** (the "Name or Tax Code" field) and **Invoice Date**. Click **Add filter** to filter by **Status**, **Source**, and **Amount** (From–To, or < 10 million, 10–30 million, > 30 million), then click **Apply** (**Clear** to remove the filters).
@@ -44,6 +44,6 @@ The Invoice Management page lists all incoming invoices you have permission to v
 
 ## Troubleshooting
 
-### [Filter the list and open an invoice](how-to/find-invoice.md)
+### [Find an invoice](how-to/find-invoice.md)
 
 - "Invoice not found": The invoice doesn't exist or belongs to a unit you can't view. See [Who can view and manage incoming invoices](../../reference/invoices/access.md).

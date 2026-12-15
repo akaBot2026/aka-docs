@@ -1,13 +1,13 @@
 ---
-title: "Open the Monthly Payment Report"
+title: "Open Monthly Payments"
 description: "Open Reports → Monthly Payments in the sidebar, select a year, and view approved totals by month."
 id: review-payments
-sidebar_label: Open the Monthly Payment Report
+sidebar_label: Open Monthly Payments
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Open the Monthly Payment Report
+# Open Monthly Payments
 
 Open Reports → Monthly Payments in the sidebar, select a year, and view approved totals by month.
 
@@ -25,4 +25,4 @@ Open Reports → Monthly Payments in the sidebar, select a year, and view approv
 
 ## Used in these guides
 
-- [View monthly payments](../review-payments.md) — For users who want to view a monthly summary of payments.
+- [Monthly payments](../review-payments.md) — For users who want to view a monthly summary of payments.

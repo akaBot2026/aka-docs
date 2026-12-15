@@ -1,13 +1,13 @@
 ---
-title: "Create a Request with the AI Assistant"
+title: "Create with assistant"
 description: "Open the AI Assistant, select the /hoa-don, /ban-ke, or /nhap-tay skill, drop in invoices or a statement, answer the form, and click Agree on the confirmation card."
 id: create-draft
-sidebar_label: Create a Request with the AI Assistant
+sidebar_label: Create with assistant
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Create a Request with the AI Assistant
+# Create with assistant
 
 Open the AI Assistant, select the /hoa-don, /ban-ke, or /nhap-tay skill, drop in invoices or a statement, answer the form, and click Agree on the confirmation card.
 
@@ -39,8 +39,8 @@ Open the AI Assistant, select the /hoa-don, /ban-ke, or /nhap-tay skill, drop in
 
 ## Features used
 
-- [AI Assistant skills](../features/skills.md) — Predefined recipes with steps written in natural language; users invoke them with slash commands in the chat panel, and administrators manage them.
+- [Assistant skills](../features/skills.md) — Predefined recipes with steps written in natural language; users invoke them with slash commands in the chat panel, and administrators manage them.
 
 ## Used in these guides
 
-- [Ask the AI Assistant to create a request](../create-draft.md) — For users who want the assistant to read invoices or a statement (or ask questions to fill in information when there are no files) and prepare a request draft.
+- [Requests via assistant](../create-draft.md) — For users who want the assistant to read invoices or a statement (or ask questions to fill in information when there are no files) and prepare a request draft.

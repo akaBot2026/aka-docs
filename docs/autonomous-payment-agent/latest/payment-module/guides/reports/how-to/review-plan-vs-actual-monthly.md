@@ -1,13 +1,13 @@
 ---
-title: "Open the Monthly Budget Plan and Actual Report"
+title: "Open Monthly Plan vs. Actual"
 description: "In the sidebar, open Reports → Monthly Budget Plan and Actual, select a year, and compare Plan with Spent for each month."
 id: review-plan-vs-actual-monthly
-sidebar_label: Open the Monthly Budget Plan and Actual Report
+sidebar_label: Open Monthly Plan vs. Actual
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Open the Monthly Budget Plan and Actual Report
+# Open Monthly Plan vs. Actual
 
 In the sidebar, open Reports → Monthly Budget Plan and Actual, select a year, and compare Plan with Spent for each month.
 

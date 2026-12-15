@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the extraction section.
 
-- [Document upload limits](file-limits.md)
+- [Upload limits](file-limits.md)

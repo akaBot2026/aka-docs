@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the invoices section.
 
-- [Invoices in Ready status](invoice-ready.md)
+- [Invoice ready](invoice-ready.md)

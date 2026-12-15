@@ -11,6 +11,6 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the tracking section.
 
-- [Find a request](find-request.md)
+- [Request tracking](find-request.md)
 - [Track someone else's request](watch-request.md)
 - [How-to](how-to/overview.md)

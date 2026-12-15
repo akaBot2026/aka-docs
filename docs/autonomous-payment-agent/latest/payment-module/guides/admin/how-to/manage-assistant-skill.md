@@ -1,13 +1,13 @@
 ---
-title: "Add or edit an assistant skill"
+title: "Edit assistant skills"
 description: "In AI Settings, open the Assistant tab and the Skills section, then click Add skill or the pencil icon to edit a skill. You can enable, disable, restore, or delete skills from their rows."
 id: manage-assistant-skill
-sidebar_label: Add or edit an assistant skill
+sidebar_label: Edit assistant skills
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Add or edit an assistant skill
+# Edit assistant skills
 
 In AI Settings, open the Assistant tab and the Skills section, then click Add skill or the pencil icon to edit a skill. You can enable, disable, restore, or delete skills from their rows.
 
@@ -27,8 +27,8 @@ In AI Settings, open the Assistant tab and the Skills section, then click Add sk
 
 ## Features used
 
-- [AI assistant skills](../../assistant/features/skills.md) — Ready-made recipes with steps written in natural language. Users run them by entering a command beginning with / in the chat box, and administrators manage them.
+- [Assistant skills](../../assistant/features/skills.md) — Ready-made recipes with steps written in natural language. Users run them by entering a command beginning with / in the chat box, and administrators manage them.
 
 ## Used in these guides
 
-- [Manage AI assistant skills](../manage-assistant-skill.md) — For administrators who want to add, edit, disable, or restore a skill (a / command) so the assistant can follow a company process.
+- [Skill management](../manage-assistant-skill.md) — For administrators who want to add, edit, disable, or restore a skill (a / command) so the assistant can follow a company process.

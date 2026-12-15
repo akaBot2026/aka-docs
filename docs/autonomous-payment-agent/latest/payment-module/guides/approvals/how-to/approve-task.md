@@ -1,19 +1,19 @@
 ---
-title: "Approve an Assigned Task"
+title: "Approve a task"
 description: "Open Tasks to Process and click Approve on the row, or open the request and click Approve on the Your Tasks card. For steps that require a signature, sign with your signing password."
 id: approve-task
-sidebar_label: Approve an Assigned Task
+sidebar_label: Approve a task
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Approve an Assigned Task
+# Approve a task
 
 Open Tasks to Process and click Approve on the row, or open the request and click Approve on the Your Tasks card. For steps that require a signature, sign with your signing password.
 
 ## Before you start
 
-- **[Rules for approving, rejecting, returning, and delegating](../../../reference/approvals/action-rules.md)**\
+- **[Approval action rules](../../../reference/approvals/action-rules.md)**\
   Returning a request requires a reason; delegating requires selecting a different recipient; rejecting does not require a reason; approval may require a signature.
 
 
@@ -33,8 +33,8 @@ Open Tasks to Process and click Approve on the row, or open the request and clic
 
 ## Troubleshooting
 
-- If a reason is required, delegation is needed, or signing is locked, see [Rules for approving, rejecting, returning, and delegating](../../../reference/approvals/action-rules.md).
-- To return or reject the request, or delegate the task instead of approving it, see [Return a request to its creator](return-request.md), [Reject a request](reject-request.md), and [Delegate a task to someone else](delegate-task.md).
+- If a reason is required, delegation is needed, or signing is locked, see [Approval action rules](../../../reference/approvals/action-rules.md).
+- To return or reject the request, or delegate the task instead of approving it, see [Return a request](return-request.md), [Reject a request](reject-request.md), and [Delegate a task](delegate-task.md).
 
 
 ## Optional setup
@@ -43,6 +43,6 @@ Open Tasks to Process and click Approve on the row, or open the request and clic
 
 ## Used in these guides
 
-- [Rules for approving, rejecting, returning, and delegating](../../../reference/approvals/action-rules.md) — Returning a request requires a reason; delegating requires selecting a different recipient; rejecting does not require a reason; approval may require a signature.
+- [Approval action rules](../../../reference/approvals/action-rules.md) — Returning a request requires a reason; delegating requires selecting a different recipient; rejecting does not require a reason; approval may require a signature.
 - [Approve a task assigned to me](../approve-task.md) — Approvers handle a task waiting for them in Tasks to Process.
 - [Adjust the budget allocation when approving](adjust-allocation.md) — In a request awaiting your approval, open an expense line in the Expense Report, click Edit Allocation, change the line item, department, or project, then click Save.

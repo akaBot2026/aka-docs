@@ -1,13 +1,13 @@
 ---
-title: "Conditions for Creating a Payment Request from Invoices"
+title: "Request creation rules"
 description: "Only Ready invoices can be selected, with a maximum of 50 invoices per request. Only request types that support invoices can be used."
 id: create-request-rules
-sidebar_label: Conditions for Creating a Payment Request from Invoices
+sidebar_label: Request creation rules
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Conditions for Creating a Payment Request from Invoices
+# Request creation rules
 
 Only Ready invoices can be selected, with a maximum of 50 invoices per request. Only request types that support invoices can be used.
 
@@ -23,5 +23,5 @@ Only Ready invoices can be selected, with a maximum of 50 invoices per request. 
 
 ## Used in these guides
 
-- [Select invoices and create a payment request](../../guides/invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create payment request, select a request type, and click Create payment request. Each invoice becomes an expense item in the draft.
+- [Create from invoices](../../guides/invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create payment request, select a request type, and click Create payment request. Each invoice becomes an expense item in the draft.
 - [Review check results and handle invoices that are stopped](../../guides/invoices/how-to/review-check.md) — Open an invoice to see which check stopped. Click Retry if processing was interrupted, or manually enter the invoice details and click Save if manual entry is required.

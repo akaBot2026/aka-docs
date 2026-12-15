@@ -1,13 +1,13 @@
 ---
-title: "Re-create a rejected request"
+title: "Cloning requests"
 description: "The requester has a rejected request that they cannot edit and wants to recreate it using the original content."
 id: clone-request
-sidebar_label: Re-create a rejected request
+sidebar_label: Cloning requests
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Re-create a rejected request
+# Cloning requests
 
 The requester has a rejected request that they cannot edit and wants to recreate it using the original content.
 

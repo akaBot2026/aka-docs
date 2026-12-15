@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the assistant section.
 
-- [AI assistant is enabled for your role](tools-enabled.md)
+- [AI Assistant enabled](tools-enabled.md)

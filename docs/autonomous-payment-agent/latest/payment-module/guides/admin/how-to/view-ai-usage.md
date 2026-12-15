@@ -1,13 +1,13 @@
 ---
-title: "View AI Token Usage"
+title: "View AI usage"
 description: "In AI Settings, open Usage at the bottom of the Document Processing or Assistant tab, select a date range, and view tokens by day and by user."
 id: view-ai-usage
-sidebar_label: View AI Token Usage
+sidebar_label: View AI usage
 sidebar_position: 12
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# View AI Token Usage
+# View AI usage
 
 In AI Settings, open Usage at the bottom of the Document Processing or Assistant tab, select a date range, and view tokens by day and by user.
 

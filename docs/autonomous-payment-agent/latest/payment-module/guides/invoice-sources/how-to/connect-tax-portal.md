@@ -1,13 +1,13 @@
 ---
-title: "Download Invoices on a Schedule from the General Department of Taxation's e-Invoice Portal"
+title: "Schedule portal downloads"
 description: "Enable Scheduled download from TCT, set the download schedule, scope, invoice type, and invoice template symbol; add the organization's e-Invoice Portal account, test the connection, and then add it."
 id: connect-tax-portal
-sidebar_label: Download Invoices on a Schedule from the General Department of Taxation's e-Invoice Portal
+sidebar_label: Schedule portal downloads
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Download Invoices on a Schedule from the General Department of Taxation's e-Invoice Portal
+# Schedule portal downloads
 
 Enable Scheduled download from TCT, set the download schedule, scope, invoice type, and invoice template symbol; add the organization's e-Invoice Portal account, test the connection, and then add it.
 

@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 View the approvals section.
 
-- [Rules for approving, rejecting, returning, and delegating](action-rules.md)
+- [Approval action rules](action-rules.md)

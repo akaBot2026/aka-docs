@@ -1,13 +1,13 @@
 ---
-title: "Filter the List and Open an Invoice"
+title: "Find an invoice"
 description: "In Invoice Management, select a tab, search by invoice number/vendor/TIN, filter by date, status, source, and amount (and unit if you're an administrator), then open an invoice."
 id: find-invoice
-sidebar_label: Filter the List and Open an Invoice
+sidebar_label: Find an invoice
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Filter the List and Open an Invoice
+# Find an invoice
 
 In Invoice Management, select a tab, search by invoice number/vendor/TIN, filter by date, status, source, and amount (and unit if you're an administrator), then open an invoice.
 
@@ -32,4 +32,4 @@ In Invoice Management, select a tab, search by invoice number/vendor/TIN, filter
 
 ## Used in these guides
 
-- [Find and view an incoming invoice](../find-invoice.md) — For users who want to find a received invoice (uploaded, emailed, or received through the e-invoice portal, AkaConnect, or Autonomous Payment Agent) and view its original file, extracted information, and source.
+- [Finding invoices](../find-invoice.md) — For users who want to find a received invoice (uploaded, emailed, or received through the e-invoice portal, AkaConnect, or Autonomous Payment Agent) and view its original file, extracted information, and source.

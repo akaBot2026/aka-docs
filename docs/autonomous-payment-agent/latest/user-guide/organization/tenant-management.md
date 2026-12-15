@@ -1,13 +1,13 @@
 ---
 id: tenant-management
-title: Tenant Management
-sidebar_label: Tenant Management
+title: Tenant
+sidebar_label: Tenant
 sidebar_position: 5
 description: Beginner-friendly guide to understand and update your Autonomous Payment Agent workspace information.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Tenant Management
+# Tenant
 
 A tenant is your company's Autonomous Payment Agent workspace. It is the shared space where your users, channels, AI setup, conversations, contacts, and tickets belong.
 

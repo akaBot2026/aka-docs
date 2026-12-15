@@ -1,13 +1,13 @@
 ---
 id: subscription-management
-title: Subscription Management
-sidebar_label: Subscription Management
+title: Subscription
+sidebar_label: Subscription
 sidebar_position: 6
 description: View document and storage usage limits, monitor consumption by type and time range, export reports, and set threshold alerts.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Subscription Management
+# Subscription
 
 This guide shows you how to monitor your plan limits, track document and storage consumption, export usage reports, and configure alert thresholds so you know before you reach your limit.
 
@@ -119,7 +119,7 @@ If you want to understand why storage grows quickly, check document statuses in 
 ### I did not receive an alert even though I reached the threshold
 
 - Verify the alert was saved and enabled.
-- Check your notification settings in [Profile Usage](./profile-usage.md).
+- Check your notification settings in [Your profile](./profile-usage.md).
 
 ### The export report is empty or missing data
 

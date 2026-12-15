@@ -1,13 +1,13 @@
 ---
-title: "Automatically handle tasks assigned to me"
+title: "Task automation"
 description: "Approvers want the system to approve, reject, or delegate tasks on their behalf when they match specified conditions."
 id: automate-reply
-sidebar_label: Automatically handle tasks assigned to me
+sidebar_label: Task automation
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Automatically handle tasks assigned to me
+# Task automation
 
 Approvers want the system to approve, reject, or delegate tasks on their behalf when they match specified conditions.
 
@@ -22,13 +22,13 @@ Personal rules run when a step is assigned to you and record the action as your 
 
 ## Ways to do this
 
-- [Create a rule to automatically handle tasks assigned to me](how-to/automate-reply.md) — In Tasks to Handle, click Automate, then Create automation to approve, reject, or delegate tasks based on conditions.
+- [Create an automation](how-to/automate-reply.md) — In Tasks to Handle, click Automate, then Create automation to approve, reject, or delegate tasks based on conditions.
 
 ## Steps
 
-[Create a rule to automatically handle tasks assigned to me](how-to/automate-reply.md)
+[Create an automation](how-to/automate-reply.md)
 
-1. [Create a rule to automatically handle tasks assigned to me](how-to/automate-reply.md)
+1. [Create an automation](how-to/automate-reply.md)
    1. In **Tasks to Handle**, click **Automate** (the **Rules** and **History** tabs).
    2. Click **Create automation**; the form appears on the page with the **Enabled** toggle.
    3. Under **When**, select a request type (the default is "All request types") and click **Add condition** if you want to filter requests (each condition must have a comparison value). If no conditions are specified, the rule runs for all tasks in scope.
@@ -38,6 +38,6 @@ Personal rules run when a step is assigned to you and record the action as your 
 
 ## Troubleshooting
 
-### [Create a rule to automatically handle tasks assigned to me](how-to/automate-reply.md)
+### [Create an automation](how-to/automate-reply.md)
 
 - A rule is skipped when a step requires your direct signature, when the rule does not specify a recipient, or when you created the request (rules do not automatically approve your own requests). An automatic delegation chain stops after a few transfers to prevent two rules from delegating back and forth indefinitely.

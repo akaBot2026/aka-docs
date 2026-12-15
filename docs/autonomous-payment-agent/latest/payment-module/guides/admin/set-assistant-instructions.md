@@ -1,13 +1,13 @@
 ---
-title: "Tell the assistant how to address people and follow company policies"
+title: "Assistant instructions"
 description: "An administrator wants to add organization-specific notes so the assistant uses the right names and tone and reminds users about policies."
 id: set-assistant-instructions
-sidebar_label: Tell the assistant how to address people and follow company policies
+sidebar_label: Assistant instructions
 sidebar_position: 8
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Tell the assistant how to address people and follow company policies
+# Assistant instructions
 
 An administrator wants to add organization-specific notes so the assistant uses the right names and tone and reminds users about policies.
 
@@ -23,13 +23,13 @@ Notes are added after the assistant's fixed rules; they can't bypass confirmatio
 
 ## Ways to do this
 
-- [Write custom instructions for the assistant](how-to/set-assistant-instructions.md) — In AI Settings, on the Assistant tab, open Assistant instructions, write the organization's notes (up to 4000 characters), then click Save.
+- [Write instructions](how-to/set-assistant-instructions.md) — In AI Settings, on the Assistant tab, open Assistant instructions, write the organization's notes (up to 4000 characters), then click Save.
 
 ## Steps
 
-[Write custom instructions for the assistant](how-to/set-assistant-instructions.md)
+[Write instructions](how-to/set-assistant-instructions.md)
 
-1. [Write custom instructions for the assistant](how-to/set-assistant-instructions.md)
+1. [Write instructions](how-to/set-assistant-instructions.md)
    1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop) and select the **Assistant** tab.
    2. Open **Assistant instructions** (collapsed by default).
    3. Write the organization's notes: names to use, tone, and policies to mention (for example: Call the accounting department "Finance." Respond formally.). The counter below shows the character count, up to 4000; if you exceed the limit, the counter turns red and the **Save** button is disabled.

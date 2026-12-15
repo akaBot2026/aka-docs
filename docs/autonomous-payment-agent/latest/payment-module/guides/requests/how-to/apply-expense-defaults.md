@@ -1,13 +1,13 @@
 ---
-title: "Apply allocation to all expenses"
+title: "Apply to all expenses"
 description: "In the Expense list step, open Apply to all expenses, select the item, department (and project), then click Apply."
 id: apply-expense-defaults
-sidebar_label: Apply allocation to all expenses
+sidebar_label: Apply to all expenses
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Apply allocation to all expenses
+# Apply to all expenses
 
 In the Expense list step, open Apply to all expenses, select the item, department (and project), then click Apply.
 
@@ -30,7 +30,7 @@ In the Expense list step, open Apply to all expenses, select the item, departmen
 
 ## Used in these guides
 
-- [Apply the same budget item and cost center to all expenses](../apply-expense-defaults.md) — The requester wants every expense row in the request to use the same Budget item, Cost center (and Project), without selecting them for each row.
+- [Bulk allocation](../apply-expense-defaults.md) — The requester wants every expense row in the request to use the same Budget item, Cost center (and Project), without selecting them for each row.
 - [Add an expense from an invoice](add-invoice-expense.md) — In the Expense list step, select Add from invoice, upload an invoice or select one from Invoice Management; each invoice becomes an expense row.
 - [Create a request and complete it through the Review step](create-draft.md) — After opening a new request, add expenses in the Expense list, enter payment details, then proceed to the Review step.
 - [Import a document bundle as expense rows](import-bundle.md) — In the Expense list step, select Import document bundle and upload multiple files, a PDF, or a zip file; the system splits them into expense rows.

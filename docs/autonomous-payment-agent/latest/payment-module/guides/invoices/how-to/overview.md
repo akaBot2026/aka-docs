@@ -12,7 +12,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 View how-to guides.
 
 - [Select an invoice and create a payment request](create-request.md)
-- [Filter the list and open an invoice](find-invoice.md)
-- [Override invoice check results](overrule-check.md)
+- [Find an invoice](find-invoice.md)
+- [Override a check](overrule-check.md)
 - [Review check results and process stopped invoices](review-check.md)
-- [Upload invoice files to Invoice Management](upload.md)
+- [Upload invoices](upload.md)

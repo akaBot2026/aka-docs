@@ -1,13 +1,13 @@
 ---
-title: "Create a rule to automatically handle tasks assigned to me"
+title: "Create an automation"
 description: "In To Do, click Automation, then Create automation to automatically approve, reject, or delegate requests based on conditions."
 id: automate-reply
-sidebar_label: Create a rule to automatically handle tasks assigned to me
+sidebar_label: Create an automation
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Create a rule to automatically handle tasks assigned to me
+# Create an automation
 
 In To Do, click Automation, then Create automation to automatically approve, reject, or delegate requests based on conditions.
 
@@ -28,4 +28,4 @@ In To Do, click Automation, then Create automation to automatically approve, rej
 
 ## Used in these guides
 
-- [Automatically handle tasks assigned to me](../automate-reply.md) — Approvers who want the system to automatically approve, reject, or delegate tasks on their behalf when conditions are met.
+- [Task automation](../automate-reply.md) — Approvers who want the system to automatically approve, reject, or delegate tasks on their behalf when conditions are met.

@@ -1,13 +1,13 @@
 ---
-title: "Add an IMAP invoice mailbox"
+title: "Add a mailbox"
 description: "Select an organization, click Add mailbox on the Email tab, enter the address, choose a sign-in method (app password or OAuth), click Test connection, then click Add."
 id: connect-mailbox
-sidebar_label: Add an IMAP invoice mailbox
+sidebar_label: Add a mailbox
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Add an IMAP invoice mailbox
+# Add a mailbox
 
 Select an organization, click Add mailbox on the Email tab, enter the address, choose a sign-in method (app password or OAuth), click Test connection, then click Add.
 
@@ -58,5 +58,5 @@ Unverified: steps 7–8 describe a feature that has not yet been released (as of
 
 ## Used in these guides
 
-- [Receive invoices through an email mailbox (IMAP)](../connect-mailbox.md) — For administrators who want the system to automatically read invoice attachments from an organization's invoice mailbox using IMAP with an app password or OAuth.
-- [Enable/disable invoice sources and save settings](configure.md) — Go to Administration → Input Invoices, select the organization scope, enable/disable each source, configure formats, file size limits, e-Invoice Portal checks, and sync frequency, then click Save changes.
+- [IMAP mailbox](../connect-mailbox.md) — For administrators who want the system to automatically read invoice attachments from an organization's invoice mailbox using IMAP with an app password or OAuth.
+- [Turn sources on/off](configure.md) — Go to Administration → Input Invoices, select the organization scope, enable/disable each source, configure formats, file size limits, e-Invoice Portal checks, and sync frequency, then click Save changes.

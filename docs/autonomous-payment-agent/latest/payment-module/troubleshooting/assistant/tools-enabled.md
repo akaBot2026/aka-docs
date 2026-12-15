@@ -1,13 +1,13 @@
 ---
-title: "AI Assistant is enabled for your role"
+title: "AI Assistant enabled"
 description: "An administrator enabled at least one assistant tool used by your role, so the AI Assistant button is now visible."
 id: tools-enabled
-sidebar_label: AI Assistant is enabled for your role
+sidebar_label: AI Assistant enabled
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# AI Assistant is enabled for your role
+# AI Assistant enabled
 
 An administrator enabled at least one assistant tool used by your role, so the AI Assistant button is now visible.
 
@@ -25,4 +25,4 @@ By default, no tools are enabled, so the assistant is hidden from everyone until
 
 - [Enable assistant tools](../../guides/admin/how-to/enable-assistant-tools.md) — In AI Settings, on the Assistant tab, under Assistant Tools, select the assistant tools to use (by group or individually), then click Save.
 - [Create a draft with the AI Assistant](../../guides/assistant/how-to/create-draft.md) — Open AI Assistant, select the /invoice, /statement, or /manual-entry skill, drop in an invoice or statement, fill out the form, and click Confirm on the confirmation card.
-- [Choose how to open the assistant in Preferences](../../guides/profile/how-to/set-assistant-display.md) — In Personal Profile, on the Preferences tab, select Organization default, Right panel, or Floating bubble in the AI Assistant row; this setting is saved only in this browser.
+- [Set my assistant display](../../guides/profile/how-to/set-assistant-display.md) — In Personal Profile, on the Preferences tab, select Organization default, Right panel, or Floating bubble in the AI Assistant row; this setting is saved only in this browser.

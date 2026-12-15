@@ -1,13 +1,13 @@
 ---
-title: "Reconcile Documents for an Expense"
+title: "Reconcile an expense"
 description: "For request types with reconciliation enabled, click Reconcile on an expense row (or Reconcile in Bulk) and review the results. The system also runs reconciliation automatically at certain times."
 id: check-expense
-sidebar_label: Reconcile Documents for an Expense
+sidebar_label: Reconcile an expense
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Reconcile Documents for an Expense
+# Reconcile an expense
 
 For request types with reconciliation enabled, click Reconcile on an expense row (or Reconcile in Bulk) and review the results. The system also runs reconciliation automatically at certain times.
 

@@ -1,13 +1,13 @@
 ---
-title: "Choose how to open the assistant in Preferences"
+title: "Set my assistant display"
 description: "In Personal Profile, on the Preferences tab, choose By organization, Right panel, or Floating bubble under AI Assistant. This setting is saved only in this browser."
 id: set-assistant-display
-sidebar_label: Choose how to open the assistant in Preferences
+sidebar_label: Set my assistant display
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Choose how to open the assistant in Preferences
+# Set my assistant display
 
 In Personal Profile, on the Preferences tab, choose By organization, Right panel, or Floating bubble under AI Assistant. This setting is saved only in this browser.
 
@@ -26,7 +26,7 @@ In Personal Profile, on the Preferences tab, choose By organization, Right panel
 
 ## Prerequisites
 
-- [AI Assistant is enabled for your role](../../../troubleshooting/assistant/tools-enabled.md) — An administrator has enabled at least one assistant tool available to your role, so the AI Assistant button appears.
+- [AI Assistant enabled](../../../troubleshooting/assistant/tools-enabled.md) — An administrator has enabled at least one assistant tool available to your role, so the AI Assistant button appears.
 
 ## Related guides
 

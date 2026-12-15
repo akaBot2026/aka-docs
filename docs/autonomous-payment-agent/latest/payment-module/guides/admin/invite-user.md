@@ -1,13 +1,13 @@
 ---
-title: "Invite a new user to Autonomous Payment Agent - Payment module"
+title: "User access"
 description: "An administrator wants to give a colleague access to Autonomous Payment Agent - Payment module."
 id: invite-user
-sidebar_label: Invite a new user to Autonomous Payment Agent - Payment module
+sidebar_label: User access
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Invite a new user to Autonomous Payment Agent - Payment module
+# User access
 
 An administrator wants to give a colleague access to Autonomous Payment Agent - Payment module.
 
@@ -26,13 +26,13 @@ Add or invite users by email, then assign their role and unit.
 
 ## Used in guides
 
-- [User roles and permissions](../../reference/access/roles.md) — Autonomous Payment Agent - Payment module has three roles: Member, Operator, and Admin. Unit heads have additional permissions for their unit. The table below lists what each role can do.
+- [Roles and permissions](../../reference/access/roles.md) — Autonomous Payment Agent - Payment module has three roles: Member, Operator, and Admin. Unit heads have additional permissions for their unit. The table below lists what each role can do.
 
 ## Before you start
 
 - **[Cannot delete or disable while in use](../../reference/admin/directory-delete-guards.md)**\
   A unit cannot be deleted if it has child units, members, requests, or allocations; a group cannot be deleted if it has members or is used by a request type.
-- **[User roles and permissions](../../reference/access/roles.md)**\
+- **[Roles and permissions](../../reference/access/roles.md)**\
   Autonomous Payment Agent - Payment module has three roles: Member, Operator, and Admin. Unit heads have additional permissions for their unit. The table below lists what each role can do.
 
 ## Steps

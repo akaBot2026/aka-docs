@@ -1,13 +1,13 @@
 ---
-title: "Compare Plan with Actual Spending by Month"
+title: "Monthly plan vs. actual"
 description: "Users want to see the planned budget alongside the amount spent for each month of the year."
 id: review-plan-vs-actual-monthly
-sidebar_label: Compare Plan with Actual Spending by Month
+sidebar_label: Monthly plan vs. actual
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Compare Plan with Actual Spending by Month
+# Monthly plan vs. actual
 
 Users want to see the planned budget alongside the amount spent for each month of the year.
 
@@ -22,13 +22,13 @@ Monthly Budget Plan and Actual report: each month has a Planned and Spent column
 
 ## Ways to do this
 
-- [Open the Monthly Budget Plan and Actual report](how-to/review-plan-vs-actual-monthly.md) — Open Reports → Monthly Budget Plan and Actual in the sidebar, select a year, and compare the Planned and Spent amounts for each month.
+- [Open Monthly Plan vs. Actual](how-to/review-plan-vs-actual-monthly.md) — Open Reports → Monthly Budget Plan and Actual in the sidebar, select a year, and compare the Planned and Spent amounts for each month.
 
 ## Steps
 
-[Open the Monthly Budget Plan and Actual report](how-to/review-plan-vs-actual-monthly.md)
+[Open Monthly Plan vs. Actual](how-to/review-plan-vs-actual-monthly.md)
 
-1. [Open the Monthly Budget Plan and Actual report](how-to/review-plan-vs-actual-monthly.md)
+1. [Open Monthly Plan vs. Actual](how-to/review-plan-vs-actual-monthly.md)
    1. Open **Reports** in the sidebar (desktop only).
    2. Select **Monthly Budget Plan and Actual** (2) (the "Monthly Budget Plan and Actual report" page).
       ![Monthly Budget Plan and Actual report: (2) the Monthly Budget Plan and Actual item in the sidebar, (3) the By Expense Unit tab and the Year field next to the Budget Item field; each month has two columns, Planned and Spent, along with a Total](/static/img/plan-vs-actual-monthly-payment-module.webp)
@@ -38,7 +38,7 @@ Monthly Budget Plan and Actual report: each month has a Planned and Spent column
 
 ## Troubleshooting
 
-### [Open the Monthly Budget Plan and Actual report](how-to/review-plan-vs-actual-monthly.md)
+### [Open Monthly Plan vs. Actual](how-to/review-plan-vs-actual-monthly.md)
 
 - "No data for this period.": The selected year or filters have no planned budget or spending; change the year or remove the filters.
 - To compare any range of months with an "Opening Balance" and utilization percentage instead of viewing each month individually, use [Open the Budget Plan and Actual report](how-to/review-budget.md).

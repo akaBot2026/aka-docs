@@ -1,13 +1,13 @@
 ---
-title: "View Check Results and Handle Paused Invoices"
+title: "Handle paused invoices"
 description: "Open an invoice to see which check stopped. Click Retry for an interruption, or enter the invoice information manually and click Save when manual entry is required."
 id: review-check
-sidebar_label: View Check Results and Handle Paused Invoices
+sidebar_label: Handle paused invoices
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# View Check Results and Handle Paused Invoices
+# Handle paused invoices
 
 Open an invoice to see which check stopped. Click Retry for an interruption, or enter the invoice information manually and click Save when manual entry is required.
 
@@ -29,7 +29,7 @@ Open an invoice to see which check stopped. Click Retry for an interruption, or 
 2. Click the row to open the invoice. The check panel explains why processing stopped: "Not an invoice," "Invalid on the tax portal," or "Stopped at the file classification / invoice reading / tax portal lookup step," along with the **Tax portal lookup result**.
 3. **Interrupted** status: click **Retry** to rerun the step that stopped.
 4. **Manual entry required** status (or Ready status when the information was read incorrectly): edit the fields on the **Invoice information** card, click **Add row** to add goods if needed, then click **Save**. If **Check on e-Invoice Portal** is enabled for the invoice's source (and the invoice has not already been validated by the source), the invoice changes to **Looking up** while the lookup runs again; otherwise, it changes immediately to **Ready**.
-5. **Rejected** status, or if you believe the invoice is still valid: override it as described in [Override invoice check results](overrule-check.md).
+5. **Rejected** status, or if you believe the invoice is still valid: override it as described in [Override a check](overrule-check.md).
 
 ## Troubleshooting
 
@@ -45,6 +45,6 @@ Open an invoice to see which check stopped. Click Retry for an interruption, or 
 ## Used in these guides
 
 - [Handle rejected, interrupted, or manual-entry invoices](../review-check.md) — Users who want to understand why an invoice is not Ready and resolve it by retrying, entering the information manually, or overriding the check result.
-- [Override invoice check results](overrule-check.md) — For a Rejected or Interrupted invoice, click Override, enter a reason (optional), and confirm. The invoice proceeds, and the person who performed the override and the reason are saved.
-- [Upload invoice files to Invoice Management](upload.md) — In Invoice Management, click Upload on the User uploads card, select XML/PDF/image files or a zip file, then click Upload. The system reads each invoice automatically.
+- [Override a check](overrule-check.md) — For a Rejected or Interrupted invoice, click Override, enter a reason (optional), and confirm. The invoice proceeds, and the person who performed the override and the reason are saved.
+- [Upload invoices](upload.md) — In Invoice Management, click Upload on the User uploads card, select XML/PDF/image files or a zip file, then click Upload. The system reads each invoice automatically.
 - [Invoice in Ready status](../../../troubleshooting/invoices/invoice-ready.md) — The invoice has passed the checks (or has been overridden or entered manually) and is in Ready status, so it can be selected to create a payment request.

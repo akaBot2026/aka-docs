@@ -1,13 +1,13 @@
 ---
-title: "Approve a Request Assigned to Me"
+title: "Approving requests"
 description: "The approver handles a task assigned to them in Tasks to Do."
 id: approve-task
-sidebar_label: Approve a Request Assigned to Me
+sidebar_label: Approving requests
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Approve a Request Assigned to Me
+# Approving requests
 
 The approver handles a task assigned to them in Tasks to Do.
 
@@ -22,22 +22,22 @@ You have an approval step assigned to you and want to approve the request.
 
 ## Ways to do this
 
-- [Approve an assigned task](how-to/approve-task.md) — Open Tasks to Do and click Approve on the row, or open the request and click Approve on the Your Tasks card; for steps that require a signature, sign with your signing password.
+- [Approve a task](how-to/approve-task.md) — Open Tasks to Do and click Approve on the row, or open the request and click Approve on the Your Tasks card; for steps that require a signature, sign with your signing password.
 
 ## Used in guides
 
-- [Autonomous Payment Agent - Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
+- [Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
 
 ## Before you begin
 
-- **[Rules for approving, rejecting, returning, and delegating](../../reference/approvals/action-rules.md)**\
+- **[Approval action rules](../../reference/approvals/action-rules.md)**\
   Returning requires a reason; delegating requires selecting another recipient; rejecting does not require a reason; approval may require a signature.
 
 ## Steps
 
-[Approve an assigned task](how-to/approve-task.md)
+[Approve a task](how-to/approve-task.md)
 
-1. [Approve an assigned task](how-to/approve-task.md)
+1. [Approve a task](how-to/approve-task.md)
    1. Open **Tasks to Do** in the sidebar; the "My Tasks" page opens on the **Pending** tab (1).
       ![My Tasks page: (1) Pending tab, (2) Search field, (3) Approve button at the end of the row](/static/img/approve-task-list-payment-module.webp)
    2. Find the task using the **Search** field (2) or, if needed, the **All Tasks**, **All Units**, and **All Due Dates** filters.
@@ -50,7 +50,7 @@ You have an approval step assigned to you and want to approve the request.
 
 ## Troubleshooting
 
-### [Approve an assigned task](how-to/approve-task.md)
+### [Approve a task](how-to/approve-task.md)
 
-- If a reason is required, delegation is needed, or signing is blocked, see [Rules for approving, rejecting, returning, and delegating](../../reference/approvals/action-rules.md).
-- To return or reject a request, or delegate the task instead of approving it, see [Return a request to its creator](how-to/return-request.md), [Reject a request](how-to/reject-request.md), [Delegate a task to someone else](how-to/delegate-task.md).
+- If a reason is required, delegation is needed, or signing is blocked, see [Approval action rules](../../reference/approvals/action-rules.md).
+- To return or reject a request, or delegate the task instead of approving it, see [Return a request](how-to/return-request.md), [Reject a request](how-to/reject-request.md), [Delegate a task](how-to/delegate-task.md).

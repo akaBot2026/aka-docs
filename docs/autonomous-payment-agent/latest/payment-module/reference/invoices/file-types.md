@@ -1,13 +1,13 @@
 ---
-title: "Invoice Upload Formats, File Size, and Duplicates"
+title: "Invoice file rules"
 description: "Accept XML, PDF, PNG/JPEG/HEIC/HEIF images (or ZIP files containing them), up to 200 files at 10 MB each by default. Duplicate files within an organization cannot be uploaded."
 id: file-types
-sidebar_label: Invoice Upload Formats, File Size, and Duplicates
+sidebar_label: Invoice file rules
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Invoice Upload Formats, File Size, and Duplicates
+# Invoice file rules
 
 Accept XML, PDF, PNG/JPEG/HEIC/HEIF images (or ZIP files containing them), up to 200 files at 10 MB each by default. Duplicate files within an organization cannot be uploaded.
 
@@ -23,4 +23,4 @@ Accept XML, PDF, PNG/JPEG/HEIC/HEIF images (or ZIP files containing them), up to
 
 ## Used in these guides
 
-- [Upload invoice files to Invoice Management](../../guides/invoices/how-to/upload.md) — In Invoice Management, click Upload on the User upload card, select XML/PDF/image files or a ZIP file, then click Upload; the system automatically reads each invoice.
+- [Upload invoices](../../guides/invoices/how-to/upload.md) — In Invoice Management, click Upload on the User upload card, select XML/PDF/image files or a ZIP file, then click Upload; the system automatically reads each invoice.

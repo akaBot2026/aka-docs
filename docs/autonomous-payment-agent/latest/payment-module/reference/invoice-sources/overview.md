@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the Invoice sources section.
 
-- [Configure invoice sources: organization-wide or per unit](unit-scope.md)
+- [Source scope](unit-scope.md)

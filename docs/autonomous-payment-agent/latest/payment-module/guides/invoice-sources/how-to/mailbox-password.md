@@ -1,13 +1,13 @@
 ---
-title: "Sign in to a mailbox using an app password"
+title: "Mailbox sign-in: app password"
 description: "In the Add mailbox dialog, select Login method: App password, then enter the IMAP server, port, username, and app password."
 id: mailbox-password
-sidebar_label: Sign in to a mailbox using an app password
+sidebar_label: "Mailbox sign-in: app password"
 sidebar_position: 8
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Sign in to a mailbox using an app password
+# Mailbox sign-in: app password
 
 In the Add mailbox dialog, select Login method: App password, then enter the IMAP server, port, username, and app password.
 

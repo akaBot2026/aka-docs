@@ -1,13 +1,13 @@
 ---
-title: "Edit the organization structure"
+title: "Organization structure"
 description: "An administrator wants to add a department, move people between units, or assign a department head."
 id: manage-organization
-sidebar_label: Edit the organization structure
+sidebar_label: Organization structure
 sidebar_position: 7
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Edit the organization structure
+# Organization structure
 
 An administrator wants to add a department, move people between units, or assign a department head.
 

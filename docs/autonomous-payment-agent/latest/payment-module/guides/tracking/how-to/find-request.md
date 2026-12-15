@@ -1,13 +1,13 @@
 ---
-title: "Find a Request"
+title: "Find a request"
 description: "Open My Requests and use tabs, search, and filters, or use global search with Ctrl+K."
 id: find-request
-sidebar_label: Find a Request
+sidebar_label: Find a request
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Find a Request
+# Find a request
 
 Open My Requests and use tabs, search, and filters, or use global search with Ctrl+K.
 
@@ -26,4 +26,4 @@ Open My Requests and use tabs, search, and filters, or use global search with Ct
 
 ## Used in these guides
 
-- [Find a request](../find-request.md) — For users who want to find a request and check its approval progress.
+- [Request tracking](../find-request.md) — For users who want to find a request and check its approval progress.

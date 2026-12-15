@@ -1,13 +1,13 @@
 ---
-title: "Log in to a mailbox with OAuth (Microsoft 365, Google, other servers)"
+title: "Mailbox sign-in: OAuth"
 description: "Select OAuth - Microsoft 365, OAuth - Google, or OAuth - Other identity provider, follow the setup steps, and enter the Client ID and Client secret. Google also requires signing in with Google."
 id: mailbox-oauth
-sidebar_label: Log in to a mailbox with OAuth (Microsoft 365, Google, other servers)
+sidebar_label: "Mailbox sign-in: OAuth"
 sidebar_position: 7
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Log in to a mailbox with OAuth (Microsoft 365, Google, other servers)
+# Mailbox sign-in: OAuth
 
 Select OAuth - Microsoft 365, OAuth - Google, or OAuth - Other identity provider, follow the setup steps, and enter the Client ID and Client secret. Google also requires signing in with Google.
 

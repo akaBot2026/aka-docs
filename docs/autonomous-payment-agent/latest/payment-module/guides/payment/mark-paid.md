@@ -1,13 +1,13 @@
 ---
-title: "Mark a Request as Paid"
+title: "Marking as paid"
 description: "An accountant wants to mark an approved request as paid."
 id: mark-paid
-sidebar_label: Mark a Request as Paid
+sidebar_label: Marking as paid
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Mark a Request as Paid
+# Marking as paid
 
 An accountant wants to mark an approved request as paid.
 

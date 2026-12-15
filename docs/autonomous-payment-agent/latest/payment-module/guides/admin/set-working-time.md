@@ -1,13 +1,13 @@
 ---
-title: "Configure working hours"
+title: "Working time"
 description: "Administrators want to adjust working hours and days off used to calculate processing deadlines."
 id: set-working-time
-sidebar_label: Configure working hours
+sidebar_label: Working time
 sidebar_position: 12
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Configure working hours
+# Working time
 
 Administrators want to adjust working hours and days off used to calculate processing deadlines.
 
@@ -22,13 +22,13 @@ Working hours and days off are used to calculate response deadlines and committe
 
 ## How to
 
-- [Set working hours and holidays](how-to/set-working-time.md) — Under Working Time, select the working days and time slots for the week, add holidays or compensatory workdays to the calendar, then click Save.
+- [Set working hours](how-to/set-working-time.md) — Under Working Time, select the working days and time slots for the week, add holidays or compensatory workdays to the calendar, then click Save.
 
 ## Steps
 
-[Set working hours and holidays](how-to/set-working-time.md)
+[Set working hours](how-to/set-working-time.md)
 
-1. [Set working hours and holidays](how-to/set-working-time.md)
+1. [Set working hours](how-to/set-working-time.md)
    1. In the sidebar, under **Administration**, open **Working Time** (1) (administrators only).
       ![Working Time page: (1) Working Time in the sidebar, (2) Weekly Working Hours tab with Working Days set to Monday through Friday, time slots from 08:00–12:00 and 13:00–17:00, Add time slot button and weekly grid; Save button in the upper-right corner](/static/img/set-working-time-payment-module.webp)
    2. In the **Weekly Working Hours** tab (2): under **Working Days**, select the days from Monday through Sunday; under **Working Hours**, edit the shared time slots (default: 08:00–12:00 and 13:00–17:00), and click **Add time slot** (2) if needed.
@@ -38,6 +38,6 @@ Working hours and days off are used to calculate response deadlines and committe
 
 ## Troubleshooting
 
-### [Set working hours and holidays](how-to/set-working-time.md)
+### [Set working hours](how-to/set-working-time.md)
 
 - **Save** is disabled: read the red message at the top of the page ("At least one day of the week must have working hours." or time slots ending before they start, overlapping time slots, or a missing day name); the tab with an error is marked "This tab has an error".

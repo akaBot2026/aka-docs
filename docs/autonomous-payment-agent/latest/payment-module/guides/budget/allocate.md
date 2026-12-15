@@ -1,13 +1,13 @@
 ---
-title: "Budget Allocation"
+title: "Budget allocation"
 description: "Budget managers want to set limits by period, category, and entity (and project when project-based allocation is enabled)."
 id: allocate
-sidebar_label: Budget Allocation
+sidebar_label: Budget allocation
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Budget Allocation
+# Budget allocation
 
 Budget managers want to set limits by period, category, and entity (and project when project-based allocation is enabled).
 
@@ -22,11 +22,11 @@ Limits are the basis for the request's Remaining amount and Budget Check.
 
 ## How to
 
-- [Allocate a budget for a period](how-to/allocate.md) — In Budget Management → Budget Allocation, select the year, month, entity (and project), then click Allocate to enter amounts by category and entity.
+- [Allocate a budget](how-to/allocate.md) — In Budget Management → Budget Allocation, select the year, month, entity (and project), then click Allocate to enter amounts by category and entity.
 
 ## Used in guides
 
-- [Autonomous Payment Agent - Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
+- [Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
 
 ## Before you start
 
@@ -35,9 +35,9 @@ Limits are the basis for the request's Remaining amount and Budget Check.
 
 ## Steps
 
-[Allocate a budget for a period](how-to/allocate.md)
+[Allocate a budget](how-to/allocate.md)
 
-1. [Allocate a budget for a period](how-to/allocate.md)
+1. [Allocate a budget](how-to/allocate.md)
    1. In the sidebar, under **Budget Management**, open **Budget Allocation** (1) (the "Budget" page; operators and administrators only, desktop only).
       ![Budget page: (1) Budget Allocation in the sidebar, (2) Year and Month fields next to the Entity field, (3) Allocate button](/static/img/allocate-filters-payment-module.webp)
    2. Select **Year**, **Month** (2), **Entity**, and **Project** if the budget is allocated by project.
@@ -45,10 +45,10 @@ Limits are the basis for the request's Remaining amount and Budget Check.
    4. Enter the amounts (4), then click **Save N changes** (4) (or **Cancel**).
       ![New Allocation table for period 11-2026: rows are categories, columns are entities; (4) an amount field and the Save N changes button](/static/img/allocate-new.webp)
    5. To edit or delete an existing row, use **Edit Allocation** or **Delete Allocation** on the row (deletion cannot be undone).
-   6. To enable or disable project-based allocation, click the arrow next to **Allocate** → **Budget Allocation Dimensions** (Budget Category and Entity are always enabled). To enter multiple rows using Excel, see [Import budget allocations from Excel](how-to/import-allocations.md).
+   6. To enable or disable project-based allocation, click the arrow next to **Allocate** → **Budget Allocation Dimensions** (Budget Category and Entity are always enabled). To enter multiple rows using Excel, see [Import from Excel](how-to/import-allocations.md).
 
 ## Troubleshooting
 
-### [Allocate a budget for a period](how-to/allocate.md)
+### [Allocate a budget](how-to/allocate.md)
 
 - For negative amounts, duplicate combinations, or a missing project, see [Budget allocation entry rules](../../reference/budget/allocation-rules.md). If there are no categories or projects ("There are no active budget categories."): add them in [Add or edit a master data record](../master-data/how-to/manage-list.md).
