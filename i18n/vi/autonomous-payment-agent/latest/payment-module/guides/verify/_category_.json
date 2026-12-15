@@ -1,10 +1,10 @@
 {
-  "label": "Verify",
-  "position": 16,
+  "label": "Xác minh",
+  "position": 8,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Xác minh chữ ký số trên phiếu thanh toán PDF."
+    "type": "doc",
+    "id": "signed-form"
   }
 }

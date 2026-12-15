@@ -2,9 +2,9 @@
   "label": "Profile",
   "position": 11,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Personalize your account: approval signature and signing password, notification preferences, and how the assistant opens."
+    "type": "doc",
+    "id": "overview"
   }
 }

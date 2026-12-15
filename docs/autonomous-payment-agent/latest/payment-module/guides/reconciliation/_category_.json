@@ -1,10 +1,10 @@
 {
   "label": "Reconciliation",
-  "position": 12,
+  "position": 5,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Match expense invoices with their supporting documents before a request is submitted."
+    "type": "doc",
+    "id": "check-expense"
   }
 }

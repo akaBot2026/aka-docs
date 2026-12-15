@@ -1,10 +1,10 @@
 {
-  "label": "Config",
-  "position": 6,
+  "label": "Cấu hình",
+  "position": 13,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Cấu hình và xuất bản loại đề nghị, khôi phục phiên bản cũ và quản lý quy tắc đối chiếu dùng chung."
+    "type": "doc",
+    "id": "overview"
   }
 }

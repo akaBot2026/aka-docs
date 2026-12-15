@@ -1,10 +1,10 @@
 {
-  "label": "Tracking",
-  "position": 15,
+  "label": "Theo dõi",
+  "position": 6,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Tìm đề nghị, xem tiến độ phê duyệt và theo dõi đề nghị của người khác."
+    "type": "doc",
+    "id": "find-request"
   }
 }

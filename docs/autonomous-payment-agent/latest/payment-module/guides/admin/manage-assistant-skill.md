@@ -3,7 +3,7 @@ title: "Skill management"
 description: "Administrators can add, edit, disable, or restore a skill (a /command) so the assistant follows company procedures."
 id: manage-assistant-skill
 sidebar_label: Skill management
-sidebar_position: 6
+sidebar_position: 7
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
@@ -16,31 +16,24 @@ Administrators can add, edit, disable, or restore a skill (a /command) so the as
 - You want the assistant to follow your company’s process for creating requests or reports.
 - You want to add a new /command or undo edits to an existing skill.
 
-
 A skill is a sequence of steps written in natural language that uses enabled tools.
-
-
-## Ways to do this
-
-- [Edit assistant skills](how-to/manage-assistant-skill.md) — In AI Settings, on the Assistant tab, under Skills, click Add skill or the pencil icon to edit; use the toggle on each row to enable or disable a skill, restore it, or delete it.
-
-## See also
-
-- [AI assistant access](enable-assistant-tools.md) — Administrators can enable the AI assistant for users and choose which tools (read files, look up information, create drafts, approve, and more) the assistant can use.
-
-## Used in these guides
-
-- [AI assistant access](enable-assistant-tools.md) — Administrators can enable the AI assistant for users and choose which tools (read files, look up information, create drafts, approve, and more) the assistant can use.
 
 ## Steps
 
-[Edit assistant skills](how-to/manage-assistant-skill.md)
+1. In the sidebar, under **Administration**, open **AI Settings** (available to administrators on desktop) and select the **Assistant** tab.
 
-1. [Edit assistant skills](how-to/manage-assistant-skill.md)
-   1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop) and select the **Assistant** tab.
-   2. Expand **Skills** (the 4 built-in skills are labeled **Available**; each row has an enable/disable toggle (2); if the assistant is missing a tool required by a skill, the row displays "Tools to enable:" (2), followed by the tool name).
-      ![Expanded Skills section: four built-in skills (/ban-ke, /bao-cao, /hoa-don, /nhap-tay), each row has (2) an enable/disable toggle and a Tools to enable line; (3) the Add skill button and pencil icon for editing, next to the Restore defaults icon](/static/img/manage-assistant-skill.webp)
-   3. Click **Add skill** (3) (up to 50 skills per organization), or click the pencil icon (3) in a row to edit. The dialog includes **Name**, **Command** (users type /command in the chat box; lowercase letters, numbers, and hyphens (-) only; must be unique), **When to use**, **Steps** (type @ to insert a tool), and the **Show on welcome screen** toggle.
-   4. Click **Save** ("Skill saved.").
-   5. To discard edits to a built-in skill (a row labeled **Modified**), click the circular arrow **Restore defaults** icon and confirm; skills added by your organization have a **Delete** button (this action cannot be undone).
-   6. Enable the tools required by the skill under **Assistant tools** ([Enable assistant tools](how-to/enable-assistant-tools.md)); the skill runs only for users whose assistant has all of those tools enabled.
+2. Open the **Skills** section (the four built-in skills are labeled **Available**; each row has an enable/disable toggle (2). If the assistant is missing a tool required by a skill, the row displays "Tools to enable:" (2), followed by the tool name).
+
+   ![The Skills section is expanded: four built-in skills (/ban-ke, /bao-cao, /hoa-don, /nhap-tay), each with an (2) enable/disable toggle and a Tools to enable message; the (3) Add skill button and pencil edit icons appear next to the Restore defaults icon](/static/img/manage-assistant-skill.webp)
+
+3. Click **Add skill** (3) (up to 50 skills per organization), or click the pencil icon (3) on a row to edit a skill. The dialog includes **Name**, **Command** (users type /command in the chat box; use lowercase letters, numbers, and hyphens (-), and make sure the command is unique), **When to use**, **Steps** (type @ to insert a tool), and the **Show on welcome screen** toggle.
+
+4. Click **Save** ("Skill saved.").
+
+5. To discard changes to a built-in skill (a row labeled **Modified**), click the circular arrow **Restore defaults** icon and confirm. Skills added by your organization have a **Delete** button instead (this action cannot be undone).
+
+6. Enable the tools required by the skill in the **Assistant tools** section ([Enable assistant tools](enable-assistant-tools.md)). The skill only runs for users whose assistant has all the required tools enabled.
+
+## Related
+
+- [Assistant skills](../assistant/skills.md) — Ready-made recipes with steps written in natural language. Users run them by entering a command beginning with / in the chat box, and administrators manage them.

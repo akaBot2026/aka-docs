@@ -1,10 +1,10 @@
 {
-  "label": "Master Data",
-  "position": 9,
+  "label": "Master data",
+  "position": 14,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Maintain shared master data such as suppliers, banks, expense types, budget items, and projects."
+    "type": "doc",
+    "id": "manage-list"
   }
 }

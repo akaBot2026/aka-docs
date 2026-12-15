@@ -3,7 +3,7 @@ title: "Approval groups"
 description: "An administrator wants to change the approver at a step in an approval flow by editing the group members."
 id: manage-approval-group
 sidebar_label: Approval groups
-sidebar_position: 5
+sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
@@ -16,32 +16,24 @@ An administrator wants to change the approver at a step in an approval flow by e
 - A new chief accountant needs to take over approvals.
 - An administrator wants to change the members of an approver group.
 
-
 Approver group members receive tasks at the approval steps for a request type.
-
-
-## How to do it
-
-- [Add or edit an approver group](how-to/manage-approval-group.md) — In Approval Groups, click Add approval group, then add or remove members.
 
 ## Before you start
 
-- **[Cannot delete or disable while in use](../../reference/admin/directory-delete-guards.md)**\
-  An organizational unit cannot be deleted if it has child units, members, requests, or allocations. A group cannot be deleted if it has members or is used by a request type.
+- **[Deletion limits](overview.md#deletion-limits)** — A group cannot be deleted while it has members or a request type has an approval step assigned to it.
 
 ## Steps
 
-[Add or edit an approver group](how-to/manage-approval-group.md)
+1. In the sidebar, under **Administration**, open **Approval Groups** (1).
 
-1. [Add or edit an approver group](how-to/manage-approval-group.md)
-   1. In the sidebar, under **Administration**, open **Approval Groups** (1).
-      ![Approval Groups page: (1) Approval Groups in the sidebar, a group list with the (2) + Add approval group button; the selected group's members and the Add users button appear on the right](/static/img/manage-approval-group-payment-module.webp)
-   2. Click **Add approval group** (+ button, 2) and enter a **Name** and **Description**, then click **Save**; or use the group's **Actions** menu to choose **Add users**, **Edit approval group**, or **Delete approval group**.
-   3. Select a group and click **Add users** to add members; click the trash icon in a member's row to remove them from the group.
-   4. Assign the group to a step on the **Approval Flow** tab of the request type ([Publish a request type](../config/how-to/publish-request-type.md)).
+   ![Approval Groups page: (1) Approval Groups item in the sidebar, group list with (2) + Add Approval Group button; members of the selected group are shown on the right with an Add Users button](/static/img/manage-approval-group-payment-module.webp)
+
+2. Click **Add Approval Group** (+ button, 2) and enter a **Name** and **Description**, then click **Save**; or use the group's **Actions** menu: **Add Users**, **Edit Approval Group**, **Delete Approval Group**.
+
+3. Select a group and click **Add Users** to add members; click the trash icon on a member's row to remove them from the group.
+
+4. Assign the group to a step in the **Approval Flow** tab of the request type ([Publish a request type](../config/publish-request-type.md#publish-a-request-type)).
 
 ## Troubleshooting
 
-### [Add or edit an approver group](how-to/manage-approval-group.md)
-
-- Cannot delete a group: see [Cannot delete or disable while in use](../../reference/admin/directory-delete-guards.md).
+- Cannot delete a group: see [Deletion limits](overview.md#deletion-limits).

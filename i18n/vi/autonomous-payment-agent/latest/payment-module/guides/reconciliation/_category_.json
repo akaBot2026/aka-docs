@@ -1,10 +1,10 @@
 {
-  "label": "Reconciliation",
-  "position": 12,
+  "label": "Đối chiếu",
+  "position": 5,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Đối chiếu hóa đơn chi phí với chứng từ đi kèm trước khi nộp đề nghị."
+    "type": "doc",
+    "id": "check-expense"
   }
 }

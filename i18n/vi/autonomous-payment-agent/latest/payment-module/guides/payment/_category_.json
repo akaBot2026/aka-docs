@@ -1,10 +1,10 @@
 {
-  "label": "Payment",
-  "position": 10,
+  "label": "Thanh toán",
+  "position": 7,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Ghi nhận đề nghị đã duyệt là đã thanh toán để hoàn tất quy trình chi."
+    "type": "doc",
+    "id": "mark-paid"
   }
 }

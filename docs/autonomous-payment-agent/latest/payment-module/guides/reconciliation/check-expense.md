@@ -2,8 +2,8 @@
 title: "Expense reconciliation"
 description: "The requester wants the system to match invoices with their supporting documents before submission."
 id: check-expense
-sidebar_label: Expense reconciliation
-sidebar_position: 2
+sidebar_label: Reconciliation
+sidebar_position: 1
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
@@ -16,41 +16,28 @@ The requester wants the system to match invoices with their supporting documents
 - The user wants to check whether an invoice matches its quotation.
 - The user wants to reconcile supporting documents before submission.
 
-
 Check the supporting documents for each expense against the rules for the request type.
-
-
-## Ways to do this
-
-- [Reconcile an expense](how-to/check-expense.md) — For request types with reconciliation enabled, click Reconcile on an expense row (or Reconcile all), then review the results; the system also runs reconciliation automatically at certain times.
 
 ## Before you start
 
-- **[Requirements for continuing through the request creation workflow](../../reference/requests/draft-validation.md)** — only if [An expense request draft is open](../../troubleshooting/requests/draft-open.md) is not already satisfied\
-  Each step in the creation workflow has required fields; if any are missing, clicking Continue displays "Please fix the highlighted fields."
+- **[Step validation](../requests/create-draft.md#step-validation)** — Each step in the creation workflow has required fields; if any are missing, clicking Continue displays "Please fix the highlighted fields."
+- **An expense request draft is open.** If not, see [Start a request](../requests/create-draft.md#start-a-request).
 
 ## Steps
 
-[Reconcile an expense](how-to/check-expense.md)
+1. Do this only when reconciliation is enabled for the request type (Settings → Request Types → **Request Flow** tab → Expense List step → Reconciliation section → **Enable reconciliation**). When disabled, the expense table does not have a **Reconciliation result** column. The Payment type in the sample data has reconciliation enabled and looks up invoices on the e-invoice portal.
+2. Attach a document to the expense row (the button is disabled and shows the hint "Attach a file to reconcile" when the row has no file).
+3. In the **Reconciliation result** column, click **Reconcile** for the row.
+   - To run reconciliation for multiple rows: click the arrow next to **Add Expense** (on mobile: the ⋯ menu), then select **Reconcile in Bulk**. Only expenses that have not been reconciled or whose data has changed are processed (if nothing needs to be processed, the message "All expenses have been reconciled using the latest data." appears).
+   - Note: the system also runs reconciliation automatically when an invoice finishes processing and is added to a row, and when you open step **4 Review** (for expenses with files that have not been reconciled or whose data has changed).
 
-1. Check [An expense request draft is open](../../troubleshooting/requests/draft-open.md).
-   The "Create payment request" page displays a request number (for example, TT.19102026.00001) and the "Draft" label in the upper-right corner of the creation workflow bar.
-   If this condition is not met, follow [Start a request](../requests/how-to/start-draft.md) below.
-2. [Start a request](../requests/how-to/start-draft.md) — only if [An expense request draft is open](../../troubleshooting/requests/draft-open.md) is not already satisfied
-   1. Click **Create payment request** at the top of the page (this opens the default request type); click the arrow next to it to open the list of enabled request types and select one (sample data: Payment, Advance, Reimbursement, Prepayment, Other payment; the actual list is configured by the administrator). A draft is created immediately.
-      ![Top of the My Requests page: (1) the Create payment request button and the request type list opened from the arrow next to it (Payment, Advance, Reimbursement, Prepayment, Other payment)](/static/img/start-draft-button-payment-module.webp)
-   2. In step **1 Overview**, enter the **Request purpose** (2); check **Requester** (you), **Approving unit** (your unit), **Payee** (pre-filled), and other fields such as Request date, Request number, Company, Budget period, Payment deadline, and Request description. The Approving unit is also the default Cost center for expense rows.
-      ![Step 1 Overview of the draft: (2) the Request purpose field; Requester, Approving unit, Budget period, and Payee are pre-filled; (3) the Continue button](/static/img/start-draft-overview-payment-module.webp)
-   3. Click **Continue** (3) to go to step **2 Expense details**.
-3. [Reconcile an expense](how-to/check-expense.md)
-   1. Do this only when reconciliation is enabled for the request type (Configuration → Request types → **Request flow** tab → Expense details step → Reconciliation section → **Enable reconciliation**); when it is disabled, the expense table does not have a **Reconciliation result** column. The Payment request type in the sample data has reconciliation enabled and checks invoices through the e-invoice portal.
-   2. Attach supporting documents to the expense row (the button is disabled and shows the hint "Attach a file to reconcile" when the row has no files).
-   3. In the **Reconciliation result** column, click **Reconcile** for the row.
-   4. Wait for "Reconciling…"; the table updates automatically when results are available, including if you reload the page or open it on another device. Results appear as "Passed", "N to review", "N requiring action", "Failed", or "Error"; before reconciliation runs, the status is "Not reconciled".
-   5. Click a result to open the **Reconciliation results** dialog with the **Overview**, **Documents**, and **Reconciliation** tabs (and the **Invoice** tab when invoice lookup is enabled: "Taxpayer is active", "Invoice issuance has been announced", "Verify seller's digital signature"); click **Reconcile again** to rerun reconciliation after correcting the documents.
+4. Wait for "Reconciling…". The table updates automatically when results are available, including if you reload the page or open it on another device. Results are shown as "Passed", "N items to review", "N items to resolve", "Failed", or "Error". Before reconciliation runs, the result is "Not reconciled".
+5. Click a result to open the **Reconciliation results** dialog with the **Overview**, **Documents**, and **Reconciliation** tabs (and the **Invoice** tab when invoice lookup is enabled: "Taxpayer is active", "Invoice issuance has been announced", and "Verify the seller's digital signature"). Click **Reconcile again** to rerun reconciliation after editing a document.
 
 ## Troubleshooting
 
-### [Reconcile an expense](how-to/check-expense.md)
+- Reconciliation cannot run: "Unable to reconcile — please try again." Expenses that have not been reconciled, are currently being processed, have errors, or have been edited since the last reconciliation will block submission (Review shows "Not eligible"): see [Submission requirements](../requests/submit.md#submission-requirements). A failed mandatory rule also blocks the **Continue** button in the Expense List: see [Step validation](../requests/create-draft.md#step-validation).
 
-- Reconciliation fails to run: "Could not reconcile — please try again." Expenses that have not been reconciled, are processing, have an error, or have been edited since the last reconciliation will block submission (Review shows "Not eligible"): see [Requirements for submitting a request](../../reference/requests/submission.md). A failed mandatory rule also disables the **Continue** button in Expense details: see [Requirements for continuing through the request creation workflow](../../reference/requests/draft-validation.md).
+## Related
+
+- [Expenses from invoices](../requests/add-invoice-expense.md) — In the Expense List step, select Add from Invoice, upload an invoice, or select one from the Invoice Management list; each invoice becomes an expense row.

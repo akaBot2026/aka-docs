@@ -1,10 +1,10 @@
 {
   "label": "Budget",
-  "position": 5,
+  "position": 12,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Set budget limits by period, budget item, unit, and project, and bulk import allocations from Excel."
+    "type": "doc",
+    "id": "overview"
   }
 }

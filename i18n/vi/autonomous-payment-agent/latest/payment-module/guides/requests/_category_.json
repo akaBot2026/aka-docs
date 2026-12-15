@@ -1,10 +1,10 @@
 {
-  "label": "Requests",
-  "position": 14,
+  "label": "Đề nghị",
+  "position": 2,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Tạo, điền, kiểm tra và nộp đề nghị thanh toán, thêm chi phí từ hóa đơn hoặc bộ chứng từ, và nộp lại hoặc nhân bản đề nghị bị trả lại, bị từ chối."
+    "type": "doc",
+    "id": "overview"
   }
 }
