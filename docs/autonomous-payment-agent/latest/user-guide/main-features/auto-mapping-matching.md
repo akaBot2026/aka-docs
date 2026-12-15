@@ -1,13 +1,13 @@
 ---
 id: auto-mapping-matching
-title: Matching Sets
-sidebar_label: Matching Sets
+title: Matching sets
+sidebar_label: Matching sets
 sidebar_position: 3
 description: Review auto-mapped document sets, monitor auto-matching progress, manually adjust matches, and approve or reject reconciled results.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Matching Sets
+# Matching sets
 
 This guide shows you how to review mapped document sets, monitor automatic matching, make manual adjustments, and finalize matching results in Autonomous Payment Agent.
 
@@ -20,7 +20,7 @@ This guide shows you how to review mapped document sets, monitor automatic match
 
 ## Automap
 
-Automap follows the mapping rules configured in your [Pipeline Setting](./pipeline-setting.md).
+Automap follows the mapping rules configured in your [Pipelines](./pipeline-setting.md).
 
 When documents share the same mapping key, Autonomous Payment Agent automatically groups them into one matching set. Each set displays:
 
@@ -31,7 +31,7 @@ When documents share the same mapping key, Autonomous Payment Agent automaticall
 
 ## Auto match
 
-Auto match also follows the matching rules configured in your [Pipeline Setting](./pipeline-setting.md).
+Auto match also follows the matching rules configured in your [Pipelines](./pipeline-setting.md).
 
 After automap completes, Autonomous Payment Agent starts comparing fields across documents in each set.
 
@@ -99,9 +99,9 @@ Notes:
 
 ## What to do next
 
-After matching sets are approved, you can export results or push them to connected systems through the outbound configuration set in [Pipeline Setting](./pipeline-setting.md).
+After matching sets are approved, you can export results or push them to connected systems through the outbound configuration set in [Pipelines](./pipeline-setting.md).
 
-If you need to review matching rules or update extraction settings, go back to [Pipeline Setting](./pipeline-setting.md).
+If you need to review matching rules or update extraction settings, go back to [Pipelines](./pipeline-setting.md).
 
 ## Common issues and quick fixes
 

@@ -1,19 +1,19 @@
 ---
-title: "Override invoice check results"
+title: "Override a check"
 description: "For a Rejected or Interrupted invoice, click Override, enter an optional reason, and confirm. The invoice proceeds, and the person who overrode it and the reason are recorded."
 id: overrule-check
-sidebar_label: Override invoice check results
+sidebar_label: Override a check
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Override invoice check results
+# Override a check
 
 For a Rejected or Interrupted invoice, click Override, enter an optional reason, and confirm. The invoice proceeds, and the person who overrode it and the reason are recorded.
 
 ## Before you begin
 
-- **[Who can view and act on incoming invoices](../../../reference/invoices/access.md)**\
+- **[Invoice access](../../../reference/invoices/access.md)**\
   Invoices belong to the uploader’s unit and are visible to that unit and its parent units. Administrators and operators can view invoices from all units.
 
 
@@ -28,7 +28,7 @@ For a Rejected or Interrupted invoice, click Override, enter an optional reason,
 
 ## Troubleshooting
 
-- Users can override any invoice they can view; no separate permission is required. See [Who can view and act on incoming invoices](../../../reference/invoices/access.md).
+- Users can override any invoice they can view; no separate permission is required. See [Invoice access](../../../reference/invoices/access.md).
 - The Override button is available only when the invoice is Rejected or Interrupted. For any other status, the action is rejected and the page reloads (“The invoice status just changed. The page has been reloaded.”).
 
 
@@ -38,6 +38,6 @@ For a Rejected or Interrupted invoice, click Override, enter an optional reason,
 
 ## Used in these guides
 
-- [Handle rejected, interrupted, or manually entered invoices](../review-check.md) — Learn why an invoice isn’t Ready and how to handle it: retry, enter invoice information manually, or override the check results.
+- [Invoice checks](../review-check.md) — Learn why an invoice isn’t Ready and how to handle it: retry, enter invoice information manually, or override the check results.
 - [Review check results and handle stopped invoices](review-check.md) — Open an invoice to see which check step stopped; click Retry if it’s Interrupted, or manually enter the invoice information and click Save if it Requires manual entry.
 - [Invoice is Ready](../../../troubleshooting/invoices/invoice-ready.md) — The invoice has passed the check steps (or was overridden or manually entered) and is Ready, so it can be selected to create a payment request.

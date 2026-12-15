@@ -1,13 +1,13 @@
 ---
-title: "Allocate a budget for a period"
+title: "Allocate a budget"
 description: "In Budget Management → Budget Allocation, select the year, month, and unit (and project), then click Allocate to enter amounts by budget item and unit."
 id: allocate
-sidebar_label: Allocate a budget for a period
+sidebar_label: Allocate a budget
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Allocate a budget for a period
+# Allocate a budget
 
 In Budget Management → Budget Allocation, select the year, month, and unit (and project), then click Allocate to enter amounts by budget item and unit.
 
@@ -30,7 +30,7 @@ In Budget Management → Budget Allocation, select the year, month, and unit (an
    ![New allocation table for period 11-2026: rows represent budget items, columns represent units; (4) an amount field and the Save N changes button](/static/img/allocate-new.webp)
 
 5. To edit or delete an existing row, use **Edit allocation** or **Delete allocation** on that row (deletion cannot be undone).
-6. To enable or disable project-based allocation, click the arrow next to **Allocate** → **Budget allocation dimensions** (Budget Item and Unit are always enabled). To enter multiple rows using Excel, see [Import budget allocations from Excel](import-allocations.md).
+6. To enable or disable project-based allocation, click the arrow next to **Allocate** → **Budget allocation dimensions** (Budget Item and Unit are always enabled). To enter multiple rows using Excel, see [Import from Excel](import-allocations.md).
 
 ## Troubleshooting
 
@@ -40,4 +40,4 @@ In Budget Management → Budget Allocation, select the year, month, and unit (an
 ## Used in these guides
 
 - [Allocate a budget](../allocate.md) — For budget managers who want to set limits by period, budget item, and unit (and by project when project-based allocation is enabled).
-- [Open the monthly budget plan report](../../reports/how-to/review-plan-monthly.md) — Open Reports → Monthly Budget Plan in the sidebar, select a year, and review the allocated amounts for each month by unit or budget item.
+- [Open Monthly Budget Plan](../../reports/how-to/review-plan-monthly.md) — Open Reports → Monthly Budget Plan in the sidebar, select a year, and review the allocated amounts for each month by unit or budget item.

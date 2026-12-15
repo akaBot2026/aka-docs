@@ -1,13 +1,13 @@
 ---
-title: "Ask the AI Assistant to Create a Request"
+title: "Requests via assistant"
 description: "Users want the assistant to read invoices or a statement (or ask questions to fill in details when no file is available) and prepare a draft request."
 id: create-draft
-sidebar_label: Ask the AI Assistant to Create a Request
+sidebar_label: Requests via assistant
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Ask the AI Assistant to Create a Request
+# Requests via assistant
 
 Users want the assistant to read invoices or a statement (or ask questions to fill in details when no file is available) and prepare a draft request.
 
@@ -23,21 +23,21 @@ Use the chat window and the /hoa-don, /ban-ke, and /nhap-tay skills to create a 
 
 ## Ways to do this
 
-- [Create a request with the AI assistant](how-to/create-draft.md) — Open the AI Assistant, select the /hoa-don, /ban-ke, or /nhap-tay skill, drop in invoices or a statement, answer the form, and click Agree on the confirmation card.
+- [Create with assistant](how-to/create-draft.md) — Open the AI Assistant, select the /hoa-don, /ban-ke, or /nhap-tay skill, drop in invoices or a statement, answer the form, and click Agree on the confirmation card.
 
 ## Used in these guides
 
-- [Create a payment request](../requests/create-draft.md) — The user wants to create a new payment request and save it as a draft.
-- [Autonomous Payment Agent - Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets, with an AI assistant.
+- [Creating a request](../requests/create-draft.md) — The user wants to create a new payment request and save it as a draft.
+- [Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets, with an AI assistant.
 
 ## Before you start
 
-- **[Document upload limits](../../reference/extraction/file-limits.md)**\
+- **[Upload limits](../../reference/extraction/file-limits.md)**\
   Add from invoices: up to 50 invoices at a time; import a document set: up to 50 files and 100 MB; files uploaded to the assistant: up to 10 MB.
 
 ## Steps
 
-[Create a request with the AI assistant](how-to/create-draft.md)
+[Create with assistant](how-to/create-draft.md)
 
 1. Check that the [AI Assistant is enabled for your role](../../troubleshooting/assistant/tools-enabled.md).
    The top of the page has a ✨ "AI Assistant" button (or a floating bubble in the corner of the screen). If neither is present, the assistant is not enabled for you.
@@ -48,7 +48,7 @@ Use the chat window and the /hoa-don, /ban-ke, and /nhap-tay skills to create a 
       ![Assistant tools section expanded (38 tools): (2) Search tools field, (3) Select all tools checkbox and Sensitive labels, the Requests and tasks, Read files, Lookup, Reports, Notification center, Compose requests, and Approvals groups; (4) Save button next to Discard changes](/static/img/enable-assistant-tools.webp)
    3. Select individual tools, a group checkbox, or **Select all tools** (3). Tools labeled **Sensitive** (3) change data and always ask the user for confirmation in the chat window; **Reconcile requests** is only for operators and administrators.
    4. Click **Save** (4) ("Assistant tools saved."), or **Discard changes** to discard unsaved selections.
-3. [Create a request with the AI assistant](how-to/create-draft.md)
+3. [Create with assistant](how-to/create-draft.md)
    1. Click the ✨ **AI Assistant** button at the top of the page (or the floating bubble, depending on the layout) to open the chat window, "How can I help you?".
    2. Select the **Create request from invoices** (/hoa-don), **Create request from statement and invoices** (/ban-ke), or **Create request through Q&A** (/nhap-tay, when no files are available) suggestion; or click **+** → **Skills**, or type / in the chat input. The command is added to the input; add more instructions if needed, then send.
    3. Attach files using **+** → **Attach files**, or drag and drop them into the chat window (up to 10 MB per file; files are kept temporarily for 24 hours).
@@ -63,8 +63,8 @@ Use the chat window and the /hoa-don, /ban-ke, and /nhap-tay skills to create a 
 - "Could not load assistant tools": the assistant service is not responding or you do not have permission to manage it; click **Retry**.
 - Enabling a tool does not grant anyone additional permissions: the application still checks each user's permissions for every action.
 
-### [Create a request with the AI assistant](how-to/create-draft.md)
+### [Create with assistant](how-to/create-draft.md)
 
-- "Could not create the request. The file may have expired" or the file is no longer available after 24 hours: drop the file into the chat window again. "Request created, but the invoice file could not be attached": upload the invoice to the request. More than 50 files are pending in a chat window: attach some to a request or start a **New conversation**. See [Document upload limits](../../reference/extraction/file-limits.md).
+- "Could not create the request. The file may have expired" or the file is no longer available after 24 hours: drop the file into the chat window again. "Request created, but the invoice file could not be attached": upload the invoice to the request. More than 50 files are pending in a chat window: attach some to a request or start a **New conversation**. See [Upload limits](../../reference/extraction/file-limits.md).
 - If the statement has more than 50 rows, the assistant asks you to split it into multiple requests.
-- "AI model not configured" or "This AI model cannot run the assistant": contact your administrator ([Choose an AI model for the assistant](../admin/how-to/set-assistant-model.md)).
+- "AI model not configured" or "This AI model cannot run the assistant": contact your administrator ([Choose assistant model](../admin/how-to/set-assistant-model.md)).

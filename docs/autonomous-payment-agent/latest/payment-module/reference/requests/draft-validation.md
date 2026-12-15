@@ -1,13 +1,13 @@
 ---
-title: "Conditions for proceeding in the request creation flow"
+title: "Step validation"
 description: "Each step in the creation flow has required fields. If any are missing, clicking Continue displays “Please fix the fields marked below.”"
 id: draft-validation
-sidebar_label: Conditions for proceeding in the request creation flow
+sidebar_label: Step validation
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Conditions for proceeding in the request creation flow
+# Step validation
 
 Each step in the creation flow has required fields. If any are missing, clicking Continue displays “Please fix the fields marked below.”
 
@@ -24,7 +24,7 @@ Required fields depend on the request type configuration. The example below uses
 
 ## Used in these guides
 
-- [Reconcile documents for an expense](../../guides/reconciliation/how-to/check-expense.md) — For request types with reconciliation enabled, click Reconcile on an expense line (or Bulk reconcile) and review the results. The system also runs reconciliation automatically at certain points.
+- [Reconcile an expense](../../guides/reconciliation/how-to/check-expense.md) — For request types with reconciliation enabled, click Reconcile on an expense line (or Bulk reconcile) and review the results. The system also runs reconciliation automatically at certain points.
 - [Apply allocations to all expenses](../../guides/requests/how-to/apply-expense-defaults.md) — In the Expense report step, open Apply to all expenses, select a budget item, cost center (and project), then click Apply.
 - [Create a request and complete it through the Review step](../../guides/requests/how-to/create-draft.md) — After opening a new request, add expenses in Expense report, enter the payment details, then proceed to the Review step.
 - [Open a new request and complete the Overview step](../../guides/requests/how-to/start-draft.md) — Click Create payment request, complete the Overview step, then click Continue to proceed to Expense report.

@@ -1,13 +1,13 @@
 ---
-title: "Choose an AI Model for Document Processing"
+title: "Choose document model"
 description: "In AI Settings, open the Document Processing tab, choose Autonomous Payment Agent - Payment module AI or Your AI Provider (provider, model, API key), then click Save to validate and apply your selection."
 id: set-document-model
-sidebar_label: Choose an AI Model for Document Processing
+sidebar_label: Choose document model
 sidebar_position: 10
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Choose an AI Model for Document Processing
+# Choose document model
 
 In AI Settings, open the Document Processing tab, choose Autonomous Payment Agent - Payment module AI or Your AI Provider (provider, model, API key), then click Save to validate and apply your selection.
 
@@ -34,4 +34,4 @@ In AI Settings, open the Document Processing tab, choose Autonomous Payment Agen
 
 ## Used in these guides
 
-- [Choose AI for invoice reading and document processing](../set-document-model.md) — For admins who want to choose an AI model to read invoices, split document packages, and check reconciliation rules: Autonomous Payment Agent - Payment module AI or the company's AI account.
+- [Document AI model](../set-document-model.md) — For admins who want to choose an AI model to read invoices, split document packages, and check reconciliation rules: Autonomous Payment Agent - Payment module AI or the company's AI account.

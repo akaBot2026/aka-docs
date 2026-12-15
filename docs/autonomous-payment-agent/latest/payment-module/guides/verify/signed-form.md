@@ -1,13 +1,13 @@
 ---
-title: "Verify a payment form has a valid signature"
+title: "Signature verification"
 description: "Recipients of PDF payment forms want to verify the form's digital signature."
 id: signed-form
-sidebar_label: Verify a payment form has a valid signature
+sidebar_label: Signature verification
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Verify a payment form has a valid signature
+# Signature verification
 
 Recipients of PDF payment forms want to verify the form's digital signature.
 

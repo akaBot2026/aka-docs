@@ -1,13 +1,13 @@
 ---
-title: "Write custom instructions for the assistant"
+title: "Write instructions"
 description: "In AI Settings, open the Assistant tab, expand Assistant Instructions, enter your organization’s notes (up to 4,000 characters), then click Save."
 id: set-assistant-instructions
-sidebar_label: Write custom instructions for the assistant
+sidebar_label: Write instructions
 sidebar_position: 8
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Write custom instructions for the assistant
+# Write instructions
 
 In AI Settings, open the Assistant tab, expand Assistant Instructions, enter your organization’s notes (up to 4,000 characters), then click Save.
 
@@ -22,4 +22,4 @@ In AI Settings, open the Assistant tab, expand Assistant Instructions, enter you
 
 ## Use these instructions when
 
-- [Tell the assistant how to address people and follow company policies](../set-assistant-instructions.md) — Administrators want to add organization-specific notes so the assistant uses the right names and tone and mentions relevant policies.
+- [Assistant instructions](../set-assistant-instructions.md) — Administrators want to add organization-specific notes so the assistant uses the right names and tone and mentions relevant policies.

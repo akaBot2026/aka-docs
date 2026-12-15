@@ -1,13 +1,13 @@
 ---
-title: "Compare budget with actual spending"
+title: "Plan vs. actual"
 description: "Users want to compare the budget plan with actual spending."
 id: review-budget
-sidebar_label: Compare budget with actual spending
+sidebar_label: Plan vs. actual
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Compare budget with actual spending
+# Plan vs. actual
 
 Users want to compare the budget plan with actual spending.
 
@@ -19,13 +19,13 @@ Budget Plan vs. Actual report.
 
 ## Ways to do this
 
-- [Open the Budget Plan vs. Actual report](how-to/review-budget.md) — In the sidebar, open Reports → Budget Plan vs. Actual, select a month range, and review the data by unit, budget item, or details.
+- [Open Plan vs. Actual](how-to/review-budget.md) — In the sidebar, open Reports → Budget Plan vs. Actual, select a month range, and review the data by unit, budget item, or details.
 
 ## Steps
 
-[Open the Budget Plan vs. Actual report](how-to/review-budget.md)
+[Open Plan vs. Actual](how-to/review-budget.md)
 
-1. [Open the Budget Plan vs. Actual report](how-to/review-budget.md)
+1. [Open Plan vs. Actual](how-to/review-budget.md)
    1. In the sidebar, open **Reports** (1).
       ![Budget Plan vs. Actual report: (1) Reports group in the sidebar, (2) Budget Plan vs. Actual item, (3) By Cost Center tab next to By Budget Item and Detailed Report, (4) month selector next to the Budget Item field; table with Opening balance, Used, In progress, Total budget, Cumulative total budget, Utilization %](/static/img/budget-vs-actual-payment-module.webp)
    2. Select **Budget Plan vs. Actual** (2) (the "Budget Plan vs. Actual report" page).

@@ -1,13 +1,13 @@
 ---
-title: "Create a payment request"
+title: "Creating a request"
 description: "The user wants to create a new payment request and save it as a draft."
 id: create-draft
-sidebar_label: Create a payment request
+sidebar_label: Creating a request
 sidebar_position: 7
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Create a payment request
+# Creating a request
 
 The user wants to create a new payment request and save it as a draft.
 
@@ -24,8 +24,8 @@ Start a new request from scratch, then enter the request details, expenses, and 
 ## Used in these guides
 
 - [Create a payment request from invoices in Invoice Management](../invoices/create-request.md) — The user wants to select multiple invoices already processed in Invoice Management and create a payment request, with each invoice as an expense.
-- [Select invoices and create a payment request](../invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create Payment Request, select a Request Type, and click Create Payment Request; each invoice becomes an expense in the draft.
-- [Autonomous Payment Agent - Payment module](../../overview.md) — Create, approve, and track payment requests; process incoming invoices, reconcile documents, and manage budgets with an AI assistant.
+- [Create from invoices](../invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create Payment Request, select a Request Type, and click Create Payment Request; each invoice becomes an expense in the draft.
+- [Payment module](../../overview.md) — Create, approve, and track payment requests; process incoming invoices, reconcile documents, and manage budgets with an AI assistant.
 
 ## Before you start
 
@@ -43,7 +43,7 @@ Start a new request from scratch, then enter the request details, expenses, and 
       ![Draft Step 1 Overview: (2) the Request Purpose field; Requester, Approving Unit, Budget Period, and Payee are pre-filled; (3) the Continue button](/static/img/start-draft-overview-payment-module.webp)
    3. Click **Continue** (3) to go to **2 Expense Breakdown**.
 2. [Create a request and complete it through the Review step](how-to/create-draft.md)
-   1. In **2 Expense Breakdown**, click **Add Expense** to add a line manually, or click the adjacent arrow to select an option: [Add an expense from an invoice](how-to/add-invoice-expense.md), [Import a document bundle as expense lines](how-to/import-bundle.md), or [Apply allocations to all expenses](how-to/apply-expense-defaults.md). You can also attach documents to the entire request with [Attach shared documents to the request](how-to/add-shared-documents.md).
+   1. In **2 Expense Breakdown**, click **Add Expense** to add a line manually, or click the adjacent arrow to select an option: [Add an expense from an invoice](how-to/add-invoice-expense.md), [Import a bundle](how-to/import-bundle.md), or [Apply allocations to all expenses](how-to/apply-expense-defaults.md). You can also attach documents to the entire request with [Attach shared documents to the request](how-to/add-shared-documents.md).
       ![Step 2 Expense Breakdown: (1) the Add Expense button and adjacent arrow menu with Add from Invoice, Import Document Bundle, Bulk Reconciliation, Apply to All Expenses, and Check Budget](/static/img/create-draft-expenses-payment-module.webp)
    2. For a manually added line, enter **Expense Description** and **Total Amount**. Expand the line to check **Allocation**: **Budget Item** (pre-filled with the first line's item or the first active item), **Cost Department** (pre-filled based on the Approving Unit), **Cost Project** (only if the budget is managed by project), and Employee. Attach an invoice using **Attach Invoice**.
    3. Click **Continue**. The draft is saved automatically as you make changes (the label next to the request type changes from "Saving..." to "Saved").

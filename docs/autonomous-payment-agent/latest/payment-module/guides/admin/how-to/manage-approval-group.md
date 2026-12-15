@@ -1,13 +1,13 @@
 ---
-title: "Add or Edit an Approval Group"
+title: "Edit approval groups"
 description: "In Approval Groups, click Add Approval Group, then add or remove members."
 id: manage-approval-group
-sidebar_label: Add or Edit an Approval Group
+sidebar_label: Edit approval groups
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Add or Edit an Approval Group
+# Edit approval groups
 
 In Approval Groups, click Add Approval Group, then add or remove members.
 
@@ -25,7 +25,7 @@ In Approval Groups, click Add Approval Group, then add or remove members.
 
 2. Click **Add Approval Group** (+ button, 2) and enter a **Name** and **Description**, then click **Save**; or use the group's **Actions** menu: **Add Users**, **Edit Approval Group**, **Delete Approval Group**.
 3. Select a group and click **Add Users** to add members; click the trash icon on a member's row to remove them from the group.
-4. Assign the group to a step in the **Approval Flow** tab of the request type ([Configure and publish a request type](../../config/how-to/publish-request-type.md)).
+4. Assign the group to a step in the **Approval Flow** tab of the request type ([Publish a request type](../../config/how-to/publish-request-type.md)).
 
 ## Troubleshooting
 
@@ -34,4 +34,4 @@ In Approval Groups, click Add Approval Group, then add or remove members.
 
 ## Used in these guides
 
-- [Manage approver groups](../manage-approval-group.md) — For administrators who want to change the approver for a step in an approval flow by editing the group's membership.
+- [Approval groups](../manage-approval-group.md) — For administrators who want to change the approver for a step in an approval flow by editing the group's membership.

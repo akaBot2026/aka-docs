@@ -1,13 +1,13 @@
 ---
 id: account-registration
-title: Account Registration
-sidebar_label: Account Registration
+title: Sign up
+sidebar_label: Sign up
 sidebar_position: 1
 description: Beginner-friendly guide to create a Autonomous Payment Agent account and choose the easiest sign-in option.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Account Registration
+# Sign up
 
 This guide helps you enter Autonomous Payment Agent for the first time. Most beginners should use **SSO sign-in** because it is the fastest and easiest option.
 

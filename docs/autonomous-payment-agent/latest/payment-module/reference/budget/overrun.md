@@ -1,13 +1,13 @@
 ---
-title: "Budget Overrun Rules"
+title: "Overrun rules"
 description: "Set Budget Check to Off, Warning, or Block for each request type. The default is Warning, and the Payment type is currently set to Warning."
 id: overrun
-sidebar_label: Budget Overrun Rules
+sidebar_label: Overrun rules
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Budget Overrun Rules
+# Overrun rules
 
 Set Budget Check to Off, Warning, or Block for each request type. The default is Warning, and the Payment type is currently set to Warning.
 

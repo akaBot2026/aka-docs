@@ -1,13 +1,13 @@
 ---
-title: "Invoices in Ready Status"
+title: "Invoice ready"
 description: "Invoices that have passed the checks (or been overridden or entered manually) are in Ready status and can be selected to create a payment request."
 id: invoice-ready
-sidebar_label: Invoices in Ready Status
+sidebar_label: Invoice ready
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Invoices in Ready Status
+# Invoice ready
 
 Invoices that have passed the checks (or been overridden or entered manually) are in Ready status and can be selected to create a payment request.
 
@@ -22,10 +22,10 @@ Invoices automatically progress through the statuses Received → Classifying �
 ## How to resolve
 
 - [Review check results and handle stopped invoices](../../guides/invoices/how-to/review-check.md) — Open the invoice and see which check stopped. Click Retry if it was Interrupted, or enter the invoice details manually and click Save if Manual Entry Required.
-- [Override invoice check results](../../guides/invoices/how-to/overrule-check.md) — For an invoice with Rejected or Interrupted status, click Override, enter a reason (optional), and confirm. The invoice proceeds, and the user who overrode it and the reason are recorded.
+- [Override a check](../../guides/invoices/how-to/overrule-check.md) — For an invoice with Rejected or Interrupted status, click Override, enter a reason (optional), and confirm. The invoice proceeds, and the user who overrode it and the reason are recorded.
 
 ## Used in these guides
 
-- [Select invoices and create a payment request](../../guides/invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create Payment Request, select a Request Type, and click Create Payment Request. Each invoice becomes an expense in the draft.
-- [Override invoice check results](../../guides/invoices/how-to/overrule-check.md) — For an invoice with Rejected or Interrupted status, click Override, enter a reason (optional), and confirm. The invoice proceeds, and the user who overrode it and the reason are recorded.
+- [Create from invoices](../../guides/invoices/how-to/create-request.md) — Select the Ready invoices in Invoice Management, click Create Payment Request, select a Request Type, and click Create Payment Request. Each invoice becomes an expense in the draft.
+- [Override a check](../../guides/invoices/how-to/overrule-check.md) — For an invoice with Rejected or Interrupted status, click Override, enter a reason (optional), and confirm. The invoice proceeds, and the user who overrode it and the reason are recorded.
 - [Review check results and handle stopped invoices](../../guides/invoices/how-to/review-check.md) — Open the invoice and see which check stopped. Click Retry if it was Interrupted, or enter the invoice details manually and click Save if Manual Entry Required.

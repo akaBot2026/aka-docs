@@ -1,13 +1,13 @@
 ---
-title: "Choose which notifications to receive"
+title: "Set notifications"
 description: "In Personal Profile, on the Notifications tab, turn each notification type on or off; changes are saved immediately."
 id: set-notifications
-sidebar_label: Choose which notifications to receive
+sidebar_label: Set notifications
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Choose which notifications to receive
+# Set notifications
 
 In Personal Profile, on the Notifications tab, turn each notification type on or off; changes are saved immediately.
 
@@ -21,4 +21,4 @@ In Personal Profile, on the Notifications tab, turn each notification type on or
 
 ## Used in these guides
 
-- [Change the notifications I receive](../set-notifications.md) — For users who want to disable some notification types or enable others.
+- [Notifications](../set-notifications.md) — For users who want to disable some notification types or enable others.

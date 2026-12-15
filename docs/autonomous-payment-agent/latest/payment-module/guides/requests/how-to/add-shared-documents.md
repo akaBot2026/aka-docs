@@ -1,13 +1,13 @@
 ---
-title: "Attach shared documents to the entire request"
+title: "Attach shared docs"
 description: "At the Expense Details step, click Shared documents and attach files that apply to every expense line."
 id: add-shared-documents
-sidebar_label: Attach shared documents to the entire request
+sidebar_label: Attach shared docs
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Attach shared documents to the entire request
+# Attach shared docs
 
 At the Expense Details step, click Shared documents and attach files that apply to every expense line.
 
@@ -30,5 +30,5 @@ At the Expense Details step, click Shared documents and attach files that apply 
 
 ## Used in these guides
 
-- [Attach shared documents to a request](../add-documents.md) — Users want to attach a contract, quotation, or payment notification that applies to every expense line in the request.
+- [Shared documents](../add-documents.md) — Users want to attach a contract, quotation, or payment notification that applies to every expense line in the request.
 - [Create a request and complete it through the Review step](create-draft.md) — After opening a new request, add expenses in Expense Details, enter payment information, and continue to the Review step.

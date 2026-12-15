@@ -1,13 +1,13 @@
 ---
-title: "Watch someone else's request"
+title: "Following requests"
 description: "Users want to receive updates and quickly find a request that isn't theirs."
 id: watch-request
-sidebar_label: Watch someone else's request
+sidebar_label: Following requests
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Watch someone else's request
+# Following requests
 
 Users want to receive updates and quickly find a request that isn't theirs.
 

@@ -1,13 +1,13 @@
 ---
-title: "Enable/disable invoice sources and save settings"
+title: "Turn sources on/off"
 description: "In Administration → Incoming Invoices, select the unit scope, enable or disable each source, configure formats and file size limits, enable checks on the e-Invoice Portal, set sync frequencies, and click Save changes."
 id: configure
-sidebar_label: Enable/disable invoice sources and save settings
+sidebar_label: Turn sources on/off
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Enable/disable invoice sources and save settings
+# Turn sources on/off
 
 In Administration → Incoming Invoices, select the unit scope, enable or disable each source, configure formats and file size limits, enable checks on the e-Invoice Portal, set sync frequencies, and click Save changes.
 
@@ -27,7 +27,7 @@ In Administration → Incoming Invoices, select the unit scope, enable or disabl
 ## Troubleshooting
 
 - Which settings apply to the whole organization and which are unit-specific: [Invoice source settings: organization-wide or unit-specific](../../../reference/invoice-sources/unit-scope.md).
-- Enabling a source alone is not enough to receive invoices through email, the e-Invoice Portal, AkaConnect, or Autonomous Payment Agent: you must also configure a mailbox or account. See [Add a mailbox to receive invoices via IMAP](connect-mailbox.md), [Download invoices periodically from the General Department of Taxation e-Invoice Portal](connect-tax-portal.md), [Connect a Gmail/Outlook mailbox via AkaConnect](connect-akaconnect.md), and [Connect an Autonomous Payment Agent account using an API key](connect-akapay.md).
+- Enabling a source alone is not enough to receive invoices through email, the e-Invoice Portal, AkaConnect, or Autonomous Payment Agent: you must also configure a mailbox or account. See [Add a mailbox to receive invoices via IMAP](connect-mailbox.md), [Download invoices periodically from the General Department of Taxation e-Invoice Portal](connect-tax-portal.md), [Connect AkaConnect](connect-akaconnect.md), and [Connect APA account](connect-akapay.md).
 
 
 ## Notes
@@ -37,7 +37,7 @@ In Administration → Incoming Invoices, select the unit scope, enable or disabl
 
 ## Result
 
-- [User Upload source is enabled](../../../troubleshooting/invoice-sources/upload-enabled.md) — The User Upload invoice source is enabled, so users can upload invoice files to the Invoice Management page.
+- [User Upload enabled](../../../troubleshooting/invoice-sources/upload-enabled.md) — The User Upload invoice source is enabled, so users can upload invoice files to the Invoice Management page.
 
 ## Feature used
 
@@ -46,5 +46,5 @@ In Administration → Incoming Invoices, select the unit scope, enable or disabl
 ## Used in these guides
 
 - [Enable/disable incoming invoice sources](../configure.md) — For administrators who want to choose which sources feed invoices into Invoice Management (upload, email, e-Invoice Portal, AkaConnect, Autonomous Payment Agent) and configure formats, sync frequency, and checks on the e-Invoice Portal.
-- [Upload invoice files to Invoice Management](../../invoices/how-to/upload.md) — In Invoice Management, click Upload on the User Upload card, select an XML/PDF/image or ZIP file, and click Upload; the system automatically reads each invoice.
-- [User Upload source is enabled](../../../troubleshooting/invoice-sources/upload-enabled.md) — The User Upload invoice source is enabled, so users can upload invoice files to the Invoice Management page.
+- [Upload invoices](../../invoices/how-to/upload.md) — In Invoice Management, click Upload on the User Upload card, select an XML/PDF/image or ZIP file, and click Upload; the system automatically reads each invoice.
+- [User Upload enabled](../../../troubleshooting/invoice-sources/upload-enabled.md) — The User Upload invoice source is enabled, so users can upload invoice files to the Invoice Management page.

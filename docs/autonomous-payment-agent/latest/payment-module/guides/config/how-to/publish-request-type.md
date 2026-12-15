@@ -1,13 +1,13 @@
 ---
-title: "Configure and publish a request type"
+title: "Publish a request type"
 description: "Open a request type, edit its tabs, and click Save and then Publish. If publishing fails, a list of issues to fix is displayed."
 id: publish-request-type
-sidebar_label: Configure and publish a request type
+sidebar_label: Publish a request type
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Configure and publish a request type
+# Publish a request type
 
 Open a request type, edit its tabs, and click Save and then Publish. If publishing fails, a list of issues to fix is displayed.
 
@@ -28,7 +28,7 @@ Open a request type, edit its tabs, and click Save and then Publish. If publishi
 
    ![Edit request type TT · Payment page: Published v1 label, History button, (8) Publish button; (3) tab bar with Settings, Request Flow, Approval Flow, Payment Request Form; Settings tab open to Identity](/static/img/request-type-editor-payment-module.webp)
 
-4. In the **Request Flow** tab (tab bar, 3), open each requester step (Overview, Expense Breakdown, Payment, Review) to edit it. The Expense Breakdown step has field groups, a "Required Documents" section (each document type has a **Required** checkbox; documents required by a reconciliation rule are always required), and a **Reconciliation** section with the **Enable Reconciliation** toggle, **Add Rule**, **Add Shared Rule**, and **Copy from Request Type** buttons (shared rules: [Create and edit shared reconciliation rules](manage-reconciliation-rule.md)).
+4. In the **Request Flow** tab (tab bar, 3), open each requester step (Overview, Expense Breakdown, Payment, Review) to edit it. The Expense Breakdown step has field groups, a "Required Documents" section (each document type has a **Required** checkbox; documents required by a reconciliation rule are always required), and a **Reconciliation** section with the **Enable Reconciliation** toggle, **Add Rule**, **Add Shared Rule**, and **Copy from Request Type** buttons (shared rules: [Edit shared rules](manage-reconciliation-rule.md)).
 5. In the **Approval Flow** tab (tab bar, 3), arrange the steps (each step is assigned to an approval group and must have a name); you can also click **Copy from…** to copy from another request type. Under **Advanced Settings** for a step, enable **Skip when the approver is the requester** or **Adjust Budget Allocation** (the approver for that step can edit the allocation; see [Adjust budget allocation during approval](../../approvals/how-to/adjust-allocation.md)).
 6. In the **Payment Request Form** tab (tab bar, 3), design the printed form. This tab has its own **Save** button for the layout.
 7. Click **Save** at the top of the page to save your current edits as a draft (the page displays "Unpublished changes" when the draft differs from the published version). **Discard Changes** reverts the request type to its latest published version and cannot be undone.
@@ -36,12 +36,12 @@ Open a request type, edit its tabs, and click Save and then Publish. If publishi
 
 ## Troubleshooting
 
-- Publishing is rejected: see [Request type publishing requirements](../../../reference/config/publish-validation.md); no version is saved. To revert to an older version, see [Restore a request type version](restore-request-type.md).
+- Publishing is rejected: see [Request type publishing requirements](../../../reference/config/publish-validation.md); no version is saved. To revert to an older version, see [Restore a version](restore-request-type.md).
 
 
 ## Used in these guides
 
-- [Configure and publish a request type](../publish-request-type.md) — For administrators who want to create or change a request type and make it available for use.
-- [Add or edit an approval group](../../admin/how-to/manage-approval-group.md) — In Approval Groups, click Add Approval Group, then add or remove members.
+- [Request types](../publish-request-type.md) — For administrators who want to create or change a request type and make it available for use.
+- [Edit approval groups](../../admin/how-to/manage-approval-group.md) — In Approval Groups, click Add Approval Group, then add or remove members.
 - [Adjust budget allocation during approval](../../approvals/how-to/adjust-allocation.md) — In a request awaiting your approval, open an expense row in Expense Breakdown, click Edit Allocation, change the account, department, or project, and then click Save.
-- [Create and edit shared reconciliation rules](manage-reconciliation-rule.md) — Go to Configuration → Shared Rules: click Add Shared Rule (Code, Name, Validation Instructions), Edit, Archive, or Restore; link the rule to a request type in the Request Flow tab.
+- [Edit shared rules](manage-reconciliation-rule.md) — Go to Configuration → Shared Rules: click Add Shared Rule (Code, Name, Validation Instructions), Edit, Archive, or Restore; link the rule to a request type in the Request Flow tab.

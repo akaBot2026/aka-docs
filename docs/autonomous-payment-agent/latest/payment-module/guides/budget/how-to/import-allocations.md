@@ -1,19 +1,19 @@
 ---
-title: "Import Budget Allocations from Excel"
+title: "Import from Excel"
 description: "In Budget Allocation, download the template, fill it in, click Import from Excel, review the preview, then click Apply."
 id: import-allocations
-sidebar_label: Import Budget Allocations from Excel
+sidebar_label: Import from Excel
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Import Budget Allocations from Excel
+# Import from Excel
 
 In Budget Allocation, download the template, fill it in, click Import from Excel, review the preview, then click Apply.
 
 ## Before you begin
 
-- **[Budget allocation import rules](../../../reference/budget/allocation-rules.md)**\
+- **[Allocation import rules](../../../reference/budget/allocation-rules.md)**\
   Amounts must be non-negative; each combination can appear only once per batch; a batch can contain up to 5000 rows; notes can contain up to 1024 characters.
 
 
@@ -29,10 +29,10 @@ In Budget Allocation, download the template, fill it in, click Import from Excel
 
 ## Troubleshooting
 
-- Row-level error messages: required fields; period must use the MM-YYYY format; no active item with this name; no unit with this code or name; no active project with this name; amount must be ≥ 0; note can contain up to 1024 characters; multiple records have the same name; combination duplicates a row above. See also [Budget allocation import rules](../../../reference/budget/allocation-rules.md).
+- Row-level error messages: required fields; period must use the MM-YYYY format; no active item with this name; no unit with this code or name; no active project with this name; amount must be ≥ 0; note can contain up to 1024 characters; multiple records have the same name; combination duplicates a row above. See also [Allocation import rules](../../../reference/budget/allocation-rules.md).
 
 
 ## Used in these guides
 
 - [Import budget allocations using Excel](../import-allocations.md) — For users who want to bulk import budget allocations from an Excel file.
-- [Allocate a budget for a period](allocate.md) — Under Budget Management → Budget Allocation, select the year, month, unit (and project), then click Allocate to enter amounts by item and unit.
+- [Allocate a budget](allocate.md) — Under Budget Management → Budget Allocation, select the year, month, unit (and project), then click Allocate to enter amounts by item and unit.

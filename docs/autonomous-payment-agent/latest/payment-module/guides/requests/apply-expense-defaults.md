@@ -1,13 +1,13 @@
 ---
-title: "Apply the Same Budget Item and Cost Center to All Expenses"
+title: "Bulk allocation"
 description: "The creator wants every expense line on a request to use the same Budget Item, Cost Center (and Project), without selecting each line individually."
 id: apply-expense-defaults
-sidebar_label: Apply the Same Budget Item and Cost Center to All Expenses
+sidebar_label: Bulk allocation
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Apply the Same Budget Item and Cost Center to All Expenses
+# Bulk allocation
 
 The creator wants every expense line on a request to use the same Budget Item, Cost Center (and Project), without selecting each line individually.
 

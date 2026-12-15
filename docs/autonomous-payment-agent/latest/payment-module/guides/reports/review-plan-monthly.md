@@ -1,13 +1,13 @@
 ---
-title: "View the Monthly Budget Plan"
+title: "Monthly budget plan"
 description: "Users want to view the budget allocated for each month of the year, by unit or budget item."
 id: review-plan-monthly
-sidebar_label: View the Monthly Budget Plan
+sidebar_label: Monthly budget plan
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# View the Monthly Budget Plan
+# Monthly budget plan
 
 Users want to view the budget allocated for each month of the year, by unit or budget item.
 
@@ -19,13 +19,13 @@ The Monthly Budget Plan report shows planned (allocated) amounts only; it does n
 
 ## Ways to do this
 
-- [Open the Monthly Budget Plan report](how-to/review-plan-monthly.md) — In the sidebar, open Reports → Monthly Budget Plan, select a year, and view the amounts allocated for each month by unit or budget item.
+- [Open Monthly Budget Plan](how-to/review-plan-monthly.md) — In the sidebar, open Reports → Monthly Budget Plan, select a year, and view the amounts allocated for each month by unit or budget item.
 
 ## Steps
 
-[Open the Monthly Budget Plan report](how-to/review-plan-monthly.md)
+[Open Monthly Budget Plan](how-to/review-plan-monthly.md)
 
-1. [Open the Monthly Budget Plan report](how-to/review-plan-monthly.md)
+1. [Open Monthly Budget Plan](how-to/review-plan-monthly.md)
    1. In the sidebar, open **Reports** (desktop only).
    2. Select **Monthly Budget Plan** (2) (the "Monthly Budget Plan report" page summarizes the budget plan by budget item or organizational unit for each month).
       ![Monthly Budget Plan report: (2) Monthly Budget Plan item in the sidebar, (3) By Cost Center tab and Year field next to the Budget Item field; table with January through December and Total](/static/img/plan-monthly-payment-module.webp)
@@ -35,6 +35,6 @@ The Monthly Budget Plan report shows planned (allocated) amounts only; it does n
 
 ## Troubleshooting
 
-### [Open the Monthly Budget Plan report](how-to/review-plan-monthly.md)
+### [Open Monthly Budget Plan](how-to/review-plan-monthly.md)
 
-- "No data for this period.": No allocations for the selected year match the filters. Change the year or clear the filters, or allocate a budget in [Allocate a budget for a period](../budget/how-to/allocate.md).
+- "No data for this period.": No allocations for the selected year match the filters. Change the year or clear the filters, or allocate a budget in [Allocate a budget](../budget/how-to/allocate.md).

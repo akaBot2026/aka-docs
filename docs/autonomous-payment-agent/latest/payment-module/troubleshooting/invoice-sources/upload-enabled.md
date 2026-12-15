@@ -1,13 +1,13 @@
 ---
-title: "User Upload Source Is Enabled"
+title: "User Upload enabled"
 description: "The User Upload invoice source is enabled, so users can upload invoice files to the Invoice Management page."
 id: upload-enabled
-sidebar_label: User Upload Source Is Enabled
+sidebar_label: User Upload enabled
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# User Upload Source Is Enabled
+# User Upload enabled
 
 The User Upload invoice source is enabled, so users can upload invoice files to the Invoice Management page.
 
@@ -19,9 +19,9 @@ This source is enabled by default. This is an organization-wide setting, not con
 
 ## How to fix
 
-- [Enable/disable invoice sources and save settings](../../guides/invoice-sources/how-to/configure.md) — In Admin → Incoming Invoices, select the unit scope, enable/disable each source, adjust the format, size, checks on the e-Invoice Portal, and frequency, then click Save changes.
+- [Turn sources on/off](../../guides/invoice-sources/how-to/configure.md) — In Admin → Incoming Invoices, select the unit scope, enable/disable each source, adjust the format, size, checks on the e-Invoice Portal, and frequency, then click Save changes.
 
 ## Used in these guides
 
-- [Enable/disable invoice sources and save settings](../../guides/invoice-sources/how-to/configure.md) — In Admin → Incoming Invoices, select the unit scope, enable/disable each source, adjust the format, size, checks on the e-Invoice Portal, and frequency, then click Save changes.
-- [Upload invoice files to Invoice Management](../../guides/invoices/how-to/upload.md) — In Invoice Management, click Upload on the User Upload card, select an XML/PDF/image or ZIP file, then click Upload; the system automatically reads each invoice.
+- [Turn sources on/off](../../guides/invoice-sources/how-to/configure.md) — In Admin → Incoming Invoices, select the unit scope, enable/disable each source, adjust the format, size, checks on the e-Invoice Portal, and frequency, then click Save changes.
+- [Upload invoices](../../guides/invoices/how-to/upload.md) — In Invoice Management, click Upload on the User Upload card, select an XML/PDF/image or ZIP file, then click Upload; the system automatically reads each invoice.

@@ -13,9 +13,9 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
 
 ## Before you start
 
-- **[Cannot delete or disable while still in use](../../../reference/admin/directory-delete-guards.md)**\
+- **[Deletion limits](../../../reference/admin/directory-delete-guards.md)**\
   Units with child units, members, requests, or allocations cannot be deleted; groups with members or currently used by a request type cannot be deleted.
-- **[User roles and permissions](../../../reference/access/roles.md)**\
+- **[Roles and permissions](../../../reference/access/roles.md)**\
   Autonomous Payment Agent - Payment module has three roles: Member, Operator, and Administrator. Unit heads have additional permissions over their unit. The table below lists what each role can do.
 
 
@@ -39,7 +39,7 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
 
 ## Troubleshooting
 
-- Email verification fails: "Unable to verify this email. Please try again." You cannot disable the account owner, department head, or last administrator: see [Cannot delete or disable while still in use](../../../reference/admin/directory-delete-guards.md).
+- Email verification fails: "Unable to verify this email. Please try again." You cannot disable the account owner, department head, or last administrator: see [Deletion limits](../../../reference/admin/directory-delete-guards.md).
 
 
 ## See also
@@ -49,4 +49,4 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
 
 ## Used in these guides
 
-- [Invite a new user to Autonomous Payment Agent - Payment module](../invite-user.md) — For administrators who want to give a colleague access to Autonomous Payment Agent - Payment module.
+- [User access](../invite-user.md) — For administrators who want to give a colleague access to Autonomous Payment Agent - Payment module.

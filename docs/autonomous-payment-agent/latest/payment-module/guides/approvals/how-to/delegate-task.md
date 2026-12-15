@@ -1,19 +1,19 @@
 ---
-title: "Delegate a task to someone else"
+title: "Delegate a task"
 description: "Open the request, click Delegate, select a recipient, and click Confirm."
 id: delegate-task
-sidebar_label: Delegate a task to someone else
+sidebar_label: Delegate a task
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Delegate a task to someone else
+# Delegate a task
 
 Open the request, click Delegate, select a recipient, and click Confirm.
 
 ## Before you begin
 
-- **[Rules for approving, rejecting, returning, and delegating](../../../reference/approvals/action-rules.md)**\
+- **[Approval action rules](../../../reference/approvals/action-rules.md)**\
   Returning a request requires a reason; delegating requires selecting another recipient; rejecting does not require a reason; approving may require a signature.
 
 
@@ -27,10 +27,10 @@ Open the request, click Delegate, select a recipient, and click Confirm.
 
 ## Troubleshooting
 
-- Delegation is rejected if you delegate to yourself, someone already assigned to that step, or someone who is not in the directory. See [Rules for approving, rejecting, returning, and delegating](../../../reference/approvals/action-rules.md).
+- Delegation is rejected if you delegate to yourself, someone already assigned to that step, or someone who is not in the directory. See [Approval action rules](../../../reference/approvals/action-rules.md).
 
 
 ## Used in these guides
 
 - [Assign an approval task to someone else](../delegate-task.md) — The approver is unavailable or not responsible for the task and wants to reassign it to someone else.
-- [Approve an assigned task](approve-task.md) — Open Tasks and click Approve on the row, or open the request and click Approve in the Your task card; if signing is required, sign with your signing password.
+- [Approve a task](approve-task.md) — Open Tasks and click Approve on the row, or open the request and click Approve in the Your task card; if signing is required, sign with your signing password.

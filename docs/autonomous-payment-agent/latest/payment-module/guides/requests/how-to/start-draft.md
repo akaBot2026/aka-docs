@@ -1,13 +1,13 @@
 ---
-title: "Start a New Request and Complete the Overview Step"
+title: "Start a request"
 description: "Click Create Payment Request, complete the Overview step, then click Continue to go to Expense Breakdown."
 id: start-draft
-sidebar_label: Start a New Request and Complete the Overview Step
+sidebar_label: Start a request
 sidebar_position: 10
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Start a New Request and Complete the Overview Step
+# Start a request
 
 Click Create Payment Request, complete the Overview step, then click Continue to go to Expense Breakdown.
 
@@ -32,9 +32,9 @@ Click Create Payment Request, complete the Overview step, then click Continue to
 
 ## Result
 
-- [Opening a draft request](../../../troubleshooting/requests/draft-open.md) — A request is in Draft status in the creation flow and has a document number.
+- [Draft request created](../../../troubleshooting/requests/draft-open.md) — A request is in Draft status in the creation flow and has a document number.
 
 ## Used in these guides
 
 - [Create a request and complete it through the Review step](create-draft.md) — After starting a new request, add expenses in Expense Breakdown, enter payment details, and proceed to the Review step.
-- [Opening a draft request](../../../troubleshooting/requests/draft-open.md) — A request is in Draft status in the creation flow and has a document number.
+- [Draft request created](../../../troubleshooting/requests/draft-open.md) — A request is in Draft status in the creation flow and has a document number.

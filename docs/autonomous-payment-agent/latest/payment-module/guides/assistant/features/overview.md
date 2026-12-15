@@ -11,4 +11,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the features section.
 
-- [AI assistant skills](skills.md)
+- [Assistant skills](skills.md)

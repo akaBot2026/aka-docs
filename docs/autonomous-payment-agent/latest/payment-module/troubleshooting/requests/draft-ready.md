@@ -1,13 +1,13 @@
 ---
-title: "Draft Request Ready to Submit"
+title: "Ready to submit"
 description: "On the Review step, the request shows the \"Ready to submit\" status, with no blocking checks remaining."
 id: draft-ready
-sidebar_label: Draft Request Ready to Submit
+sidebar_label: Ready to submit
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Draft Request Ready to Submit
+# Ready to submit
 
 On the Review step, the request shows the "Ready to submit" status, with no blocking checks remaining.
 

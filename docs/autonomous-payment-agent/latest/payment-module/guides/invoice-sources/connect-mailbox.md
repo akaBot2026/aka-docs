@@ -1,13 +1,13 @@
 ---
-title: "Receive invoices through an email mailbox (IMAP)"
+title: "IMAP mailbox"
 description: "An administrator wants the system to automatically read invoice attachments from the organization's invoice-receiving mailbox via IMAP using an app password or OAuth."
 id: connect-mailbox
-sidebar_label: Receive invoices through an email mailbox (IMAP)
+sidebar_label: IMAP mailbox
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Receive invoices through an email mailbox (IMAP)
+# IMAP mailbox
 
 An administrator wants the system to automatically read invoice attachments from the organization's invoice-receiving mailbox via IMAP using an app password or OAuth.
 

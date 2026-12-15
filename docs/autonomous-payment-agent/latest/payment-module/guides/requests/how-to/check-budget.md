@@ -1,13 +1,13 @@
 ---
-title: "Check budget before submitting"
+title: "Check the budget"
 description: "In the Expense Report step, select Check budget to see whether expenses exceed the allocation."
 id: check-budget
-sidebar_label: Check budget before submitting
+sidebar_label: Check the budget
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Check budget before submitting
+# Check the budget
 
 In the Expense Report step, select Check budget to see whether expenses exceed the allocation.
 
@@ -22,7 +22,7 @@ In the Expense Report step, select Check budget to see whether expenses exceed t
 
 ## Notes
 
-- **[Budget overrun rules](../../../reference/budget/overrun.md)**\
+- **[Overrun rules](../../../reference/budget/overrun.md)**\
   For each request type, set Budget check to Off, Warning, or Block. The default is Warning, and the Payment type is currently set to Warning.
 
 ## Prerequisites
@@ -31,4 +31,4 @@ In the Expense Report step, select Check budget to see whether expenses exceed t
 
 ## Used in these guides
 
-- [Check whether expenses exceed the budget](../check-budget.md) — For users who want to know whether the request they are preparing exceeds the allocated budget.
+- [Budget check](../check-budget.md) — For users who want to know whether the request they are preparing exceeds the allocated budget.

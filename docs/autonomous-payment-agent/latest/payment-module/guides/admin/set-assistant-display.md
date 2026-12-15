@@ -1,13 +1,13 @@
 ---
-title: "Set the Default Assistant Opening Mode: Right Panel or Floating Bubble"
+title: "Default assistant display"
 description: "Administrators can choose how the assistant opens for the entire organization: in the Right Panel or as a draggable Floating Bubble."
 id: set-assistant-display
-sidebar_label: "Set the Default Assistant Opening Mode: Right Panel or Floating Bubble"
+sidebar_label: "Default assistant display"
 sidebar_position: 8
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Set the Default Assistant Opening Mode: Right Panel or Floating Bubble
+# Default assistant display
 
 Administrators can choose how the assistant opens for the entire organization: in the Right Panel or as a draggable Floating Bubble.
 
@@ -26,11 +26,11 @@ This is only the default; each user can choose a different option for themselves
 
 ## See also
 
-- [Choose how the assistant opens for me](../profile/set-assistant-display.md) — Users can choose to open the assistant in the Right Panel or as a Floating Bubble in their browser, overriding the organization default.
+- [My assistant display](../profile/set-assistant-display.md) — Users can choose to open the assistant in the Right Panel or as a Floating Bubble in their browser, overriding the organization default.
 
 ## Used in these guides
 
-- [Choose how the assistant opens for me](../profile/set-assistant-display.md) — Users can choose to open the assistant in the Right Panel or as a Floating Bubble in their browser, overriding the organization default.
+- [My assistant display](../profile/set-assistant-display.md) — Users can choose to open the assistant in the Right Panel or as a Floating Bubble in their browser, overriding the organization default.
 
 ## Steps
 

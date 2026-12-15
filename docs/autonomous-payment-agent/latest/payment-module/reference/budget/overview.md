@@ -12,4 +12,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 See the Budget section.
 
 - [Budget allocation entry rules](allocation-rules.md)
-- [Budget overrun rules](overrun.md)
+- [Overrun rules](overrun.md)

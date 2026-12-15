@@ -1,13 +1,13 @@
 ---
-title: "Scheduled Download of Incoming Invoices from the E-Invoice Portal"
+title: "E-Invoice portal"
 description: "An administrator wants the system to automatically download incoming invoices for a tax identification number from the General Department of Taxation E-Invoice Portal on a schedule."
 id: connect-tax-portal
-sidebar_label: Scheduled Download of Incoming Invoices from the E-Invoice Portal
+sidebar_label: E-Invoice portal
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Scheduled Download of Incoming Invoices from the E-Invoice Portal
+# E-Invoice portal
 
 An administrator wants the system to automatically download incoming invoices for a tax identification number from the General Department of Taxation E-Invoice Portal on a schedule.
 

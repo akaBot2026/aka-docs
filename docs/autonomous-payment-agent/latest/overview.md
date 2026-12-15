@@ -1,13 +1,13 @@
 ---
 id: overview
-title: Automation Payment Agent
+title: Overview
 sidebar_label: Overview
 sidebar_position: 1
 description: Learn how Automation Payment Agent matches accounts payable documents and manages payment requests from creation to confirmation.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# **Automation Payment Agent**
+# **Overview**
 
 Automation Payment Agent helps your business automate accounts payable from start to finish. It matches invoices with purchase orders and payment records. It also manages every payment request, from the moment it is created until the payment is confirmed.
 
@@ -43,7 +43,7 @@ You do not need technical knowledge to use Automation Payment Agent. Start with 
 
 If you are new, start here:
 
-- [Account Registration](./user-guide/getting-started/account-registration.md): create your account and sign in.
+- [Sign up](./user-guide/getting-started/account-registration.md): create your account and sign in.
 
 **If you match AP documents**, follow these pages in order:
 
@@ -54,12 +54,12 @@ If you are new, start here:
 **If you request payments**, follow these pages in order:
 
 1. [Upload an invoice](./payment-module/guides/invoices/upload.md): add the invoice you need to pay.
-2. [Create a request from an invoice](./payment-module/guides/invoices/create-request.md): start a payment request from that invoice. You can also [create a payment request](./payment-module/guides/requests/create-draft.md) from scratch or [create one with the AI assistant](./payment-module/guides/assistant/create-draft.md).
+2. [Create a request from an invoice](./payment-module/guides/invoices/create-request.md): start a payment request from that invoice. You can also [Creating a request](./payment-module/guides/requests/create-draft.md) from scratch or [create one with the AI assistant](./payment-module/guides/assistant/create-draft.md).
 3. [Allocate a budget](./payment-module/guides/budget/allocate.md): assign the budget the request will use.
 4. [Submit a payment request](./payment-module/guides/requests/submit.md): send the request for approval.
-5. [Find a request](./payment-module/guides/tracking/find-request.md): track the request's status.
+5. [Request tracking](./payment-module/guides/tracking/find-request.md): track the request's status.
 
 **If you approve payments**, use these pages:
 
 1. [Approve an assigned request](./payment-module/guides/approvals/approve-task.md): review and decide on requests assigned to you.
-2. [Find a request](./payment-module/guides/tracking/find-request.md): look up any request and its history.
+2. [Request tracking](./payment-module/guides/tracking/find-request.md): look up any request and its history.

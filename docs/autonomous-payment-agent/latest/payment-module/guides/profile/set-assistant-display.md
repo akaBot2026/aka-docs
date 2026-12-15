@@ -1,13 +1,13 @@
 ---
-title: "Choose how the assistant opens for me"
+title: "My assistant display"
 description: "Users want the assistant to open in the Right panel or as a Floating bubble in their browser, instead of using the organization default."
 id: set-assistant-display
-sidebar_label: Choose how the assistant opens for me
+sidebar_label: My assistant display
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Choose how the assistant opens for me
+# My assistant display
 
 Users want the assistant to open in the Right panel or as a Floating bubble in their browser, instead of using the organization default.
 

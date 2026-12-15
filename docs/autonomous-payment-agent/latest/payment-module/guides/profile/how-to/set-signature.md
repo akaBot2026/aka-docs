@@ -1,13 +1,13 @@
 ---
-title: "Set a signature and signing password in your profile"
+title: "Set a signature"
 description: "In Personal Profile, open the Signature tab to draw or upload a signature image and set a signing password for approvals."
 id: set-signature
-sidebar_label: Set a signature and signing password in your profile
+sidebar_label: Set a signature
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Set a signature and signing password in your profile
+# Set a signature
 
 In Personal Profile, open the Signature tab to draw or upload a signature image and set a signing password for approvals.
 

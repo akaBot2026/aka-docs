@@ -1,13 +1,13 @@
 ---
-title: "Select Invoices and Create a Payment Request"
+title: "Create from invoices"
 description: "Select Ready invoices in Invoice Management, click Create Payment Request, choose a Request Type, and click Create Payment Request. Each invoice becomes an expense item in the draft."
 id: create-request
-sidebar_label: Select Invoices and Create a Payment Request
+sidebar_label: Create from invoices
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Select Invoices and Create a Payment Request
+# Create from invoices
 
 Select Ready invoices in Invoice Management, click Create Payment Request, choose a Request Type, and click Create Payment Request. Each invoice becomes an expense item in the draft.
 
@@ -50,7 +50,7 @@ Select Ready invoices in Invoice Management, click Create Payment Request, choos
 
 ## See also
 
-- [Create a payment request](../../requests/create-draft.md) — For users who want to create a new payment request and save it as a draft.
+- [Creating a request](../../requests/create-draft.md) — For users who want to create a new payment request and save it as a draft.
 
 ## Used in these guides
 

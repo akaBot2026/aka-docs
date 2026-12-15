@@ -1,13 +1,13 @@
 ---
-title: "Connect a Gmail/Outlook mailbox via AkaConnect"
+title: "Connect AkaConnect"
 description: "Enable the AkaConnect connection, select a unit, click Add connection, and complete the Gmail or Outlook mailbox connection in the AkaConnect pop-up window."
 id: connect-akaconnect
-sidebar_label: Connect a Gmail/Outlook mailbox via AkaConnect
+sidebar_label: Connect AkaConnect
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Connect a Gmail/Outlook mailbox via AkaConnect
+# Connect AkaConnect
 
 Enable the AkaConnect connection, select a unit, click Add connection, and complete the Gmail or Outlook mailbox connection in the AkaConnect pop-up window.
 
@@ -43,5 +43,5 @@ Enable the AkaConnect connection, select a unit, click Add connection, and compl
 
 ## Used in these guides
 
-- [Receive invoices from Gmail/Outlook via AkaConnect](../connect-akaconnect.md) — For administrators who want to receive invoices attached to emails from a Gmail or Outlook mailbox connected through AkaConnect, without configuring IMAP.
-- [Enable/disable invoice sources and save settings](configure.md) — In Administration → Incoming Invoices, select the unit scope, enable/disable each source, configure formats, file size, e-Invoice Portal checks and sync frequency, then click Save changes.
+- [AkaConnect](../connect-akaconnect.md) — For administrators who want to receive invoices attached to emails from a Gmail or Outlook mailbox connected through AkaConnect, without configuring IMAP.
+- [Turn sources on/off](configure.md) — In Administration → Incoming Invoices, select the unit scope, enable/disable each source, configure formats, file size, e-Invoice Portal checks and sync frequency, then click Save changes.

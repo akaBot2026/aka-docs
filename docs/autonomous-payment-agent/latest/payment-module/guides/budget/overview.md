@@ -12,5 +12,5 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 See the budget section.
 
 - [Allocate budget](allocate.md)
-- [Import budget allocations from Excel](import-allocations.md)
+- [Allocation import](import-allocations.md)
 - [How-to guides](how-to/overview.md)

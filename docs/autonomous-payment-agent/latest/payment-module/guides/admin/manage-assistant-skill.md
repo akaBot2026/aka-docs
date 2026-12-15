@@ -1,13 +1,13 @@
 ---
-title: "Manage AI assistant skills"
+title: "Skill management"
 description: "Administrators can add, edit, disable, or restore a skill (a /command) so the assistant follows company procedures."
 id: manage-assistant-skill
-sidebar_label: Manage AI assistant skills
+sidebar_label: Skill management
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Manage AI assistant skills
+# Skill management
 
 Administrators can add, edit, disable, or restore a skill (a /command) so the assistant follows company procedures.
 
@@ -22,21 +22,21 @@ A skill is a sequence of steps written in natural language that uses enabled too
 
 ## Ways to do this
 
-- [Add or edit an assistant skill](how-to/manage-assistant-skill.md) — In AI Settings, on the Assistant tab, under Skills, click Add skill or the pencil icon to edit; use the toggle on each row to enable or disable a skill, restore it, or delete it.
+- [Edit assistant skills](how-to/manage-assistant-skill.md) — In AI Settings, on the Assistant tab, under Skills, click Add skill or the pencil icon to edit; use the toggle on each row to enable or disable a skill, restore it, or delete it.
 
 ## See also
 
-- [Enable the AI assistant and choose what it can do](enable-assistant-tools.md) — Administrators can enable the AI assistant for users and choose which tools (read files, look up information, create drafts, approve, and more) the assistant can use.
+- [AI assistant access](enable-assistant-tools.md) — Administrators can enable the AI assistant for users and choose which tools (read files, look up information, create drafts, approve, and more) the assistant can use.
 
 ## Used in these guides
 
-- [Enable the AI assistant and choose what it can do](enable-assistant-tools.md) — Administrators can enable the AI assistant for users and choose which tools (read files, look up information, create drafts, approve, and more) the assistant can use.
+- [AI assistant access](enable-assistant-tools.md) — Administrators can enable the AI assistant for users and choose which tools (read files, look up information, create drafts, approve, and more) the assistant can use.
 
 ## Steps
 
-[Add or edit an assistant skill](how-to/manage-assistant-skill.md)
+[Edit assistant skills](how-to/manage-assistant-skill.md)
 
-1. [Add or edit an assistant skill](how-to/manage-assistant-skill.md)
+1. [Edit assistant skills](how-to/manage-assistant-skill.md)
    1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop) and select the **Assistant** tab.
    2. Expand **Skills** (the 4 built-in skills are labeled **Available**; each row has an enable/disable toggle (2); if the assistant is missing a tool required by a skill, the row displays "Tools to enable:" (2), followed by the tool name).
       ![Expanded Skills section: four built-in skills (/ban-ke, /bao-cao, /hoa-don, /nhap-tay), each row has (2) an enable/disable toggle and a Tools to enable line; (3) the Add skill button and pencil icon for editing, next to the Restore defaults icon](/static/img/manage-assistant-skill.webp)

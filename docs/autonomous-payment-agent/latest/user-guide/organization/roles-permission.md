@@ -1,13 +1,13 @@
 ---
 id: roles-permissions
-title: Roles & Permissions
-sidebar_label: Roles & Permissions
+title: Roles and permissions
+sidebar_label: Roles and permissions
 sidebar_position: 4
 description: Beginner-friendly guide to roles, permissions, and safe access control in Autonomous Payment Agent.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Roles & Permissions
+# Roles and permissions
 
 Roles decide what each user can see and do in Autonomous Payment Agent. Permissions are the individual access rules inside a role.
 

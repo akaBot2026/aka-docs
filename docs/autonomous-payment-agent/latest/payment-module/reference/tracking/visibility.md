@@ -1,13 +1,13 @@
 ---
-title: "Who can view a request"
+title: "Request visibility"
 description: "Administrators, operators, creators, assignees, approvers, watchers, people in the relevant organizational-unit tree, and people the request is shared with can view it; others cannot."
 id: visibility
-sidebar_label: Who can view a request
+sidebar_label: Request visibility
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Who can view a request
+# Request visibility
 
 Administrators, operators, creators, assignees, approvers, watchers, people in the relevant organizational-unit tree, and people the request is shared with can view it; others cannot.
 
@@ -20,4 +20,4 @@ Viewing rules: administrators or operators; the creator; anyone currently or pre
 ## Used in these guides
 
 - [User roles and permissions for each role](../access/roles.md) — Autonomous Payment Agent - Payment module has three roles: Member, Operator, and Administrator. Unit heads have additional permissions for their own units. The table below lists what each role can do.
-- [Discuss and share a request](../../guides/approvals/how-to/discuss-request.md) — On the request details page, post in Discussions or click Share to let others view the request.
+- [Discuss or share](../../guides/approvals/how-to/discuss-request.md) — On the request details page, post in Discussions or click Share to let others view the request.

@@ -1,13 +1,13 @@
 ---
-title: "Import Budget Allocations from Excel"
+title: "Allocation import"
 description: "Users want to bulk import budget allocations from an Excel file."
 id: import-allocations
-sidebar_label: Import Budget Allocations from Excel
+sidebar_label: Allocation import
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Import Budget Allocations from Excel
+# Allocation import
 
 Users want to bulk import budget allocations from an Excel file.
 
@@ -19,18 +19,18 @@ Allocate by period, line item, and unit across multiple rows at once.
 
 ## Ways to do this
 
-- [Import budget allocations from Excel](how-to/import-allocations.md) — In Budget Allocations, download the template, fill it in, click Import from Excel, review the preview, then click Apply.
+- [Import from Excel](how-to/import-allocations.md) — In Budget Allocations, download the template, fill it in, click Import from Excel, review the preview, then click Apply.
 
 ## Before you start
 
-- **[Budget allocation import rules](../../reference/budget/allocation-rules.md)**\
+- **[Allocation import rules](../../reference/budget/allocation-rules.md)**\
   Amounts must be non-negative; each combination can appear only once in a batch; a batch can contain up to 5,000 rows; notes can contain up to 1,024 characters.
 
 ## Steps
 
-[Import budget allocations from Excel](how-to/import-allocations.md)
+[Import from Excel](how-to/import-allocations.md)
 
-1. [Import budget allocations from Excel](how-to/import-allocations.md)
+1. [Import from Excel](how-to/import-allocations.md)
    1. In the sidebar, under **Budget Management**, open **Budget Allocations**.
    2. Click the arrow next to **Allocate**, then select **Download template**.
    3. Fill in the template in Excel and save it (period in MM-YYYY format).
@@ -41,6 +41,6 @@ Allocate by period, line item, and unit across multiple rows at once.
 
 ## Troubleshooting
 
-### [Import budget allocations from Excel](how-to/import-allocations.md)
+### [Import from Excel](how-to/import-allocations.md)
 
-- Row-level error messages: required field; period must be in MM-YYYY format; no active line item with this name; no unit with this code or name; no active project with this name; amount must be ≥ 0; note can contain up to 1,024 characters; duplicate names; combination duplicates the row above. See also [Budget allocation import rules](../../reference/budget/allocation-rules.md).
+- Row-level error messages: required field; period must be in MM-YYYY format; no active line item with this name; no unit with this code or name; no active project with this name; amount must be ≥ 0; note can contain up to 1,024 characters; duplicate names; combination duplicates the row above. See also [Allocation import rules](../../reference/budget/allocation-rules.md).

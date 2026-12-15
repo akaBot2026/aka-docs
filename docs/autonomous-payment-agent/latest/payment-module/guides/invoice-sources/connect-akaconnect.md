@@ -1,13 +1,13 @@
 ---
-title: "Receive invoices from Gmail/Outlook via AkaConnect"
+title: "AkaConnect"
 description: "Admins want to receive invoice attachments from Gmail or Outlook mailboxes connected through AkaConnect, without configuring IMAP."
 id: connect-akaconnect
-sidebar_label: Receive invoices from Gmail/Outlook via AkaConnect
+sidebar_label: AkaConnect
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Receive invoices from Gmail/Outlook via AkaConnect
+# AkaConnect
 
 Admins want to receive invoice attachments from Gmail or Outlook mailboxes connected through AkaConnect, without configuring IMAP.
 
@@ -24,7 +24,7 @@ AkaConnect is a separate integration product. Autonomous Payment Agent - Payment
 
 ## How to
 
-- [Connect a Gmail/Outlook mailbox via AkaConnect](how-to/connect-akaconnect.md) — Enable AkaConnect Connection, select a unit, click Add connection, and complete the Gmail or Outlook mailbox connection in the AkaConnect pop-up window.
+- [Connect AkaConnect](how-to/connect-akaconnect.md) — Enable AkaConnect Connection, select a unit, click Add connection, and complete the Gmail or Outlook mailbox connection in the AkaConnect pop-up window.
 
 ## See also
 
@@ -36,11 +36,11 @@ AkaConnect is a separate integration product. Autonomous Payment Agent - Payment
 
 ## Steps
 
-[Connect a Gmail/Outlook mailbox via AkaConnect](how-to/connect-akaconnect.md)
+[Connect AkaConnect](how-to/connect-akaconnect.md)
 
 Availability requirements: check package and permission requirements
 
-1. [Connect a Gmail/Outlook mailbox via AkaConnect](how-to/connect-akaconnect.md)
+1. [Connect AkaConnect](how-to/connect-akaconnect.md)
    1. Go to **Admin** → **Incoming invoices**; under **Unit**, select the unit that will receive the invoices.
    2. Under the **AkaConnect Connection** tab, turn on the toggle if its status is **Disabled**, select the **Sync frequency** (Every 5/15/30 minutes or Every hour), **Accepted format**, **Maximum file size**, and **Check on e-Invoice Portal** if needed, then click **Save changes** at the top of the page.
    3. Under **Mail connections**, click **Add connection**. The AkaConnect pop-up window opens, and the page displays "Waiting for connection to complete...".
@@ -54,7 +54,7 @@ Availability requirements: check package and permission requirements
 
 ## Troubleshooting
 
-### [Connect a Gmail/Outlook mailbox via AkaConnect](how-to/connect-akaconnect.md)
+### [Connect AkaConnect](how-to/connect-akaconnect.md)
 
 - "Your browser blocked the connection window.": click **Open connection page** or allow pop-up windows.
 - "This connection type is not supported. Only Gmail and Outlook are supported.": select Gmail or Outlook again.

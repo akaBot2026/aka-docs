@@ -1,13 +1,13 @@
 ---
-title: "Find a request"
+title: "Request tracking"
 description: "Users want to find a request and check its approval progress."
 id: find-request
-sidebar_label: Find a request
+sidebar_label: Request tracking
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Find a request
+# Request tracking
 
 Users want to find a request and check its approval progress.
 
@@ -26,7 +26,7 @@ Look up requests you created by keyword, type, or date.
 
 ## Used in these guides
 
-- [Autonomous Payment Agent - Payment module](../../overview.md) — Create, approve, and track payment requests; process incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
+- [Payment module](../../overview.md) — Create, approve, and track payment requests; process incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
 
 ## Steps
 

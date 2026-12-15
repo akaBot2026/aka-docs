@@ -1,13 +1,13 @@
 ---
-title: "When your organization uses a custom AI model"
+title: "Custom AI models"
 description: "Custom models must pass validation before they can be applied. API keys are not shown again. If the provider fails, AI features stop and do not automatically switch to Autonomous Payment Agent - Payment module AI."
 id: own-model
-sidebar_label: When your organization uses a custom AI model
+sidebar_label: Custom AI models
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# When your organization uses a custom AI model
+# Custom AI models
 
 Custom models must pass validation before they can be applied. API keys are not shown again. If the provider fails, AI features stop and do not automatically switch to Autonomous Payment Agent - Payment module AI.
 
@@ -25,5 +25,5 @@ Applies to "Your AI provider" for both **Document processing model** and **Assis
 
 ## Used in these guides
 
-- [Choose an AI model for the assistant](../../guides/admin/how-to/set-assistant-model.md) — In AI Settings, open the Assistant tab, select the Assistant model card, choose Autonomous Payment Agent - Payment module AI or a custom provider, set the Thinking level if available, then click Save.
-- [Choose an AI model for document processing](../../guides/admin/how-to/set-document-model.md) — In AI Settings, open the Document processing tab, choose Autonomous Payment Agent - Payment module AI or Your AI provider (provider, model, API key), then click Save to validate and apply.
+- [Choose assistant model](../../guides/admin/how-to/set-assistant-model.md) — In AI Settings, open the Assistant tab, select the Assistant model card, choose Autonomous Payment Agent - Payment module AI or a custom provider, set the Thinking level if available, then click Save.
+- [Choose document model](../../guides/admin/how-to/set-document-model.md) — In AI Settings, open the Document processing tab, choose Autonomous Payment Agent - Payment module AI or Your AI provider (provider, model, API key), then click Save to validate and apply.

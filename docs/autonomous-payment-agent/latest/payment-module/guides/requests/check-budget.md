@@ -1,13 +1,13 @@
 ---
-title: "Check whether expenses exceed the budget"
+title: "Budget check"
 description: "Users want to know whether the request they are drafting exceeds the allocated budget."
 id: check-budget
-sidebar_label: Check whether expenses exceed the budget
+sidebar_label: Budget check
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Check whether expenses exceed the budget
+# Budget check
 
 Users want to know whether the request they are drafting exceeds the allocated budget.
 
@@ -35,8 +35,8 @@ Check each budget item and cost center.
 
 1. Check that [A draft request is open](../../troubleshooting/requests/draft-open.md).
    The "Create payment request" page displays a document number (for example, TT.19102026.00001) and the "Draft" label in the upper-right corner of the creation workflow bar.
-   If this is not already satisfied, follow [Start a new request and complete the Overview step](how-to/start-draft.md) below.
-2. [Start a new request and complete the Overview step](how-to/start-draft.md) — only if [A draft request is open](../../troubleshooting/requests/draft-open.md) is not already satisfied
+   If this is not already satisfied, follow [Start a request](how-to/start-draft.md) below.
+2. [Start a request](how-to/start-draft.md) — only if [A draft request is open](../../troubleshooting/requests/draft-open.md) is not already satisfied
    1. Click **Create payment request** at the top of the page to open the default request type. Click the arrow beside it to open the list of enabled request types and find and select one (sample data: Payment, Advance, Advance settlement, Prepayment, Other payment; the actual list is configured by an administrator). A draft is created immediately.
       ![Top of the My requests page: (1) the Create payment request button and the request type list opened from the arrow beside it (Payment, Advance, Advance settlement, Prepayment, Other payment)](/static/img/start-draft-button-payment-module.webp)
    2. On the **1 Overview** step, enter the **Request purpose** (2); check the **Requester** (you), **Approving unit** (your unit), **Payee** (pre-filled), and other fields such as Request date, Document number, Company, Budget period, Payment deadline, and Request description. The Approving unit is also the default Cost center for expense lines.

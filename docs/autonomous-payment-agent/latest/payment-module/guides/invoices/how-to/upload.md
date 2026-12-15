@@ -1,13 +1,13 @@
 ---
-title: "Upload Invoice Files to Invoice Management"
+title: "Upload invoices"
 description: "In Invoice Management, click Upload on the User uploads card, select XML/PDF/image files or a ZIP file, then click Upload. The system automatically reads each invoice."
 id: upload
-sidebar_label: Upload Invoice Files to Invoice Management
+sidebar_label: Upload invoices
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Upload Invoice Files to Invoice Management
+# Upload invoices
 
 In Invoice Management, click Upload on the User uploads card, select XML/PDF/image files or a ZIP file, then click Upload. The system automatically reads each invoice.
 
@@ -46,4 +46,4 @@ In Invoice Management, click Upload on the User uploads card, select XML/PDF/ima
 
 ## Used in these guides
 
-- [Upload incoming invoices to Invoice Management](../upload.md) — For users who want to add invoice files (XML, PDF, images, or ZIP files) to the Invoice Management repository so the system can read and validate them automatically before creating a request.
+- [Invoice upload](../upload.md) — For users who want to add invoice files (XML, PDF, images, or ZIP files) to the Invoice Management repository so the system can read and validate them automatically before creating a request.

@@ -1,13 +1,13 @@
 ---
-title: "Connect an Autonomous Payment Agent account using an API key"
+title: "Connect APA account"
 description: "Enable Autonomous Payment Agent Account, click Add account, paste the API key, load and select a pipeline, choose the invoice statuses to receive, enter a name, and click Add."
 id: connect-Autonomous Payment Agent
-sidebar_label: Connect an Autonomous Payment Agent account using an API key
+sidebar_label: Connect APA account
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Connect an Autonomous Payment Agent account using an API key
+# Connect APA account
 
 Enable Autonomous Payment Agent Account, click Add account, paste the API key, load and select a pipeline, choose the invoice statuses to receive, enter a name, and click Add.
 
@@ -44,5 +44,5 @@ Enable Autonomous Payment Agent Account, click Add account, paste the API key, l
 
 ## Used in these guides
 
-- [Receive invoices from an Autonomous Payment Agent pipeline](../connect-akapay.md) — For administrators who want to bring invoices from an Autonomous Payment Agent pipeline into Invoice Management using an API key and filter them by Autonomous Payment Agent status.
-- [Enable/disable invoice sources and save settings](configure.md) — In Administration → Incoming Invoices, select the unit scope, enable/disable each source, configure the format, file size, e-Invoice Portal check, and sync frequency, then click Save changes.
+- [APA pipeline](../connect-akapay.md) — For administrators who want to bring invoices from an Autonomous Payment Agent pipeline into Invoice Management using an API key and filter them by Autonomous Payment Agent status.
+- [Turn sources on/off](configure.md) — In Administration → Incoming Invoices, select the unit scope, enable/disable each source, configure the format, file size, e-Invoice Portal check, and sync frequency, then click Save changes.

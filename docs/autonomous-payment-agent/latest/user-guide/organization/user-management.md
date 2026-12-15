@@ -1,13 +1,13 @@
 ---
 id: user-management
-title: User Management
-sidebar_label: User Management
+title: Users
+sidebar_label: Users
 sidebar_position: 2
 description: Beginner-friendly guide to invite users, manage accounts, and assign roles in Autonomous Payment Agent.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# User Management
+# Users
 
 User Management is where admins add people to Autonomous Payment Agent and manage their access.
 

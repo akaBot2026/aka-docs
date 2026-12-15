@@ -1,13 +1,13 @@
 ---
-title: "Update shared master data"
+title: "Master data records"
 description: "An administrator wants to add or edit a master data record: a supplier, bank, expense type, budget item, or project."
 id: manage-list
-sidebar_label: Update shared master data
+sidebar_label: Master data records
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Update shared master data
+# Master data records
 
 An administrator wants to add or edit a master data record: a supplier, bank, expense type, budget item, or project.
 

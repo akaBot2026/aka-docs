@@ -1,13 +1,13 @@
 ---
-title: "Choose an AI model for the assistant"
+title: "Choose assistant model"
 description: "In AI Settings, on the Assistant tab, select Autonomous Payment Agent - Payment module AI or your own provider in the Assistant model card, set Reasoning effort if available, then click Save."
 id: set-assistant-model
-sidebar_label: Choose an AI model for the assistant
+sidebar_label: Choose assistant model
 sidebar_position: 9
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Choose an AI model for the assistant
+# Choose assistant model
 
 In AI Settings, on the Assistant tab, select Autonomous Payment Agent - Payment module AI or your own provider in the Assistant model card, set Reasoning effort if available, then click Save.
 
@@ -34,5 +34,5 @@ In AI Settings, on the Assistant tab, select Autonomous Payment Agent - Payment 
 
 ## Used in these guides
 
-- [Choose an AI model for the chat assistant](../set-assistant-model.md) — For administrators who want to choose the AI model that responds in the assistant's chat window and set its reasoning effort.
-- [Create a request with the AI assistant](../../assistant/how-to/create-draft.md) — Open the AI Assistant, select the /hoa-don, /ban-ke, or /nhap-tay skill, drop an invoice or statement, answer the form, and click Agree on the confirmation card.
+- [Assistant AI model](../set-assistant-model.md) — For administrators who want to choose the AI model that responds in the assistant's chat window and set its reasoning effort.
+- [Create with assistant](../../assistant/how-to/create-draft.md) — Open the AI Assistant, select the /hoa-don, /ban-ke, or /nhap-tay skill, drop an invoice or statement, answer the form, and click Agree on the confirmation card.

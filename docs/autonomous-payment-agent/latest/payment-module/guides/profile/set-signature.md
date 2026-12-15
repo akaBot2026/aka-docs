@@ -1,13 +1,13 @@
 ---
-title: "Set a Signature for Approval"
+title: "Approval signature"
 description: "Users need a personal signature to sign when approving requests."
 id: set-signature
-sidebar_label: Set a Signature for Approval
+sidebar_label: Approval signature
 sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Set a Signature for Approval
+# Approval signature
 
 Users need a personal signature to sign when approving requests.
 
@@ -22,13 +22,13 @@ Save a hand-drawn signature or an image in your profile.
 
 ## How to do it
 
-- [Set a signature and signing password in your profile](how-to/set-signature.md) — In Personal Profile, on the Signature tab, draw or upload an image of your signature and set a signing password to use when approving.
+- [Set a signature](how-to/set-signature.md) — In Personal Profile, on the Signature tab, draw or upload an image of your signature and set a signing password to use when approving.
 
 ## Steps
 
-[Set a signature and signing password in your profile](how-to/set-signature.md)
+[Set a signature](how-to/set-signature.md)
 
-1. [Set a signature and signing password in your profile](how-to/set-signature.md)
+1. [Set a signature](how-to/set-signature.md)
    1. Click your user card (1) at the bottom of the sidebar → **Personal Profile**.
       ![Personal Profile page: (1) user card at the bottom of the sidebar, (2) Signature tab next to Notifications and Preferences](/static/img/set-signature-open-payment-module.webp)
    2. Select the **Signature** tab (2) ("This image is used when you sign approvals").
@@ -38,6 +38,6 @@ Save a hand-drawn signature or an image in your profile.
 
 ## Troubleshooting
 
-### [Set a signature and signing password in your profile](how-to/set-signature.md)
+### [Set a signature](how-to/set-signature.md)
 
 - "Signature image is too large." or "Use a PNG, JPEG, or WEBP image.": select another image. "Current signing password is incorrect.": try again; if you forgot your password, ask an administrator to **Reset signing password** in **Admin** → **Users**.

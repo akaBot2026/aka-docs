@@ -1,13 +1,13 @@
 ---
-title: "Receive invoices from an Autonomous Payment Agent pipeline"
+title: "APA pipeline"
 description: "An administrator wants to bring invoices from an Autonomous Payment Agent pipeline into Invoice Management using an API key, filtered by status in Autonomous Payment Agent."
 id: connect-Autonomous Payment Agent
-sidebar_label: Receive invoices from an Autonomous Payment Agent pipeline
+sidebar_label: APA pipeline
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Receive invoices from an Autonomous Payment Agent pipeline
+# APA pipeline
 
 An administrator wants to bring invoices from an Autonomous Payment Agent pipeline into Invoice Management using an API key, filtered by status in Autonomous Payment Agent.
 
@@ -24,15 +24,15 @@ Each Autonomous Payment Agent account is an API key that reads one pipeline; the
 
 ## Ways to do this
 
-- [Connect an Autonomous Payment Agent account using an API key](how-to/connect-akapay.md) — Enable Autonomous Payment Agent Account, click Add account, paste the API key, load the pipelines, select a pipeline, select the invoice statuses to receive, enter a name, then click Add.
+- [Connect APA account](how-to/connect-akapay.md) — Enable Autonomous Payment Agent Account, click Add account, paste the API key, load the pipelines, select a pipeline, select the invoice statuses to receive, enter a name, then click Add.
 
 ## Steps
 
-[Connect an Autonomous Payment Agent account using an API key](how-to/connect-akapay.md)
+[Connect APA account](how-to/connect-akapay.md)
 
 Availability requirements: check the package and permission requirements
 
-1. [Connect an Autonomous Payment Agent account using an API key](how-to/connect-akapay.md)
+1. [Connect APA account](how-to/connect-akapay.md)
    1. In Autonomous Payment Agent, create an API key under **Organization** → **Integration Access**.
    2. Open **Administration** → **Incoming invoices**; in the **Unit** field, select the unit that will receive the invoices.
    3. On the **Autonomous Payment Agent Account** card, turn on the toggle if it is **Disabled**, select the **Sync frequency** (Every 5/15/30 minutes or Every hour; Real-time is not available) and **Check on e-Invoice Portal** (this toggle determines whether all Autonomous Payment Agent invoices are checked on the e-Invoice Portal), then click **Save changes** at the top of the page.
@@ -49,7 +49,7 @@ Availability requirements: check the package and permission requirements
 
 ## Troubleshooting
 
-### [Connect an Autonomous Payment Agent account using an API key](how-to/connect-akapay.md)
+### [Connect APA account](how-to/connect-akapay.md)
 
 - "Autonomous Payment Agent rejected this API key.": Create a new key in Autonomous Payment Agent. "This API key cannot read any pipelines.": The key does not have permission to read any pipelines.
 - "Could not load pipelines" / "Could not add account": Try again later.

@@ -1,13 +1,13 @@
 ---
-title: "Edit and Resubmit a Returned Request"
+title: "Resubmit a request"
 description: "Open the returned request, click Edit and Resubmit, make changes based on the reason, then submit the request. Only the returned step is reopened."
 id: resubmit-returned
-sidebar_label: Edit and Resubmit a Returned Request
+sidebar_label: Resubmit a request
 sidebar_position: 9
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Edit and Resubmit a Returned Request
+# Resubmit a request
 
 Open the returned request, click Edit and Resubmit, make changes based on the reason, then submit the request. Only the returned step is reopened.
 
@@ -31,5 +31,5 @@ Open the returned request, click Edit and Resubmit, make changes based on the re
 
 ## Used in these guides
 
-- [Resubmit a returned request](../resubmit-returned.md) — The creator has a returned request and wants to edit and resubmit it for approval.
+- [Returned requests](../resubmit-returned.md) — The creator has a returned request and wants to edit and resubmit it for approval.
 - [Return a request to the creator](../../approvals/how-to/return-request.md) — Open the request, click Return, enter a required reason, and click Confirm; the creator edits and resubmits it.

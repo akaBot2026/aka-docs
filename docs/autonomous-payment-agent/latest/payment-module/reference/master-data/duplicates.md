@@ -1,13 +1,13 @@
 ---
-title: "Duplicate rules in shared master data"
+title: "Duplicate rules"
 description: "You can't create vendors with duplicate tax IDs, beneficiary accounts with the same account number and bank, or expense types with duplicate codes; the system identifies the existing record."
 id: duplicates
-sidebar_label: Duplicate rules in shared master data
+sidebar_label: Duplicate rules
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Duplicate rules in shared master data
+# Duplicate rules
 
 You can't create vendors with duplicate tax IDs, beneficiary accounts with the same account number and bank, or expense types with duplicate codes; the system identifies the existing record.
 

@@ -1,13 +1,13 @@
 ---
-title: "Shared Rule Save Requirements"
+title: "Shared rule requirements"
 description: "Code must be 1–32 characters (letters, numbers, _, . or -) and cannot be changed after creation; codes and names must be unique; instructions must use existing variables; edits apply immediately to all linked request types."
 id: global-rule-rules
-sidebar_label: Shared Rule Save Requirements
+sidebar_label: Shared rule requirements
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Shared Rule Save Requirements
+# Shared rule requirements
 
 Code must be 1–32 characters (letters, numbers, _, . or -) and cannot be changed after creation; codes and names must be unique; instructions must use existing variables; edits apply immediately to all linked request types.
 
@@ -25,4 +25,4 @@ Code must be 1–32 characters (letters, numbers, _, . or -) and cannot be chang
 
 ## Used in these guides
 
-- [Create and edit shared reconciliation rules](../../guides/config/how-to/manage-reconciliation-rule.md) — Configuration → Shared Rules: Add a shared rule (Code, Name, Validation Instructions), Edit, Archive, or Restore it; link it to a request type in the Request Flow tab.
+- [Edit shared rules](../../guides/config/how-to/manage-reconciliation-rule.md) — Configuration → Shared Rules: Add a shared rule (Code, Name, Validation Instructions), Edit, Archive, or Restore it; link it to a request type in the Request Flow tab.

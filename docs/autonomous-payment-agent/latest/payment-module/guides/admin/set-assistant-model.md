@@ -1,13 +1,13 @@
 ---
-title: "Choose an AI model for the chat assistant"
+title: "Assistant AI model"
 description: "Administrators can choose which AI model responds in the assistant chat window and how much it thinks."
 id: set-assistant-model
-sidebar_label: Choose an AI model for the chat assistant
+sidebar_label: Assistant AI model
 sidebar_position: 10
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Choose an AI model for the chat assistant
+# Assistant AI model
 
 Administrators can choose which AI model responds in the assistant chat window and how much it thinks.
 
@@ -23,7 +23,7 @@ The assistant's model is independent of the document processing model; a custom 
 
 ## Ways to do this
 
-- [Choose an AI model for the assistant](how-to/set-assistant-model.md) — In AI Settings, on the Assistant tab, select Autonomous Payment Agent - Payment module AI or a custom provider in the Assistant model card, set the Thinking level if available, then click Save.
+- [Choose assistant model](how-to/set-assistant-model.md) — In AI Settings, on the Assistant tab, select Autonomous Payment Agent - Payment module AI or a custom provider in the Assistant model card, set the Thinking level if available, then click Save.
 
 ## See also
 
@@ -35,9 +35,9 @@ The assistant's model is independent of the document processing model; a custom 
 
 ## Steps
 
-[Choose an AI model for the assistant](how-to/set-assistant-model.md)
+[Choose assistant model](how-to/set-assistant-model.md)
 
-1. [Choose an AI model for the assistant](how-to/set-assistant-model.md)
+1. [Choose assistant model](how-to/set-assistant-model.md)
    1. In the sidebar, under **Administration**, open **AI Settings** (administrators only, on desktop), then select the **Assistant** tab (1).
       ![AI Settings page: (1) AI Settings in the sidebar and the Assistant tab; the Assistant model card with (2) the two options Autonomous Payment Agent - Payment module AI (Recommended) and Your AI provider, and the Save button; the Assistant instructions and Assistant display settings sections below](/static/img/set-assistant-model-payment-module.webp)
    2. In the **Assistant model** card (which may differ from the document processing AI), select **Autonomous Payment Agent - Payment module AI** (recommended) or **Your AI provider** (2).
@@ -46,11 +46,11 @@ The assistant's model is independent of the document processing model; a custom 
 
 ## Notes
 
-- **[When your organization uses a custom AI model](../../reference/ai/own-model.md)**\
+- **[Custom AI models](../../reference/ai/own-model.md)**\
   A custom model must pass the check before it can be applied; the key isn't displayed again; if the provider fails, the AI feature stops and doesn't automatically switch to Autonomous Payment Agent - Payment module AI.
 
 ## Troubleshooting
 
-### [Choose an AI model for the assistant](how-to/set-assistant-model.md)
+### [Choose assistant model](how-to/set-assistant-model.md)
 
-- A red-bordered message at the bottom of the card explains the reason (for example, "This model doesn't support tool calling…" or "API key rejected…"): fix the issue, then click **Save** again. See [When your organization uses a custom AI model](../../reference/ai/own-model.md).
+- A red-bordered message at the bottom of the card explains the reason (for example, "This model doesn't support tool calling…" or "API key rejected…"): fix the issue, then click **Save** again. See [Custom AI models](../../reference/ai/own-model.md).

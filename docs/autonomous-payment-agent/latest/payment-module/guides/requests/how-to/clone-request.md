@@ -1,13 +1,13 @@
 ---
-title: "Clone a Request"
+title: "Clone a request"
 description: "In My Requests, click the copy icon (Clone) on a row to create a new draft from an existing request, especially one that was rejected."
 id: clone-request
-sidebar_label: Clone a Request
+sidebar_label: Clone a request
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Clone a Request
+# Clone a request
 
 In My Requests, click the copy icon (Clone) on a row to create a new draft from an existing request, especially one that was rejected.
 

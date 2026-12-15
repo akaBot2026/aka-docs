@@ -11,5 +11,5 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 See the requests section.
 
-- [Opening a draft request](draft-open.md)
-- [Draft request ready to submit](draft-ready.md)
+- [Draft request created](draft-open.md)
+- [Ready to submit](draft-ready.md)

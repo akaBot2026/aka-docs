@@ -1,13 +1,13 @@
 ---
-title: "Create and edit shared reconciliation rules"
+title: "Edit shared rules"
 description: "Settings → Shared rules: Add a shared rule (Code, Name, Check instructions), edit, archive, or restore it; link it to a request type in the Request workflow tab."
 id: manage-reconciliation-rule
-sidebar_label: Create and edit shared reconciliation rules
+sidebar_label: Edit shared rules
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Create and edit shared reconciliation rules
+# Edit shared rules
 
 Settings → Shared rules: Add a shared rule (Code, Name, Check instructions), edit, archive, or restore it; link it to a request type in the Request workflow tab.
 
@@ -39,5 +39,5 @@ Settings → Shared rules: Add a shared rule (Code, Name, Check instructions), e
 
 ## Used in these guides
 
-- [Manage shared reconciliation rules](../manage-reconciliation-rule.md) — For administrators who want to create or edit a document reconciliation rule once and use it across multiple request types.
+- [Shared reconciliation rules](../manage-reconciliation-rule.md) — For administrators who want to create or edit a document reconciliation rule once and use it across multiple request types.
 - [Set up and publish a request type](publish-request-type.md) — Open a request type, edit the tabs, click Save, then Publish; if publishing fails, a list of issues to fix is shown.

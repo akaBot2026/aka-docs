@@ -1,13 +1,13 @@
 ---
-title: "Request Type Publishing Conditions"
+title: "Publishing conditions"
 description: "Publishing fails and displays a list of issues grouped by tab (Settings, Request Flow, Approval Flow). Publishing a request type with no changes does not create a new version."
 id: publish-validation
-sidebar_label: Request Type Publishing Conditions
+sidebar_label: Publishing conditions
 sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Request Type Publishing Conditions
+# Publishing conditions
 
 Publishing fails and displays a list of issues grouped by tab (Settings, Request Flow, Approval Flow). Publishing a request type with no changes does not create a new version.
 
@@ -26,5 +26,5 @@ When reconciliation runs through Autonomous Payment Agent, additional limits app
 ## Used in these guides
 
 - [Shared rule saving conditions](global-rule-rules.md) — The code must be 1–32 characters (letters, numbers, _ . -) and cannot be changed after creation; the code and name must be unique; instructions must use valid variables; edits apply immediately to all linked request types.
-- [Configure and publish a request type](../../guides/config/how-to/publish-request-type.md) — Open a request type, edit its tabs, click Save, then Publish; if publishing fails, a list of issues to fix is displayed.
-- [Restore a request type version](../../guides/config/how-to/restore-request-type.md) — Open a request type, click History and Restore on the version you want to revert to, then click Save and Publish to apply it.
+- [Publish a request type](../../guides/config/how-to/publish-request-type.md) — Open a request type, edit its tabs, click Save, then Publish; if publishing fails, a list of issues to fix is displayed.
+- [Restore a version](../../guides/config/how-to/restore-request-type.md) — Open a request type, click History and Restore on the version you want to revert to, then click Save and Publish to apply it.

@@ -1,13 +1,13 @@
 ---
-title: "Set Working Hours and Holidays"
+title: "Set working hours"
 description: "In Working Time, select the working days and hours for the week, add holidays or make-up workdays to the calendar, then click Save."
 id: set-working-time
-sidebar_label: Set Working Hours and Holidays
+sidebar_label: Set working hours
 sidebar_position: 11
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Set Working Hours and Holidays
+# Set working hours
 
 In Working Time, select the working days and hours for the week, add holidays or make-up workdays to the calendar, then click Save.
 

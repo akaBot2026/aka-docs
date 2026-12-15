@@ -1,13 +1,13 @@
 ---
-title: "Verify signed payment form"
+title: "Verify a signed form"
 description: "Open the verification page (no sign-in required) and drop in a PDF payment form; the digital signature is checked right in your browser."
 id: signed-form
-sidebar_label: Verify signed payment form
+sidebar_label: Verify a signed form
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Verify signed payment form
+# Verify a signed form
 
 Open the verification page (no sign-in required) and drop in a PDF payment form; the digital signature is checked right in your browser.
 

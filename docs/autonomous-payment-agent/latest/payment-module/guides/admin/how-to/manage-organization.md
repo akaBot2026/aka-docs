@@ -1,13 +1,13 @@
 ---
-title: "Add or edit an organization unit"
+title: "Edit org units"
 description: "In Organization Structure, click Add unit or Add child unit, then add users and set a department head."
 id: manage-organization
-sidebar_label: Add or edit an organization unit
+sidebar_label: Edit org units
 sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Add or edit an organization unit
+# Edit org units
 
 In Organization Structure, click Add unit or Add child unit, then add users and set a department head.
 

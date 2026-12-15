@@ -1,13 +1,13 @@
 ---
-title: "Set the assistant's default display"
+title: "Set default display"
 description: "In AI Settings, on the Assistant tab, under Assistant display, select Right panel or Floating bubble for all users, then click Save."
 id: set-assistant-display
-sidebar_label: Set the assistant's default display
+sidebar_label: Set default display
 sidebar_position: 7
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Set the assistant's default display
+# Set default display
 
 In AI Settings, on the Assistant tab, under Assistant display, select Right panel or Floating bubble for all users, then click Save.
 

@@ -12,4 +12,4 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 See the Verify section.
 
 - [Verify that a payment voucher has a valid signature](signed-form.md)
-- [How to](how-to/overview.md)
+- [How-to](how-to/overview.md)

@@ -1,13 +1,13 @@
 ---
-title: "Restore a request type version"
+title: "Restore a version"
 description: "Open the request type, click History, then click Restore on the version you want to revert to. Click Save and Publish to apply it."
 id: restore-request-type
-sidebar_label: Restore a request type version
+sidebar_label: Restore a version
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Restore a request type version
+# Restore a version
 
 Open the request type, click History, then click Restore on the version you want to revert to. Click Save and Publish to apply it.
 
@@ -36,4 +36,4 @@ Open the request type, click History, then click Restore on the version you want
 ## Used in these guides
 
 - [Revert to an earlier request type version](../restore-request-type.md) — For administrators who want to restore a request type configuration from a previously published version.
-- [Configure and publish a request type](publish-request-type.md) — Open a request type, edit its tabs, click Save, then Publish. If publishing fails, a list of issues to fix is displayed.
+- [Publish a request type](publish-request-type.md) — Open a request type, edit its tabs, click Save, then Publish. If publishing fails, a list of issues to fix is displayed.

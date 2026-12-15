@@ -1,13 +1,13 @@
 ---
-title: "View Monthly Payments"
+title: "Monthly payments"
 description: "Users want to view a summary of payments for each month."
 id: review-payments
-sidebar_label: View Monthly Payments
+sidebar_label: Monthly payments
 sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# View Monthly Payments
+# Monthly payments
 
 Users want to view a summary of payments for each month.
 
