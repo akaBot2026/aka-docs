@@ -1,10 +1,10 @@
 {
-  "label": "Admin",
-  "position": 2,
+  "label": "Quản trị",
+  "position": 16,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Quản trị người dùng, cơ cấu tổ chức, nhóm phê duyệt, thời gian làm việc và cài đặt AI cho trợ lý và xử lý chứng từ."
+    "type": "doc",
+    "id": "overview"
   }
 }

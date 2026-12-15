@@ -1,6 +1,6 @@
 ---
 title: "Profile"
-description: "View the profile section."
+description: "Personal settings: notifications and your approval signature."
 id: overview
 sidebar_label: Profile
 sidebar_position: 1
@@ -9,9 +9,9 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Profile
 
-View the profile section.
+Personal settings: notifications and your approval signature.
 
-- [Choose how to open my assistant](set-assistant-display.md)
-- [Notifications](set-notifications.md)
-- [Set a signature for approvals](set-signature.md)
-- [How-to guides](how-to/overview.md)
+## Pages in this section
+
+- [Approval signature](set-signature.md) — Users need a personal signature to sign when approving requests.
+- [Notifications](set-notifications.md) — Users want to turn off some types of notifications or turn on others.

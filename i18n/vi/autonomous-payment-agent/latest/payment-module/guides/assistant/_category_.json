@@ -1,10 +1,10 @@
 {
-  "label": "Assistant",
-  "position": 4,
+  "label": "Trợ lý",
+  "position": 10,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Dùng Trợ lý AI để đọc hóa đơn hoặc bảng kê và soạn đề nghị thanh toán nháp ngay trong khung chat."
+    "type": "doc",
+    "id": "overview"
   }
 }

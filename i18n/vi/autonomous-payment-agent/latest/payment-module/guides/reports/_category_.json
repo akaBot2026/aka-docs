@@ -1,10 +1,10 @@
 {
-  "label": "Reports",
-  "position": 13,
+  "label": "Báo cáo",
+  "position": 9,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Xem báo cáo kế hoạch ngân sách, thanh toán hàng tháng và so sánh kế hoạch với thực chi."
+    "type": "doc",
+    "id": "budget-and-payment-reports"
   }
 }

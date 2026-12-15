@@ -1,10 +1,10 @@
 {
   "label": "Tracking",
-  "position": 15,
+  "position": 6,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Find requests, check approval progress, and follow requests created by others."
+    "type": "doc",
+    "id": "find-request"
   }
 }

@@ -1,10 +1,10 @@
 {
   "label": "Reports",
-  "position": 13,
+  "position": 9,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "View budget plans, monthly payments, and plan vs. actual spending reports."
+    "type": "doc",
+    "id": "budget-and-payment-reports"
   }
 }

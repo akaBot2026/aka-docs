@@ -1,94 +1,139 @@
 ---
-title: "Nhận hóa đơn qua hòm thư email (IMAP)"
-description: "Quản trị viên muốn hệ thống tự đọc hóa đơn đính kèm trong hòm thư nhận hóa đơn của đơn vị, qua IMAP bằng mật khẩu ứng dụng hoặc OAuth."
+title: "Email"
+description: "Quản trị viên kết nối một hoặc nhiều hòm thư nhận hóa đơn để hệ thống tự động đọc hóa đơn đính kèm trong email đến."
 id: connect-mailbox
-sidebar_label: Nhận hóa đơn qua hòm thư email (IMAP)
-sidebar_position: 5
+sidebar_label: Email
+sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Nhận hóa đơn qua hòm thư email (IMAP)
+# Email
 
-Quản trị viên muốn hệ thống tự đọc hóa đơn đính kèm trong hòm thư nhận hóa đơn của đơn vị, qua IMAP bằng mật khẩu ứng dụng hoặc OAuth.
+Quản trị viên kết nối một hoặc nhiều hòm thư nhận hóa đơn để hệ thống tự động đọc hóa đơn đính kèm trong email đến. Hệ thống đọc hòm thư qua IMAP; bạn đăng nhập hòm thư bằng tài khoản Google hoặc Microsoft.
 
 **Khi nào sử dụng:**
 
 - Nhà cung cấp gửi hóa đơn điện tử về một địa chỉ email chung của công ty.
 - Quản trị viên muốn hóa đơn trong email tự vào Quản lý hóa đơn, không cần ai tải lên.
-- Quản trị viên muốn lấy tệp hóa đơn đính kèm từ hòm thư công ty qua IMAP.
+- Quản trị viên muốn hóa đơn từ một hòm thư vào thẳng một đơn vị cụ thể.
 
 **Quyền cần có:** admin
 
+**Trong trang này:**
 
-Mỗi hòm thư thuộc một đơn vị; hóa đơn đính kèm nhận từ hòm thư được gán cho đơn vị đó. Hòm thư Gmail hoặc Outlook cũng có thể kết nối qua AkaConnect ([Nhận hóa đơn từ Gmail/Outlook qua AkaConnect](connect-akaconnect.md)).
+- [Nguồn Email](#nguồn-email)
+- [Thêm hòm thư](#thêm-hòm-thư)
+- [Chọn cách đăng nhập](#chọn-cách-đăng-nhập)
+- [Đăng nhập bằng Google](#đăng-nhập-bằng-google)
+- [Đăng nhập bằng Microsoft](#đăng-nhập-bằng-microsoft)
+- [Cách đăng nhập khác](#cách-đăng-nhập-khác)
 
-Chỉ thư đến sau lần quét đầu tiên mới được đọc; thư cũ trong hòm thư không được nhập.
+## Nguồn Email
 
-Unverified: việc đọc thư và đưa tệp đính kèm vào Quản lý hóa đơn chưa được phát hành (tính đến 2026-11-09); hiện hòm thư lưu và kiểm tra kết nối được nhưng hóa đơn chưa về danh sách.
+**Email** là một trong các nguồn ở **Quản trị** → **Cấu hình hóa đơn** → **Hóa đơn đầu vào**. Thẻ ghi "Đọc hóa đơn đính kèm trong các hòm thư nhận hóa đơn qua IMAP." và cho biết số hòm thư đã kết nối cùng lần đồng bộ gần nhất, ví dụ "1 hòm thư · Đồng bộ lần cuối 15/12/2026 13:11".
 
+- Bật công tắc bên phải thẻ để nhận hóa đơn từ email. Hóa đơn từ các nguồn đang bật được đưa vào **Quản lý hóa đơn**.
+- Bấm mũi tên bên trái thẻ để mở rộng. Thẻ mở rộng liệt kê các hòm thư đã kết nối và thiết lập của nguồn: **Tần suất đồng bộ**, **Định dạng chấp nhận** (XML, PDF, Ảnh), **Dung lượng tối đa mỗi tệp** và **Kiểm tra trên Cổng HĐĐT**. Xem [Cài đặt nguồn](configure.md).
 
-## Các cách thực hiện
+Hệ thống chỉ đọc thư đến sau lần quét đầu tiên của hòm thư; thư cũ đã có trong hòm thư không được nhập.
 
-- [Thêm hòm thư nhận hóa đơn qua IMAP](how-to/connect-mailbox.md) — Chọn đơn vị, bấm Thêm hòm thư ở thẻ Email, nhập địa chỉ, chọn cách đăng nhập (mật khẩu ứng dụng hoặc OAuth), Kiểm tra kết nối rồi Thêm.
+Hòm thư Gmail và Outlook cũng có thể kết nối qua AkaConnect thay vì đăng nhập tại đây: xem [AkaConnect](connect-akaconnect.md).
 
-## Xem thêm
+## Thêm hòm thư
 
-- [Nhận hóa đơn từ Gmail/Outlook qua AkaConnect](connect-akaconnect.md) — Quản trị viên muốn nhận hóa đơn đính kèm thư từ hòm thư Gmail hoặc Outlook đã kết nối qua AkaConnect, không cần khai báo IMAP.
+Mở thẻ Email, bấm **Thêm hòm thư**, chọn đơn vị nhận, nhập địa chỉ email, chọn cách đăng nhập, điền các trường, kiểm tra kết nối rồi bấm **Thêm**.
 
-## Được dùng trong các hướng dẫn
+### Các bước
 
-- [Quản trị nguồn hóa đơn đầu vào](features/settings.md) — Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo hòm thư, tài khoản Cổng HĐĐT, kết nối AkaConnect và Autonomous Payment Agent. Chỉ quản trị viên.
-- [Nhận hóa đơn từ Gmail/Outlook qua AkaConnect](connect-akaconnect.md) — Quản trị viên muốn nhận hóa đơn đính kèm thư từ hòm thư Gmail hoặc Outlook đã kết nối qua AkaConnect, không cần khai báo IMAP.
+1. Mở **Quản trị** → **Cấu hình hóa đơn** → **Hóa đơn đầu vào** (chỉ quản trị viên, trên máy tính).
+2. Ở thẻ **Email**, bật công tắc nếu đang tắt, rồi mở rộng thẻ.
+3. Bấm **Thêm hòm thư**. Hộp thoại **Thêm hòm thư nhận hóa đơn** mở ra và nhắc rằng mật khẩu, khóa bí mật được mã hóa và không hiển thị lại sau khi lưu.
+4. Ở **Đơn vị nhận**, chọn nơi nhận hóa đơn từ hòm thư này:
+   - Để trống (**Tất cả đơn vị**): hóa đơn vào **Chưa phân bổ**; trưởng đơn vị, người vận hành hoặc quản trị viên gán từng hóa đơn cho một đơn vị; xem [Phân bổ hóa đơn](../invoices/allocate-unit.md).
+   - Chọn một đơn vị: hóa đơn từ hòm thư này tự động thuộc đơn vị đó.
+5. Nhập **Địa chỉ email** của hòm thư (bắt buộc).
+6. Ở **Cách đăng nhập**, chọn **Google** hoặc **Microsoft**. Khung **Các bước thiết lập** hiện bên dưới danh sách, còn bên phải hộp thoại hiện các trường của cách đăng nhập đó: xem [Đăng nhập bằng Google](#đăng-nhập-bằng-google) hoặc [Đăng nhập bằng Microsoft](#đăng-nhập-bằng-microsoft). Khi chưa chọn, bên phải nhắc bạn chọn cách đăng nhập ở bên trái để tiếp tục.
+7. Điền mọi trường có dấu **\***, rồi đăng nhập với nhà cung cấp. Hộp thoại nhắc phải điền đủ các trường có dấu \* mới kiểm tra kết nối và lưu được.
+8. Bấm **Kiểm tra kết nối** ở góc dưới bên trái và chờ kết quả.
+9. Bấm **Thêm** (hoặc **Hủy** để đóng mà không lưu). Hòm thư hiện trên thẻ Email kèm trạng thái; dùng biểu tượng bút chì để sửa và biểu tượng thùng rác để gỡ.
+10. Hệ thống quét hòm thư theo **Tần suất đồng bộ** của nguồn. Lần quét đầu chỉ ghi lại vị trí hiện tại của hòm thư. Sau đó, mỗi tệp đính kèm có định dạng được chấp nhận thành một hóa đơn nguồn **Email** trong **Quản lý hóa đơn**, thuộc đơn vị nhận đã chọn ở bước 4 và đi qua các bước kiểm tra như hóa đơn tải lên. Muốn quét ngay, quản trị viên hoặc người vận hành bấm **Đồng bộ ngay** trên nguồn Email ở **Quản lý hóa đơn**.
 
-## Các bước
+## Chọn cách đăng nhập
 
-[Thêm hòm thư nhận hóa đơn qua IMAP](how-to/connect-mailbox.md)
+| Cách đăng nhập | Dùng cho | Máy chủ IMAP |
+| --- | --- | --- |
+| **Google** | Hòm thư Gmail và Google Workspace | imap.gmail.com, cổng 993 (tự động đặt) |
+| **Microsoft** | Hòm thư Microsoft 365 và Outlook | outlook.office365.com, cổng 993 (điền sẵn, có thể đổi) |
 
-Điều kiện khả dụng: kiểm tra yêu cầu về gói và quyền
+Cả hai cách đều dùng OAuth: bạn tạo ứng dụng ở phía nhà cung cấp, chép thông tin ứng dụng vào hộp thoại, rồi đăng nhập bằng chính tài khoản của hòm thư để hệ thống đọc được. Bạn không phải nhập mật khẩu hòm thư.
 
-1. [Thêm hòm thư nhận hóa đơn qua IMAP](how-to/connect-mailbox.md)
-   1. Mở **Quản trị** → **Hóa đơn đầu vào**; ở ô **Đơn vị**, chọn đơn vị sẽ nhận hóa đơn từ hòm thư này.
-   2. Ở thẻ **Email**, nếu đang **Đã tắt** thì bật công tắc (phần thiết lập và danh sách hòm thư chỉ hiện khi bật), chọn **Tần suất đồng bộ** (Thời gian thực, Mỗi 5/15/30 phút, Mỗi giờ), rồi bấm **Lưu thay đổi** ở đầu trang (công tắc áp dụng cho tất cả đơn vị).
-   3. Dưới **Hòm thư nhận hóa đơn**, bấm **Thêm hòm thư**. Hộp thoại **Thêm hòm thư nhận hóa đơn** mở ra; nhập **Địa chỉ email**.
-   4. Hòm thư đăng nhập IMAP bằng cách nào?
-      - **password**: Máy chủ thư cho đăng nhập IMAP bằng mật khẩu hoặc mật khẩu ứng dụng — [Đăng nhập hòm thư bằng mật khẩu ứng dụng](how-to/mailbox-password.md); kiểm tra yêu cầu về gói và quyền
-        - Lưu ý: [Thiết lập nguồn hóa đơn: chung cho tổ chức hay riêng từng đơn vị](../../reference/invoice-sources/unit-scope.md) — Bật/tắt, định dạng, dung lượng và Kiểm tra trên Cổng HĐĐT áp dụng cho cả tổ chức; tần suất, lịch tải và tài khoản nguồn đặt riêng theo đơn vị.
-        1. [Đăng nhập hòm thư bằng mật khẩu ứng dụng](how-to/mailbox-password.md)
-           1. Ở **Cách đăng nhập**, chọn **Mật khẩu ứng dụng** (lựa chọn mặc định khi thêm hòm thư mới).
-           2. Ở hai ô ngay dưới **Địa chỉ email**, nhập **Máy chủ IMAP** (ví dụ imap.congty.vn) và kiểm tra **Cổng** (điền sẵn 993).
-           3. Nhập **Tên đăng nhập** nếu khác địa chỉ email (để trống thì mặc định là địa chỉ email).
-           4. Nhập **Mật khẩu ứng dụng** của hòm thư. Khi sửa hòm thư, để trống để giữ mật khẩu đã lưu; chỉ giữ được khi hòm thư vẫn đăng nhập bằng mật khẩu và không đổi máy chủ, nếu không hộp thoại báo "Nhập mật khẩu: không giữ được mật khẩu đã lưu khi đổi máy chủ."
-      - **oauth**: Hòm thư Microsoft 365, Gmail (Google Workspace) hoặc máy chủ định danh riêng chỉ cho đăng nhập OAuth — [Đăng nhập hòm thư bằng OAuth (Microsoft 365, Google, máy chủ khác)](how-to/mailbox-oauth.md); kiểm tra yêu cầu về gói và quyền
-        - Lưu ý: [Thiết lập nguồn hóa đơn: chung cho tổ chức hay riêng từng đơn vị](../../reference/invoice-sources/unit-scope.md) — Bật/tắt, định dạng, dung lượng và Kiểm tra trên Cổng HĐĐT áp dụng cho cả tổ chức; tần suất, lịch tải và tài khoản nguồn đặt riêng theo đơn vị.
-        1. [Đăng nhập hòm thư bằng OAuth (Microsoft 365, Google, máy chủ khác)](how-to/mailbox-oauth.md)
-           1. Ở **Cách đăng nhập**, chọn **OAuth - Microsoft 365**, **OAuth - Google** hoặc **OAuth - máy chủ định danh khác**. Hộp thoại hiện **Các bước thiết lập** cho lựa chọn đó.
-           2. Tạo OAuth client ở phía nhà cung cấp theo **Các bước thiết lập**: Microsoft Entra (App registrations, quyền IMAP.AccessAsApp, cấp quyền hòm thư trong Exchange Online); Google Cloud Console (OAuth client loại Web application, thêm **Redirect URL** hiển thị trong hộp thoại vào authorized redirect URIs); máy chủ khác (client theo luồng client-credentials có quyền đọc hòm thư qua IMAP).
-           3. Nhập thông tin client: Microsoft 365 cần **Directory (tenant) ID**, **Client ID**, **Client secret** (nếu ô **Máy chủ IMAP** còn trống thì tự điền outlook.office365.com, cổng 993); Google cần **Client ID**, **Client secret** (máy chủ imap.gmail.com cố định, ô máy chủ và cổng bị ẩn); máy chủ khác cần **Token URL** (bắt đầu bằng https://), **Client ID**, **Client secret**, **Scope (không bắt buộc)** cùng **Máy chủ IMAP** và **Cổng** ở đầu hộp thoại.
-           4. Riêng Google: bấm **Đăng nhập bằng Google** (chỉ bấm được khi đã có địa chỉ email, Client ID và Client secret), đăng nhập đúng tài khoản của địa chỉ email và đồng ý cấp quyền trong cửa sổ bật lên, chờ "Đã đăng nhập bằng Google". Chưa đăng nhập thì chưa bấm được **Kiểm tra kết nối** và **Thêm**.
-   5. Bấm **Kiểm tra kết nối** và chờ "Kết nối thành công" (không bắt buộc nhưng nên làm; nút chỉ bấm được khi đã điền đủ thông tin).
-   6. Bấm **Thêm**. Hòm thư hiện trong danh sách với trạng thái (Đã kết nối, Lỗi xác thực, Không kết nối được, Chưa đồng bộ); nút bút chì (**Sửa**) và thùng rác (**Gỡ**) ở cuối dòng.
-   7. Sau khi thêm, hệ thống quét hòm thư theo **Tần suất đồng bộ**. Lần quét đầu chỉ ghi lại vị trí hiện tại của hòm thư: thư đã có trước đó không được nhập, chỉ thư đến sau mới được đọc. Mỗi tệp đính kèm có định dạng được nhận (XML, PDF, ảnh) thành một hóa đơn nguồn **Email** trong **Quản lý hóa đơn**, thuộc đơn vị của hòm thư, rồi đi qua các bước kiểm tra như hóa đơn tải lên.
-   8. Muốn quét ngay không chờ lịch, quản trị viên hoặc người vận hành bấm **Đồng bộ ngay** trên thẻ **Email** ở đầu **Quản lý hóa đơn**. Thẻ hiện "Đang đồng bộ…" cho tới khi các hòm thư quét xong, rồi báo thời điểm đồng bộ gần nhất.
+## Đăng nhập bằng Google
+
+### Các bước thiết lập
+
+Đây là các bước hiện trong khung **Các bước thiết lập** của hộp thoại:
+
+1. Trong Google Cloud Console, tạo OAuth client loại **Web application** (bật Gmail API nếu được yêu cầu).
+2. Thêm **Redirect URL** hiện trong hộp thoại vào danh sách authorized redirect URIs của client.
+3. Chép client ID và client secret vào biểu mẫu.
+4. Bấm **Đăng nhập bằng Google** và cho phép truy cập hòm thư (scope https://mail.google.com/, cùng openid và email để đọc địa chỉ tài khoản).
+5. Máy chủ IMAP là imap.gmail.com, cổng 993.
+
+### Các trường
+
+- **Client ID** (bắt buộc), ví dụ 123456789012-abc123.apps.googleusercontent.com.
+- **Client secret**.
+- **Nhập JSON của Google client**: điền client ID và secret từ tệp JSON bạn tải về từ Google Cloud Console.
+- **Redirect URL**: chỉ đọc, có nút sao chép. Thêm đúng URL này vào danh sách redirect URI được phép của OAuth client.
+- **Đăng nhập bằng Google**: bấm được khi đã điền đủ các trường bắt buộc. Đăng nhập bằng tài khoản khớp với **Địa chỉ email** và cấp quyền trong cửa sổ bật lên. Chưa đăng nhập thì chưa bấm được **Kiểm tra kết nối** và **Thêm**.
+
+## Đăng nhập bằng Microsoft
+
+### Các bước thiết lập
+
+Đây là các bước hiện trong khung **Các bước thiết lập** của hộp thoại:
+
+1. Đăng ký một ứng dụng web trong Microsoft Entra đúng với loại tài khoản của bạn và tạo client secret.
+2. Thêm các quyền ủy quyền (delegated) **IMAP.AccessAsUser.All**, **openid**, **profile**, **email** và **offline_access**.
+3. Thêm **Redirect URL** loại web hiện trong hộp thoại. Bạn có thể nhập manifest của ứng dụng, rồi nhập secret riêng.
+4. Bấm **Đăng nhập bằng Microsoft** với địa chỉ của hòm thư và cấp quyền.
+5. Kiểm tra kết nối rồi lưu. Gia hạn client secret trước khi hết hạn.
+
+### Các trường
+
+- **Máy chủ IMAP** (bắt buộc, điền sẵn outlook.office365.com) và **Cổng** (bắt buộc, 993).
+- **Loại tài khoản Microsoft**, ví dụ **Work or school**.
+- **Directory (tenant) ID** (bắt buộc).
+- **Client ID** (bắt buộc).
+- **Client secret** (bắt buộc).
+- **Nhập JSON ứng dụng Microsoft hoặc manifest Entra**: điền thông tin ứng dụng từ tệp JSON; secret nhập riêng.
+- **Redirect URL**: chỉ đọc, có nút sao chép. Thêm đúng URL này vào danh sách redirect URI được phép của ứng dụng.
+- **Đăng nhập bằng Microsoft**: bấm được khi đã điền đủ các trường bắt buộc. Đăng nhập bằng địa chỉ của hòm thư và cấp quyền.
+
+## Cách đăng nhập khác
+
+Các bản trước của hộp thoại còn có **Mật khẩu ứng dụng** và **OAuth - máy chủ định danh khác**. Hộp thoại hiện tại chỉ có **Google** và **Microsoft**; nếu danh sách **Cách đăng nhập** của bạn vẫn còn các lựa chọn kia, chúng hoạt động như sau.
+
+- **Mật khẩu ứng dụng**: nhập **Máy chủ IMAP** (ví dụ imap.congty.vn), kiểm tra **Cổng** (993), nhập **Tên đăng nhập** nếu khác địa chỉ email, và nhập **Mật khẩu ứng dụng** của hòm thư. Khi sửa, để trống mật khẩu để giữ mật khẩu đã lưu; chỉ giữ được khi không đổi máy chủ ("Nhập mật khẩu: không giữ được mật khẩu đã lưu khi đổi máy chủ.").
+- **OAuth - máy chủ định danh khác**: tạo client theo luồng client-credentials có quyền đọc hòm thư qua IMAP, rồi nhập **Token URL** (phải bắt đầu bằng https://), **Client ID**, **Client secret**, **Scope** (không bắt buộc), **Máy chủ IMAP** và **Cổng**.
+
+## Khắc phục sự cố
+
+- "Lỗi xác thực": sai client ID, client secret hoặc mật khẩu. "Không kết nối được": sai máy chủ IMAP hoặc cổng. "Máy chủ IMAP này không được phép.": máy chủ bị hệ thống chặn (ví dụ địa chỉ nội bộ); dùng máy chủ khác.
+- "Hòm thư này đã được khai báo.": địa chỉ đã có trong danh sách.
+- "Chưa cấu hình khóa mã hóa mật khẩu. Liên hệ quản trị hệ thống.": cần đội vận hành hệ thống cấu hình, quản trị viên tổ chức không tự sửa được.
+- "Trình duyệt đã chặn cửa sổ đăng nhập.": bấm **Mở trang đăng nhập** hoặc cho phép cửa sổ bật lên của trang.
+- "Phiên đăng nhập Google được thực hiện cho địa chỉ email khác.": đăng nhập lại bằng tài khoản khớp với **Địa chỉ email**.
+- "Google không trả về token dài hạn…": gỡ quyền của ứng dụng trong tài khoản Google rồi đăng nhập lại.
+- "Google từ chối client ID hoặc client secret.": kiểm tra lại thông tin client trong Google Cloud Console.
+- "Token URL này không được phép.": dùng Token URL HTTPS khác (chỉ với máy chủ định danh khác).
+- Khi sửa hòm thư: để trống **Client secret** để giữ secret đã lưu, trừ khi bạn đổi client ID, Token URL hoặc máy chủ. Nếu đổi địa chỉ email hoặc client ID, hãy đăng nhập lại bằng Google hoặc Microsoft.
 
 ## Lưu ý
 
-- **[Thiết lập nguồn hóa đơn: chung cho tổ chức hay riêng từng đơn vị](../../reference/invoice-sources/unit-scope.md)**\
-  Bật/tắt, định dạng, dung lượng và Kiểm tra trên Cổng HĐĐT áp dụng cho cả tổ chức; tần suất, lịch tải và tài khoản nguồn đặt riêng theo đơn vị.
+- **[Phạm vi thiết lập nguồn](overview.md#phạm-vi-thiết-lập-nguồn)** — Thiết lập nguồn áp dụng cho cả tổ chức; đơn vị nhận được chọn riêng cho từng hòm thư, kết nối hoặc tài khoản.
 
-## Nếu có sự cố
+## Liên quan
 
-### [Thêm hòm thư nhận hóa đơn qua IMAP](how-to/connect-mailbox.md)
-
-- "Lỗi xác thực": sai mật khẩu, Client ID hoặc Client secret. "Không kết nối được": sai máy chủ hoặc cổng. "Máy chủ IMAP không được phép" / "Máy chủ IMAP này không được phép.": máy chủ bị hệ thống chặn (ví dụ địa chỉ nội bộ), dùng máy chủ khác.
-- "Hòm thư này đã được khai báo.": địa chỉ đã có trong danh sách.
-- "Chưa cấu hình khóa mã hóa mật khẩu. Liên hệ quản trị hệ thống.": cần đội vận hành hệ thống cấu hình, quản trị viên tổ chức không tự sửa được.
-- Không thấy nút Thêm hòm thư mà thấy "Chọn một đơn vị ở trên để thêm.": chọn một đơn vị ở bước 1.
-
-### [Đăng nhập hòm thư bằng OAuth (Microsoft 365, Google, máy chủ khác)](how-to/mailbox-oauth.md)
-
-- "Trình duyệt đã chặn cửa sổ đăng nhập.": bấm **Mở trang đăng nhập** hoặc cho phép cửa sổ bật lên.
-- "Phiên đăng nhập Google được thực hiện cho địa chỉ email khác.": đăng nhập lại bằng đúng tài khoản của địa chỉ đã nhập.
-- "Google không trả về token dài hạn…": gỡ quyền của ứng dụng trong tài khoản Google rồi đăng nhập lại.
-- "Google từ chối client ID hoặc client secret.": kiểm tra lại thông tin client trong Google Cloud Console.
-- "Token URL này không được phép.": dùng Token URL HTTPS khác.
-- Khi sửa: để trống **Client secret** thì giữ secret đã lưu, trừ khi đổi Client ID, Token URL hoặc máy chủ; với Google, đổi địa chỉ email hoặc Client ID thì phải bấm **Đăng nhập bằng Google** lại.
+- [Cài đặt nguồn](configure.md) — Bật hoặc tắt nguồn, đặt định dạng, dung lượng tệp, tần suất đồng bộ và kiểm tra trên Cổng HĐĐT.
+- [AkaConnect](connect-akaconnect.md) — Kết nối hòm thư Gmail hoặc Outlook qua AkaConnect.

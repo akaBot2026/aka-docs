@@ -16,35 +16,38 @@ Administrators can create or edit a document reconciliation rule once and use it
 - You want to change how documents are checked for all request types at once.
 - You want to reuse a reconciliation rule across multiple request types.
 
-
 Shared rules are stored in a library: edit a rule once to apply the change to every linked request type.
-
-
-## How to
-
-- [Edit shared rules](how-to/manage-reconciliation-rule.md) — Configuration → Shared Rules: Add a shared rule (Code, Name, Check Instructions), Edit, Archive, or Restore it; link it to a request type in the Request Flow tab.
-
-## Before you start
-
-- **[Shared rule requirements](../../reference/config/global-rule-rules.md)**\
-  Codes must be 1–32 characters (letters, numbers, _ . -) and cannot be changed after creation; codes and names must be unique; instructions must use valid variables; edits take effect immediately for all linked request types.
 
 ## Steps
 
-[Edit shared rules](how-to/manage-reconciliation-rule.md)
+1. In the sidebar, under **Settings**, open **Shared rules** (1) (available to operators and administrators on desktop only; the table shows Code, Name, In use = number of request types, and Status; search using the **Search** field, and turn on **Show archived rules** to include archived rules).
 
-1. [Edit shared rules](how-to/manage-reconciliation-rule.md)
-   1. In the sidebar, under **Configuration**, open **Shared Rules** (1) (available only to operators and administrators, on desktop only; the table shows Code, Name, In Use = number of request types, and Status; search using the **Search** field, or turn on **Show archived rules** to include archived rules).
-      ![Shared Rules page: (1) Shared Rules in the sidebar, the Search field, the Show archived rules toggle, and (2) the Add shared rule button; the table shows Code, Name, In Use, and Status](/static/img/reconciliation-rule-list-payment-module.webp)
-   2. Click **Add shared rule** (2), or click **Edit shared rule** in a rule's row.
-   3. Enter the **Code** (only when creating a rule; a suggestion is provided), **Name**, and **Check Instructions** (3); type `@` in the instructions field to insert a document or request variable (for example, "The seller's tax code \{\{doc.invoice.sellerTaxCode}} must match the supplier tax code \{\{input.supplierTaxCode}}.").
-      ![Add shared rule dialog: (3) the Code field (suggestion: rule-01), Name field, and Check Instructions field with a hint to type @; (4) the Save button](/static/img/reconciliation-rule-dialog.webp)
-   4. Click **Save** (4). If the rule is in use, a dialog lists the affected request types; click **Save and apply**.
-   5. To stop using a rule, click **Archive** in its row (you'll be asked to confirm if the rule is in use); click **Restore** to use it again. The menu next to **Add shared rule** contains **Export JSON** and **Import JSON** for transferring rules between environments.
-   6. To use a rule for a request type: open the request type in [Publish a request type](how-to/publish-request-type.md) → the **Request Flow** tab → the Expense Report step → **Reconciliation** section (turn on **Enable reconciliation** if it is not already enabled) → **Add shared rules**, select a rule, click **Add N rules**, then publish. You can move an individual rule to the Shared Rules list using **Convert to shared**.
+   ![Shared rules page: (1) Shared rules in the sidebar, the Search field, the Show archived rules toggle, and (2) the Add shared rule button; table columns Code, Name, In use, Status](/static/img/reconciliation-rule-list-payment-module.webp)
+
+2. Click **Add shared rule** (2), or click **Edit shared rule** in a rule's row.
+
+3. Enter **Code** (only when creating a rule; a suggestion is provided), **Name**, and **Check instructions** (3). Type `@` in the instructions field to insert a variable from a document or request (for example, "The seller's tax code `{{doc.invoice.sellerTaxCode}}` must match the supplier's tax code `{{input.supplierTaxCode}}`.").
+
+   ![Add shared rule dialog: (3) the Code (suggested value rule-01), Name, and Check instructions fields with a prompt to type @, and (4) the Save button](/static/img/reconciliation-rule-dialog.webp)
+
+4. Click **Save** (4). If the rule is in use, a dialog lists the affected request types; click **Save and apply**.
+
+5. To stop using a rule, click **Archive** in its row (you'll be asked to confirm if the rule is in use); click **Restore** to use it again. The menu next to **Add shared rule** contains **Export JSON** and **Import JSON** for transferring rules between environments.
+
+6. To use a rule in a request type: open the type in [Set up and publish a request type](publish-request-type.md#publish-a-request-type) → **Request workflow** tab → Expense report step → **Reconciliation** section (turn on **Enable reconciliation** if it's not already enabled) → **Add shared rule**; select the rule, click **Add N rules**, then publish. You can move an individual rule to the Shared rules list by clicking **Convert to shared**.
 
 ## Troubleshooting
 
-### [Edit shared rules](how-to/manage-reconciliation-rule.md)
+- Saving is rejected (duplicate code or name, invalid variable, or another user has just edited the rule): see [Shared rule saving requirements](#shared-rule-requirements).
 
-- Save is rejected (duplicate code or name, invalid variable, or someone else edited the rule): see [Shared rule requirements](../../reference/config/global-rule-rules.md).
+## Shared rule requirements
+
+Code must be 1–32 characters (letters, numbers, _, . or -) and cannot be changed after creation; codes and names must be unique; instructions must use existing variables; edits apply immediately to all linked request types.
+
+- Only operators and administrators can manage shared rules.
+- **Code**: 1–32 characters, using only letters, numbers, `_`, `.`, and `-`; the next code is suggested automatically; the code cannot be changed after creation; codes for archived rules are still considered used ("Rule code … has already been used.").
+- **Name** must be unique among other shared rules, including archived rules ("Rule name … has already been used."); when renaming, it must not match a rule specific to a linked request type ("Name … matches a rule specific to: …").
+- **Name** and **Validation instructions** are required; instructions must use at least one `{{input.…}}` or `{{doc.…}}` variable; the document type and fields mentioned must be included in the Document Types list.
+- If two people edit the same rule, the later save fails ("Rule … was edited by someone else. Reload and try again.").
+- Changes to a rule in use apply immediately to all linked request types (a confirmation dialog asks "Save and apply"). If a rule in use is archived, those request types will still reconcile according to the rule, but cannot be published until the link is removed (see [Publishing conditions](publish-request-type.md#publishing-conditions)).
+- When importing a JSON file, rules are matched by code (existing rules are updated, including archived rules; rules with new codes are created). The entire file is rejected if it contains two rules with the same code or name, a name that already belongs to another code in the library ("Rule name … is already used by code …"), invalid instructions, or is not a valid export ("The file is not a valid shared rule export.").

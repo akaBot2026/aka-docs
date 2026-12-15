@@ -3,7 +3,7 @@ title: "Approving requests"
 description: "The approver handles a task assigned to them in Tasks to Do."
 id: approve-task
 sidebar_label: Approving requests
-sidebar_position: 3
+sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
@@ -16,41 +16,35 @@ The approver handles a task assigned to them in Tasks to Do.
 - The user sees the notification "A request needs my approval" and wants to approve it.
 - The user has a pending approval step and wants to approve it.
 
-
 You have an approval step assigned to you and want to approve the request.
 
+## Before you start
 
-## Ways to do this
-
-- [Approve a task](how-to/approve-task.md) — Open Tasks to Do and click Approve on the row, or open the request and click Approve on the Your Tasks card; for steps that require a signature, sign with your signing password.
-
-## Used in guides
-
-- [Payment module](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
-
-## Before you begin
-
-- **[Approval action rules](../../reference/approvals/action-rules.md)**\
-  Returning requires a reason; delegating requires selecting another recipient; rejecting does not require a reason; approval may require a signature.
+- **[Approval action rules](overview.md#approval-action-rules)** — Returning requires a reason; delegating requires selecting another recipient; rejecting does not require a reason; approval may require a signature.
 
 ## Steps
 
-[Approve a task](how-to/approve-task.md)
+1. Open **Tasks to Process** in the sidebar. The "My Tasks" page opens on the **Pending** tab (1).
 
-1. [Approve a task](how-to/approve-task.md)
-   1. Open **Tasks to Do** in the sidebar; the "My Tasks" page opens on the **Pending** tab (1).
-      ![My Tasks page: (1) Pending tab, (2) Search field, (3) Approve button at the end of the row](/static/img/approve-task-list-payment-module.webp)
-   2. Find the task using the **Search** field (2) or, if needed, the **All Tasks**, **All Units**, and **All Due Dates** filters.
-   3. Click **Approve** (3) at the end of the row, or click the request to open its details page and then click **Approve** on the "Your Tasks" card (in the list, a confirmation dialog asks "Approve `{code}`?").
-   4. If the step has required custom fields, fill them in first (the Approve button remains disabled until all required fields are filled in). If the step allows budget allocation adjustments and you need to change a line item or cost center, follow [Adjust budget allocation during approval](how-to/adjust-allocation.md) before approving.
-   5. If the **Sign Approval** dialog appears, enter your **Signing Password** (and **Reason** if required), then click **Sign and Approve**. If you see the message "Please complete your signing profile first.", click **Go to Profile** to set up your signature, then return.
-   6. If no signing dialog appears, confirm the approval in the dialog (the **Reason** field is optional): click **Accept** (6) in the dialog opened from the list, or **Confirm** on the details page.
-      !["Approve \{code}?" dialog opened from the list: optional Reason field and (6) Accept button](/static/img/approve-task-dialog.webp)
-   Optional: [Signature and signing password are set up](../../troubleshooting/profile/signing-ready.md) — In Personal Profile → the "Signature" tab, the signature image and the text "Signing password set." are displayed. If this is not set up, consider [Setting a signature and signing password in your profile](../profile/how-to/set-signature.md).
+   ![My Tasks page: (1) Pending tab, (2) Search box, (3) Approve button at the end of the row](/static/img/approve-task-list-payment-module.webp)
+
+2. Find the task using the **Search** box (2), or use the **All Tasks**, **All Departments**, and **All Due Dates** filters if needed.
+
+3. Click **Approve** (3) at the end of the row, or click the request to open its details page and then click **Approve** on the "Your Tasks" card (in the list, a dialog asks "Approve `{code}`?").
+
+4. If the step has required custom fields, fill them in first (the Approve button stays disabled until all required fields are filled in). If the step allows budget allocation adjustments and you need to change a line item or cost center, follow [Allocation in approval](adjust-allocation.md) before approving.
+
+5. If the **Sign Approval** dialog appears, enter your **Signing Password** (and **Reason** if required), then click **Sign and Approve**. If you see "Complete your signing profile first.", click **Go to Profile** to set up your signature, then return.
+
+6. If no signing dialog appears, confirm the approval in the dialog (**Reason** is optional): click **Accept** (6) in the dialog opened from the list, or **Confirm** on the details page.
+
+   !["Approve \{code\}?" dialog opened from the list: optional Reason field and (6) Accept button](/static/img/approve-task-dialog.webp)
 
 ## Troubleshooting
 
-### [Approve a task](how-to/approve-task.md)
+- If a reason is required, delegation is needed, or signing is locked, see [Approval action rules](overview.md#approval-action-rules).
+- To return or reject the request, or delegate the task instead of approving it, see [Return a request](return-or-reject.md#return-a-request), [Reject a request](return-or-reject.md#reject-a-request), and [Delegate a task](delegate-task.md).
 
-- If a reason is required, delegation is needed, or signing is blocked, see [Approval action rules](../../reference/approvals/action-rules.md).
-- To return or reject a request, or delegate the task instead of approving it, see [Return a request](how-to/return-request.md), [Reject a request](how-to/reject-request.md), [Delegate a task](how-to/delegate-task.md).
+## Related
+
+- [Set up your signature and signing password](../profile/set-signature.md#result) — Your profile must have a signature image and signing password for approval steps that require a signature.

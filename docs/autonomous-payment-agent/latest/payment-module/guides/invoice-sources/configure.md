@@ -1,6 +1,6 @@
 ---
 title: "Source settings"
-description: "Administrators can choose which sources send invoices to Invoice Management (uploads, email, the e-invoice portal, AkaConnect, or Autonomous Payment Agent) and configure formats, sync frequency, and e-invoice portal checks."
+description: "Administrators can choose which sources send invoices to Invoice Management (uploads, email, the e-invoice portal, AkaConnect, or Autonomous Payment Agent) and configure formats, sync frequency, an…"
 id: configure
 sidebar_label: Source settings
 sidebar_position: 2
@@ -19,37 +19,43 @@ Administrators can choose which sources send invoices to Invoice Management (upl
 
 **Required permission:** admin
 
+The Administration → Invoice configuration → Incoming invoices page determines which sources are enabled and what files each source accepts, as well as how often it syncs.
 
-The Admin → Incoming invoices page determines which sources are enabled and what files each source accepts, as well as how often it syncs.
+Administration → Invoice configuration → Incoming invoices: enable or disable sources, add email mailboxes and e-invoice portal accounts, and connect AkaConnect and AkaPay. Administrators only.
 
+![Administration → Invoice configuration → Incoming invoices: the User upload card, the Email card with 1 mailbox, the Scheduled download from GDT card turned off, the AkaConnect connection card expanded with its connected mailbox, Sync frequency, Accepted formats, Maximum file size and Check on e-invoice portal, and the AkaPay account card turned off](/static/img/incoming-invoices-payment-module-2026-12-15.webp)
 
-## Ways to do this
+There are 5 sources: **User upload**, **Email** (reads invoices attached to messages in invoice mailboxes; see [Email](connect-mailbox.md)), **Scheduled download from GDT** (scheduled downloads from the General Department of Taxation's e-invoice portal), **AkaConnect connection** (Gmail, Outlook), and **AkaPay account** (invoices from an APA pipeline). Invoices from enabled sources appear on the Invoice Management page.
 
-- [Enable or disable invoice sources and save settings](how-to/configure.md) — In Admin → Incoming invoices, select the unit scope, enable or disable each source, configure formats, file size limits, e-invoice portal checks, and frequency, then click Save changes.
+Only administrators (and organization owners) can open the page (**Administration** → **Invoice configuration** → **Incoming invoices**) and save settings; other users cannot open the page or save settings (403 error). The page is available on desktop only and cannot be opened on a phone. Operators cannot access this page, but they can click **Sync now** on a source card in Invoice Management.
 
 ## Steps
 
-[Enable or disable invoice sources and save settings](how-to/configure.md)
+1. Open **Administration** → **Invoice configuration** → **Incoming invoices** (on a desktop computer).
+2. Each source is a card. Click the arrow on the left of a card to expand it and see its settings. The page has no **Unit** field: settings apply to the whole organization, and the receiving unit is chosen for each mailbox, connection or account when you add it (see [Source scope](overview.md#source-scope)).
+3. Enable or disable the toggle on each source card (labeled **Enabled** / **Disabled**): **User Upload**, **Email**, **Scheduled download from GDT**, **AkaConnect connection**, **AkaPay account**.
+4. For sources that receive files (User Upload, Email, AkaConnect), select **Accepted formats** (XML, PDF, Images) and **Maximum file size per file** (5, 10, or 15 MB).
+5. Enable **Check on the e-Invoice Portal** ("Automatically check after upload" / "after receipt") for sources that need to check invoice and seller details as soon as they are received.
+6. Select a **Sync frequency** for Email, AkaConnect and AkaPay (Every 5/15/30 minutes, Every hour), and set a **Download schedule** for **Periodic download from GDT**.
+7. Click **Save changes**. The message "Invoice source configuration saved" appears.
 
-Availability requirements: check the plan and permission requirements
+## Result
 
-1. [Enable or disable invoice sources and save settings](how-to/configure.md)
-   1. On a computer, open **Admin** → **Incoming invoices**.
-   2. In the **Unit** field, leave **All units** selected to edit the organization default, or select a unit to set its own frequency and download schedule.
-   3. Enable or disable the switch on each source card (labeled **Enabled** / **Disabled**): **User uploads**, **Email**, **Scheduled download from GDT**, **AkaConnect connection**, **Autonomous Payment Agent account**.
-   4. For sources that accept files (User uploads, Email, AkaConnect), select the **Accepted formats** (XML, PDF, Image) and **Maximum file size** (5, 10, or 15 MB).
-   5. Enable **Check on e-invoice portal** ("Automatically check after upload" / "after receipt") for sources that need the invoice status and seller checked as soon as they are received.
-   6. Choose the **Sync frequency** for Email (Real time, Every 5/15/30 minutes, Every hour), AkaConnect, and Autonomous Payment Agent (Every 5/15/30 minutes, Every hour; Real time is not available), and set the **Download schedule** for **Scheduled download from GDT**. For a unit, click **Use default** to clear its custom value.
-   7. Click **Save changes**. If you are editing a unit and have also changed an organization-wide setting, the **Apply to all units?** dialog lists the changes; click **Save and apply to all**. The confirmation message "Invoice source configuration saved" appears.
+**User Upload enabled** — The User Upload invoice source is enabled, so users can upload invoice files to the Invoice Management page.
 
-## Notes
+**Check:** Invoice Management does not show the warning "Upload source is turned off. Turn it back on in Admin › Incoming Invoices" and has a "User Upload" source card with an Upload button. For administrators: in Administration → Invoice configuration → Incoming invoices, the "User Upload" card shows "Enabled".
 
-- **[Invoice source settings: organization-wide or per-unit](../../reference/invoice-sources/unit-scope.md)**\
-  Enable/disable settings, formats, file size limits, and Check on e-invoice portal apply to the entire organization; frequency, download schedule, and source accounts are configured per unit.
+This source is enabled by default. This is an organization-wide setting, not configured separately for each unit. Regular users cannot enable it themselves; an administrator is required.
 
 ## Troubleshooting
 
-### [Enable or disable invoice sources and save settings](how-to/configure.md)
+- Where to choose the unit that receives invoices: [Invoice source settings: organization-wide or unit-specific](overview.md#source-scope).
+- Enabling a source alone is not enough to receive invoices through email, the e-Invoice Portal, AkaConnect, or Autonomous Payment Agent: you must also configure a mailbox or account. See [Add a mailbox](connect-mailbox.md#add-a-mailbox), [Download invoices periodically from the General Department of Taxation e-Invoice Portal](connect-tax-portal.md), [Connect AkaConnect](connect-akaconnect.md), and [Connect APA account](connect-apa.md).
 
-- Which settings apply organization-wide and which are per-unit: [Invoice source settings: organization-wide or per-unit](../../reference/invoice-sources/unit-scope.md).
-- Enabling a source is not enough to receive invoices through email, the e-invoice portal, AkaConnect, or Autonomous Payment Agent: you must also configure a mailbox or account. See [Add a mailbox for receiving invoices via IMAP](how-to/connect-mailbox.md), [Download invoices on a schedule from the General Department of Taxation e-invoice portal](how-to/connect-tax-portal.md), [Connect AkaConnect](how-to/connect-akaconnect.md), and [Connect APA account](how-to/connect-akapay.md).
+## Notes
+
+- **[Source scope](overview.md#source-scope)** — Source settings apply to the whole organization; the receiving unit is chosen for each mailbox, connection or account.
+
+## Related
+
+- [Invoice upload](../invoices/upload.md) — In Invoice Management, click Upload on the User Upload card, select an XML/PDF/image or ZIP file, and click Upload; the system automatically reads each invoice.

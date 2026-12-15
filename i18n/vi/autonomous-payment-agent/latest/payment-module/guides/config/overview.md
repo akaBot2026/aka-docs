@@ -1,17 +1,17 @@
 ---
-title: "Config"
-description: "Xem mục config."
+title: "Cấu hình"
+description: "Thiết lập loại đề nghị và quy tắc đối soát dùng chung."
 id: overview
-sidebar_label: Config
+sidebar_label: Cấu hình
 sidebar_position: 1
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Config
+# Cấu hình
 
-Xem mục config.
+Thiết lập loại đề nghị và quy tắc đối soát dùng chung.
 
-- [Quản lý quy tắc đối soát dùng chung](manage-reconciliation-rule.md)
-- [Cấu hình và phát hành loại đề nghị](publish-request-type.md)
-- [Quay lại phiên bản cũ của loại đề nghị](restore-request-type.md)
-- [Cách thực hiện](how-to/overview.md)
+## Các trang trong mục này
+
+- [Loại đề nghị](publish-request-type.md) — Quản trị viên muốn tạo hoặc thay đổi một loại đề nghị và đưa vào sử dụng.
+- [Quy tắc đối chiếu dùng chung](manage-reconciliation-rule.md) — Quản trị viên muốn tạo hoặc sửa một quy tắc đối soát chứng từ một lần và dùng cho nhiều loại đề nghị.

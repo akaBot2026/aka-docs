@@ -1,13 +1,13 @@
 ---
-title: "E-Invoice portal"
+title: "E-invoice portal"
 description: "An administrator wants the system to automatically download incoming invoices for a tax identification number from the General Department of Taxation E-Invoice Portal on a schedule."
 id: connect-tax-portal
-sidebar_label: E-Invoice portal
-sidebar_position: 6
+sidebar_label: E-invoice portal
+sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# E-Invoice portal
+# E-invoice portal
 
 An administrator wants the system to automatically download incoming invoices for a tax identification number from the General Department of Taxation E-Invoice Portal on a schedule.
 
@@ -18,38 +18,31 @@ An administrator wants the system to automatically download incoming invoices fo
 
 **Required permission:** admin
 
-
-Each E-Invoice Portal account is a lookup account for one tax identification number and belongs to one business unit.
-
-
-## Ways to do this
-
-- [Schedule invoice downloads from the General Department of Taxation E-Invoice Portal](how-to/connect-tax-portal.md) — Enable Scheduled downloads from GDT, set the download schedule, scope, invoice type, and invoice template symbol; add the business unit's E-Invoice Portal account, click Test connection, then Add.
+Each E-Invoice Portal account is a lookup account for one tax identification number. You choose its receiving unit when you add it.
 
 ## Steps
 
-[Schedule invoice downloads from the General Department of Taxation E-Invoice Portal](how-to/connect-tax-portal.md)
-
-Availability requirements: check the plan and permission requirements
-
-1. [Schedule invoice downloads from the General Department of Taxation E-Invoice Portal](how-to/connect-tax-portal.md)
-   1. Go to **Administration** → **Incoming invoices**; in the **Business unit** field, select the business unit that owns the tax identification number for which you want to download invoices.
-   2. On the **Scheduled downloads from GDT** card, turn on the toggle if it is **Off**.
-   3. Set the **Download schedule** (Daily, Twice a day, Weekly (Monday)) and the time in the **at** field; **Scope of each download** (Today only, Last 3, 7, or 30 days); **Invoice type** (With tax authority code, Without code, Created from a cash register); and **Invoice template symbol** (1–9). Click **Save changes**.
-   4. Under **E-Invoice Portal accounts**, click **Add account**. The **Add E-Invoice Portal account** dialog opens (a lookup account on hoadondientu.gdt.gov.vn).
-   5. Enter the **Business unit name** (the name registered for tax purposes; optional), **Portal username** (usually the tax identification number), and **Password**.
-   6. Click **Test connection** and wait for "Connection successful", then click **Add**. The account appears in the list with the status Not downloaded, Downloading, Downloaded, Partially downloaded, Authentication error, or Unable to connect (along with the last download time and most recent error, if any).
-   7. To download immediately instead of waiting for the schedule: in **Invoice management**, click **Sync now** on the **Scheduled downloads from GDT** card (only administrators and operators can see this button; the command runs for every E-Invoice Portal account in the organization that is not currently downloading).
-
-## Notes
-
-- **[Invoice source settings: organization-wide or per business unit](../../reference/invoice-sources/unit-scope.md)**\
-  Enable/disable settings, format, file size, and Test on the E-Invoice Portal apply to the entire organization; frequency, download schedule, and source accounts are configured separately for each business unit.
+1. Open **Administration** → **Invoice configuration** → **Incoming invoices**.
+2. On the **Scheduled download from GDT** card, turn on the toggle if it is **Disabled**.
+3. Set the **Download schedule** (Daily, Twice daily, Weekly (Monday)) and the time in the **at** field; **Scope per download** (Today only, the last 3, 7, or 30 days); **Invoice type** (Tax authority-coded, Uncoded, Generated from a POS); **Invoice template symbol** (1–9). Click **Save changes**.
+4. Under **Tax e-Invoice Portal accounts**, click **Add account**. The **Add Tax e-Invoice Portal account** dialog opens (for an account used to look up invoices on hoadondientu.gdt.gov.vn).
+5. In **Receiving unit**, choose the unit that owns this tax ID:
+   - Leave it empty (**All units**): invoices go to **Unallocated** and are assigned to a unit manually; see [Invoice allocation](../invoices/allocate-unit.md).
+   - Select one unit: invoices received through it go to that unit automatically.
+6. Enter the **Unit name** (the name on the tax registration, optional), **Portal username** (usually the tax ID), and **Password**.
+7. Click **Test connection** and wait for "Connection successful", then click **Add**. The account appears in the list with one of these statuses: Not downloaded, Downloading, Downloaded, Partially downloaded, Authentication error, or Unable to connect (along with the last download time and most recent error, if any).
+8. To download immediately without waiting for the schedule, go to **Invoice management** and click **Sync now** on the **Scheduled download from GDT** source (only administrators and operators can see this button; the command runs for all of the organization's Tax e-Invoice Portal accounts that are not currently downloading).
 
 ## Troubleshooting
 
-### [Schedule invoice downloads from the General Department of Taxation E-Invoice Portal](how-to/connect-tax-portal.md)
+- "Authentication error" or "Account locked": check the username and password on hoadondientu.gdt.gov.vn. "Unable to connect": the e-Invoice Portal is not responding; try again later.
+- "This portal username has already been added.": the account already exists. Use **Edit** to change the password (leave it blank to keep the current password).
+- **Sync now** skips accounts with **Authentication error** (the button is disabled if all accounts have errors); update the password first. "Unable to start sync": the source is turned off or experiencing a temporary issue.
 
-- "Authentication error" or "Account locked": check the username and password on hoadondientu.gdt.gov.vn. "Unable to connect": the E-Invoice Portal is not responding; try again later.
-- "This portal username has already been added.": the account already exists; use **Edit** to change the password (leave it blank to keep the current password).
-- **Sync now** skips accounts with **Authentication error** (the button is disabled when all accounts have errors); update the password first. "Unable to start sync": the source is turned off or there is a temporary error.
+## Notes
+
+- **[Source scope](overview.md#source-scope)** — Source settings apply to the whole organization; the receiving unit is chosen for each mailbox, connection or account.
+
+## Related
+
+- [Source settings](configure.md) — In Administration → Invoice configuration → Incoming invoices, enable or disable each source, adjust the format, capacity, Check on the e-Invoice Portal, and frequency, then click Save changes.

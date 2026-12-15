@@ -1,94 +1,139 @@
 ---
-title: "IMAP mailbox"
-description: "An administrator wants the system to automatically read invoice attachments from the organization's invoice-receiving mailbox via IMAP using an app password or OAuth."
+title: "Email"
+description: "Administrators connect one or more invoice mailboxes so the system reads invoice attachments from incoming email automatically."
 id: connect-mailbox
-sidebar_label: IMAP mailbox
-sidebar_position: 5
+sidebar_label: Email
+sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# IMAP mailbox
+# Email
 
-An administrator wants the system to automatically read invoice attachments from the organization's invoice-receiving mailbox via IMAP using an app password or OAuth.
+Administrators connect one or more invoice mailboxes so the system reads invoice attachments from incoming email automatically. Each mailbox is read over IMAP; you sign in to it with your Google or Microsoft account.
 
 **When to use:**
 
 - A supplier sends electronic invoices to a shared company email address.
 - The administrator wants emailed invoices to appear automatically in Invoice Management, without anyone uploading them.
-- The administrator wants to retrieve invoice attachments from the company's mailbox via IMAP.
+- The administrator wants invoices from one mailbox to go straight to a specific unit.
 
 **Required permission:** admin
 
+**On this page:**
 
-Each mailbox belongs to a unit; invoice attachments received from a mailbox are assigned to that unit. Gmail or Outlook mailboxes can also be connected through AkaConnect ([Receive invoices from Gmail/Outlook through AkaConnect](connect-akaconnect.md)).
+- [The Email source](#the-email-source)
+- [Add a mailbox](#add-a-mailbox)
+- [Choose a sign-in method](#choose-a-sign-in-method)
+- [Sign in with Google](#sign-in-with-google)
+- [Sign in with Microsoft](#sign-in-with-microsoft)
+- [Other sign-in methods](#other-sign-in-methods)
 
-Only messages received after the first scan are read; older messages in the mailbox are not imported.
+## The Email source
 
-Unverified: Reading messages and adding their attachments to Invoice Management has not been released (as of 2026-11-09); for now, the mailbox can be saved and its connection tested, but invoices do not yet appear in the list.
+**Email** is one of the sources on **Administration** → **Invoice configuration** → **Incoming invoices**. Its card reads "Reads invoices attached to messages in invoice mailboxes over IMAP." and shows how many mailboxes are connected and when they last synced, for example "1 mailbox · Last synced 15/12/2026 13:11".
 
+- Turn on the toggle on the right of the card to receive invoices from email. Invoices from enabled sources go to **Invoice Management**.
+- Click the arrow on the left of the card to expand it. The expanded card lists the connected mailboxes and the source settings: **Sync frequency**, **Accepted formats** (XML, PDF, Image), **Maximum file size** and **Check on the e-invoice portal**. See [Source settings](configure.md).
 
-## Ways to do this
+Only messages received after a mailbox's first scan are read; older messages already in the mailbox are not imported.
 
-- [Add an invoice-receiving mailbox through IMAP](how-to/connect-mailbox.md) — Select a unit, click Add mailbox on the Email tab, enter the address, choose a sign-in method (app password or OAuth), click Test connection, then click Add.
+Gmail and Outlook mailboxes can also be connected through AkaConnect instead of signing in here: see [AkaConnect](connect-akaconnect.md).
 
-## See also
+## Add a mailbox
 
-- [Receive invoices from Gmail/Outlook through AkaConnect](connect-akaconnect.md) — An administrator wants to receive invoice attachments from a Gmail or Outlook mailbox connected through AkaConnect, without configuring IMAP.
+Open the Email card, click **Add mailbox**, choose the receiving unit, enter the email address, pick a sign-in method, fill in its fields, test the connection and click **Add**.
 
-## Used in these guides
+### Steps
 
-- [Manage incoming invoice sources](features/settings.md) — Administration → Incoming Invoices page: enable or disable sources, configure mailboxes and E-Invoice Portal accounts, and connect AkaConnect and Autonomous Payment Agent. Administrators only.
-- [Receive invoices from Gmail/Outlook through AkaConnect](connect-akaconnect.md) — An administrator wants to receive invoice attachments from a Gmail or Outlook mailbox connected through AkaConnect, without configuring IMAP.
+1. Open **Administration** → **Invoice configuration** → **Incoming invoices** (administrators only, on desktop).
+2. On the **Email** card, turn on the toggle if it is off, then expand the card.
+3. Click **Add mailbox**. The **Add invoice mailbox** dialog opens. It reminds you that passwords and secret keys are encrypted and are not shown again after saving.
+4. In **Receiving unit**, choose where invoices from this mailbox go:
+   - Leave it empty (**All units**): invoices go to **Unallocated**, where a department lead, operator or admin assigns each one to a unit; see [Invoice allocation](../invoices/allocate-unit.md).
+   - Select one unit: invoices from this mailbox are assigned to that unit automatically.
+5. Enter the **Email address** of the mailbox (required).
+6. Under **Sign-in method**, choose **Google** or **Microsoft**. A **Setup steps** box appears under the list, and the right side of the dialog shows the fields for that method: see [Sign in with Google](#sign-in-with-google) or [Sign in with Microsoft](#sign-in-with-microsoft). Until you choose, the right side reads "Choose a sign-in method on the left to continue…".
+7. Fill in every field marked with **\***, then sign in with the provider. The dialog notes "Fill in all fields marked * to test the connection and save."
+8. Click **Test connection** at the bottom left and wait for the result.
+9. Click **Add** (or **Cancel** to close without saving). The mailbox appears on the Email card with its status; use the pencil icon to edit it and the trash icon to remove it.
+10. The system scans the mailbox at the source's **Sync frequency**. The first scan only records the mailbox's current position. After that, each attachment in an accepted format becomes an invoice with source **Email** in **Invoice Management**, goes to the receiving unit chosen in step 4, and passes through the same checks as uploaded invoices. To scan right away, an administrator or operator can click **Sync now** on the Email source in **Invoice Management**.
 
-## Steps
+## Choose a sign-in method
 
-[Add an invoice-receiving mailbox through IMAP](how-to/connect-mailbox.md)
+| Sign-in method | Use it for | IMAP server |
+| --- | --- | --- |
+| **Google** | Gmail and Google Workspace mailboxes | imap.gmail.com, port 993 (set automatically) |
+| **Microsoft** | Microsoft 365 and Outlook mailboxes | outlook.office365.com, port 993 (pre-filled, can be changed) |
 
-Availability requirements: check plan and permission requirements
+Both methods use OAuth: you create an app with the provider, copy its details into the dialog, then sign in with the mailbox's own account so the system can read it. You never enter the mailbox password.
 
-1. [Add an invoice-receiving mailbox through IMAP](how-to/connect-mailbox.md)
-   1. Open **Administration** → **Incoming Invoices**; in the **Unit** field, select the unit that will receive invoices from this mailbox.
-   2. On the **Email** tab, if the status is **Disabled**, turn on the toggle (the settings and mailbox list appear only when enabled), select the **Sync frequency** (Real time, Every 5/15/30 minutes, Every hour), then click **Save changes** at the top of the page (the toggle applies to all units).
-   3. Under **Invoice-receiving mailboxes**, click **Add mailbox**. The **Add invoice-receiving mailbox** dialog opens; enter the **Email address**.
-   4. How does the mailbox sign in to IMAP?
-      - **password**: The mail server allows IMAP sign-in with a password or app password — [Sign in to a mailbox with an app password](how-to/mailbox-password.md); check plan and permission requirements
-        - Note: [Invoice source settings: organization-wide or per unit](../../reference/invoice-sources/unit-scope.md) — Enable/disable, format, size, and Test on the E-Invoice Portal apply to the entire organization; frequency, download schedule, and source account are configured per unit.
-        1. [Sign in to a mailbox with an app password](how-to/mailbox-password.md)
-           1. Under **Sign-in method**, select **App password** (the default when adding a new mailbox).
-           2. In the two fields below **Email address**, enter the **IMAP server** (for example, imap.congty.vn) and check the **Port** (pre-filled with 993).
-           3. Enter the **Username** if it differs from the email address (if left blank, the email address is used by default).
-           4. Enter the mailbox's **App password**. When editing a mailbox, leave this blank to keep the saved password; this works only if the mailbox still uses password sign-in and the server has not changed. Otherwise, the dialog displays "Enter password: the saved password cannot be kept when changing the server."
-      - **oauth**: A Microsoft 365, Gmail (Google Workspace), or custom identity server mailbox that only allows OAuth sign-in — [Sign in to a mailbox with OAuth (Microsoft 365, Google, other servers)](how-to/mailbox-oauth.md); check plan and permission requirements
-        - Note: [Invoice source settings: organization-wide or per unit](../../reference/invoice-sources/unit-scope.md) — Enable/disable, format, size, and Test on the E-Invoice Portal apply to the entire organization; frequency, download schedule, and source account are configured per unit.
-        1. [Sign in to a mailbox with OAuth (Microsoft 365, Google, other servers)](how-to/mailbox-oauth.md)
-           1. Under **Sign-in method**, select **OAuth - Microsoft 365**, **OAuth - Google**, or **OAuth - other identity server**. The dialog displays **Setup steps** for that option.
-           2. Create an OAuth client with the provider by following the **Setup steps**: Microsoft Entra (App registrations, the IMAP.AccessAsApp permission, and mailbox authorization in Exchange Online); Google Cloud Console (an OAuth client of type Web application, and add the **Redirect URL** shown in the dialog to the authorized redirect URIs); other servers (a client using the client-credentials flow with permission to read mailboxes over IMAP).
-           3. Enter the client details: Microsoft 365 requires **Directory (tenant) ID**, **Client ID**, and **Client secret** (if the **IMAP server** field is blank, outlook.office365.com and port 993 are filled in automatically); Google requires **Client ID** and **Client secret** (the server imap.gmail.com is fixed, and the server and port fields are hidden); other servers require **Token URL** (must start with https://), **Client ID**, **Client secret**, **Scope (optional)**, as well as the **IMAP server** and **Port** at the top of the dialog.
-           4. For Google only: click **Sign in with Google** (available only after entering an email address, Client ID, and Client secret), sign in to the account matching the email address, and grant permission in the pop-up window; wait for "Signed in with Google." Until signed in, **Test connection** and **Add** are unavailable.
-   5. Click **Test connection** and wait for "Connection successful" (optional, but recommended; the button is available only after all required information has been entered).
-   6. Click **Add**. The mailbox appears in the list with a status (Connected, Authentication error, Unable to connect, Not synced); the pencil (**Edit**) and trash (**Remove**) icons appear at the end of the row.
-   7. After the mailbox is added, the system scans it according to the **Sync frequency**. The first scan only records the mailbox's current position: existing messages are not imported; only new messages are read. Each attachment in a supported format (XML, PDF, or image) becomes an **Email** source invoice in **Invoice Management**, assigned to the mailbox's unit, and then goes through the same validation steps as an uploaded invoice.
-   8. To scan immediately instead of waiting for the schedule, an administrator or operator can click **Sync now** on the **Email** tab at the top of **Invoice Management**. The tab displays "Syncing…" until all mailboxes have finished scanning, then shows the most recent sync time.
+## Sign in with Google
 
-## Notes
+### Setup steps
 
-- **[Invoice source settings: organization-wide or per unit](../../reference/invoice-sources/unit-scope.md)**\
-  Enable/disable, format, size, and Test on the E-Invoice Portal apply to the entire organization; frequency, download schedule, and source account are configured per unit.
+These are the steps shown in the dialog's **Setup steps** box:
+
+1. In Google Cloud Console, create an OAuth client of type **Web application** (enable the Gmail API if asked).
+2. Add the **Redirect URL** shown in the dialog to the client's authorized redirect URIs.
+3. Copy the client ID and client secret into the form.
+4. Click **Sign in with Google** and allow access to the mailbox (scope https://mail.google.com/, together with openid and email to read the account address).
+5. The IMAP server is imap.gmail.com, port 993.
+
+### Fields
+
+- **Client ID** (required), for example 123456789012-abc123.apps.googleusercontent.com.
+- **Client secret**.
+- **Import Google client JSON**: fills in the client ID and secret from the JSON file you downloaded from Google Cloud Console.
+- **Redirect URL**: read-only, with a copy button. Add exactly this URL to the list of allowed redirect URIs of the OAuth client.
+- **Sign in with Google**: available once the required fields are filled in. Sign in with the account that matches **Email address** and grant access in the pop-up window. **Test connection** and **Add** stay unavailable until you have signed in.
+
+## Sign in with Microsoft
+
+### Setup steps
+
+These are the steps shown in the dialog's **Setup steps** box:
+
+1. Register a web app in Microsoft Entra for your account type and create a client secret.
+2. Add the delegated permissions **IMAP.AccessAsUser.All**, **openid**, **profile**, **email** and **offline_access**.
+3. Add the web **Redirect URL** shown in the dialog. You can import the app's manifest, then enter the secret separately.
+4. Click **Sign in with Microsoft** with the mailbox address and grant access.
+5. Test the connection, then save. Renew the client secret before it expires.
+
+### Fields
+
+- **IMAP server** (required, pre-filled with outlook.office365.com) and **Port** (required, 993).
+- **Microsoft account type**, for example **Work or school**.
+- **Directory (tenant) ID** (required).
+- **Client ID** (required).
+- **Client secret** (required).
+- **Import Microsoft app JSON or Entra manifest**: fills in the app details from a JSON file; enter the secret separately.
+- **Redirect URL**: read-only, with a copy button. Add exactly this URL to the list of allowed redirect URIs of the app.
+- **Sign in with Microsoft**: available once the required fields are filled in. Sign in with the mailbox address and grant access.
+
+## Other sign-in methods
+
+Earlier versions of the dialog also offered **App password** and **OAuth - Other identity provider**. The current dialog shows only **Google** and **Microsoft**; if your **Sign-in method** list still includes the other options, they work as follows.
+
+- **App password**: enter the **IMAP server** (for example imap.congty.vn), check the **Port** (993), enter the **Username** if it differs from the email address, and enter the mailbox's **App password**. When editing, leave the password blank to keep the saved one; this works only if the server has not changed ("Enter password: the saved password cannot be kept when changing the server.").
+- **OAuth - Other identity provider**: create a client that uses the client-credentials flow and can read mailboxes over IMAP, then enter the **Token URL** (must start with https://), **Client ID**, **Client secret**, optional **Scope**, and the **IMAP server** and **Port**.
 
 ## Troubleshooting
 
-### [Add an invoice-receiving mailbox through IMAP](how-to/connect-mailbox.md)
-
-- "Authentication error": incorrect password, Client ID, or Client secret. "Unable to connect": incorrect server or port. "IMAP server is not allowed" / "This IMAP server is not allowed.": the server is blocked by the system (for example, an internal address); use a different server.
+- "Authentication error": wrong client ID, client secret or password. "Unable to connect": wrong IMAP server or port. "This IMAP server is not allowed.": the server is blocked by the system (for example, an internal address); use another server.
 - "This mailbox has already been added.": the address is already in the list.
-- "Password encryption key is not configured. Contact your system administrator.": the system operations team must configure it; organization administrators cannot fix this themselves.
-- If you don't see the Add mailbox button and instead see "Select a unit above to add.": select a unit in step 1.
-
-### [Sign in to a mailbox with OAuth (Microsoft 365, Google, other servers)](how-to/mailbox-oauth.md)
-
-- "The browser blocked the sign-in window.": click **Open sign-in page** or allow pop-ups.
-- "The Google sign-in session used a different email address.": sign in again with the account matching the address you entered.
+- "Password encryption key is not configured. Contact your system administrator.": the system operations team must configure this; an organization administrator cannot fix it.
+- "Your browser blocked the sign-in window.": click **Open sign-in page** or allow pop-ups for the site.
+- "The Google sign-in session was for a different email address.": sign in again with the account that matches **Email address**.
 - "Google did not return a long-lived token…": remove the app's access in your Google account, then sign in again.
 - "Google rejected the Client ID or Client secret.": check the client details in Google Cloud Console.
-- "This Token URL is not allowed.": use a different HTTPS Token URL.
-- When editing: leave **Client secret** blank to keep the saved secret, unless you change the Client ID, Token URL, or server; for Google, if you change the email address or Client ID, click **Sign in with Google** again.
+- "This Token URL is not allowed.": use a different HTTPS Token URL (Other identity provider only).
+- When editing a mailbox: leave **Client secret** blank to keep the saved secret, unless you change the client ID, the Token URL or the server. If you change the email address or the client ID, sign in with Google or Microsoft again.
+
+## Notes
+
+- **[Source scope](overview.md#source-scope)** — Source settings apply to the whole organization; the receiving unit is chosen for each mailbox, connection or account.
+
+## Related
+
+- [Source settings](configure.md) — Turn sources on or off and set formats, file size, sync frequency and e-invoice portal checks.
+- [AkaConnect](connect-akaconnect.md) — Connect Gmail or Outlook mailboxes through AkaConnect instead.

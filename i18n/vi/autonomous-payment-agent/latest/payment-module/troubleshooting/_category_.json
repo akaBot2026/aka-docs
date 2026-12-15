@@ -1,10 +1,10 @@
 {
-  "label": "Troubleshooting",
-  "position": 4,
+  "label": "Khắc phục sự cố",
+  "position": 3,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Kiểm tra trạng thái mong đợi của trợ lý, hóa đơn, nguồn hóa đơn, hồ sơ cá nhân và đề nghị để xác nhận mọi thứ đã thiết lập đúng."
+    "type": "doc",
+    "id": "overview"
   }
 }

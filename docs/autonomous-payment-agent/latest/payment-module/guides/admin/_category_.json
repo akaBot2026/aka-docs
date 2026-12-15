@@ -1,10 +1,10 @@
 {
   "label": "Admin",
-  "position": 2,
+  "position": 16,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Administer users, the organization structure, approver groups, working hours, and AI settings for the assistant and document processing."
+    "type": "doc",
+    "id": "overview"
   }
 }

@@ -1,10 +1,10 @@
 {
   "label": "Assistant",
-  "position": 4,
+  "position": 10,
   "collapsible": true,
-  "collapsed": false,
+  "collapsed": true,
   "link": {
-    "type": "generated-index",
-    "description": "Use the AI Assistant to read invoices or statements and prepare draft payment requests through chat."
+    "type": "doc",
+    "id": "overview"
   }
 }
