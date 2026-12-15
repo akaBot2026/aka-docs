@@ -1,0 +1,10 @@
+{
+  "label": "Documents",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Only confirmed documents can be exported; Review claim and decision rules; Document upload rules"
+  }
+}

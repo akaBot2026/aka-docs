@@ -1,0 +1,10 @@
+{
+  "label": "API",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "API key rules; Public API limits"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "label": "Pipelines",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Classify documents by type; Copy a pipeline; Create a document-extraction pipeline; Delete a pipeline; Control how long documents are kept; Test a pipeline before publishing; Change a published pipeline"
+  }
+}

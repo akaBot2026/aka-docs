@@ -1,0 +1,10 @@
+{
+  "label": "How-to",
+  "position": 99,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Get more extraction quota; View quota and usage"
+  }
+}
