@@ -17,7 +17,7 @@ Bên được cấp phép theo đây đồng ý tuân thủ và thực hiện th
 
 - **"Đối tác Ủy quyền"** là bất kỳ nhà phân phối, đại lý bán lại hoặc đối tác kinh doanh nào của Phần mềm được Bên cấp phép ủy quyền.
 - **"Thông tin Bảo mật"** là toàn bộ thông tin do Bên cấp phép cung cấp hoặc thay mặt Bên cấp phép cung cấp cho Bên được cấp phép, liên quan đến, nhưng không giới hạn ở, chính sách, sản phẩm, dịch vụ, kế hoạch, giá cả, hoạt động tiếp thị, tài chính, cơ hội thị trường, quy trình, hoạt động kinh doanh và bán hàng trong quá khứ, hiện tại và tương lai của Bên cấp phép; công nghệ, dữ liệu kỹ thuật, phần mềm, bí quyết, bí mật kinh doanh, nghiên cứu, phát triển, thông lệ kinh doanh, quan điểm quản lý, hoạt động kinh tế, hoạt động kinh doanh, hoạt động thương mại và kiến thức kỹ thuật; bất kỳ thông tin hoặc tài liệu nào có tên, ký hiệu, tên thương mại hoặc nhãn hiệu và/hoặc quyền sở hữu trí tuệ; các điều khoản và điều kiện của Thỏa thuận này và bất kỳ thông tin nào khác có tính chất bảo mật hoặc độc quyền. Thông tin này có thể tồn tại dưới dạng sổ tay, tài liệu, bản tin, báo cáo, thư từ, bản vẽ, tệp máy tính, bản in, phần mềm máy tính, đĩa CD-Rom, băng video, giao tiếp bằng lời nói hoặc hình thức khác. Trường hợp tiết lộ bằng văn bản, Thông tin Bảo mật phải được đánh dấu, đóng dấu và gắn nhãn "Bảo mật" hoặc cảnh báo tương tự khác; hoặc trường hợp tiết lộ bằng lời nói hoặc hình thức khác, Thông tin Bảo mật phải được xác định bằng lời nói là bảo mật hoặc độc quyền tại thời điểm tiết lộ và sau đó bản tóm tắt bằng văn bản của việc tiết lộ đó, được đánh dấu rõ ràng là "Bảo mật" hoặc "Độc quyền" hoặc tương tự, phải được gửi cho bên nhận trong vòng ba mươi (30) ngày kể từ ngày tiết lộ ban đầu.
-- **"Tài liệu"** là tài liệu hướng dẫn sử dụng và các tài liệu bằng văn bản khác liên quan đến Phần mềm mà Bên cấp phép cung cấp cho người dùng cuối của Phần mềm đó.
+- **"Tài liệu"** là tài liệu hướng dẫn sử dụng, hướng dẫn cài đặt, hướng dẫn cấu hình, yêu cầu phần cứng, cùng các tài liệu bằng văn bản khác liên quan đến Phần mềm mà Bên cấp phép cung cấp cho người dùng cuối của Phần mềm đó.
 - **"Bên được cấp phép"** là cá nhân hoặc tổ chức được cấp phép hoặc được ủy quyền sử dụng Phần mềm theo Thỏa thuận này.
 - **"Phần mềm"** là các chương trình máy tính độc quyền của Bên cấp phép và các tài liệu khác được cung cấp liên quan đến việc sử dụng (các) chương trình đó, được xác định là được cấp phép cho Bên được cấp phép trong Đơn đặt hàng áp dụng.
 - **"Tài liệu của Bên cấp phép"** là bất kỳ phần mềm, chương trình, công cụ, hệ thống, dữ liệu hoặc tài liệu nào khác do Bên cấp phép cung cấp cho Bên được cấp phép trong quá trình thực hiện theo Thỏa thuận này, bao gồm nhưng không giới hạn ở Phần mềm và Tài liệu, cũng như bất kỳ thông tin, tài liệu hoặc phản hồi nào do Bên được cấp phép cung cấp cho Bên cấp phép liên quan đến Phần mềm và Tài liệu.
@@ -39,6 +39,7 @@ Bên được cấp phép xác nhận rằng Bên cấp phép có lợi ích đ�
 Bên được cấp phép:
 
 - đồng ý tuân thủ mọi yêu cầu pháp lý liên quan đến việc sử dụng Phần mềm;
+- đồng ý cài đặt, cấu hình và vận hành Phần mềm tuân thủ đầy đủ Tài liệu, bao gồm hướng dẫn cài đặt, hướng dẫn cấu hình và yêu cầu phần cứng, đồng thời bảo đảm môi trường triển khai Phần mềm đáp ứng các yêu cầu phần cứng đó;
 - đồng ý rằng mọi quyền đối với Phần mềm không được cấp phép rõ ràng đều thuộc về Bên cấp phép;
 - đồng ý không cấp phép lại, chuyển nhượng, chuyển giao, thế chấp, dùng làm tài sản bảo đảm hoặc gây bất lợi cho Phần mềm hoặc bất kỳ quyền nào được cấp trong Thỏa thuận này, ngoại trừ theo cách được quy định rõ ràng trong Thỏa thuận;
 - đồng ý không sử dụng Phần mềm theo bất kỳ cách thức hoặc mục đích nào vi phạm các điều khoản của Thỏa thuận này;
@@ -73,6 +74,8 @@ Bên được cấp phép sẽ bồi thường, bảo vệ và giữ cho Bên c�
 ## Giới hạn trách nhiệm
 
 **Trách nhiệm của Bên cấp phép đối với Bên được cấp phép theo bất kỳ điều khoản nào của Thỏa thuận này, đối với thiệt hại được phán quyết cuối cùng, sẽ được giới hạn ở số tiền Bên được cấp phép đã thanh toán cụ thể cho Phần mềm này.** Trong mọi trường hợp, Bên cấp phép sẽ không chịu trách nhiệm đối với thiệt hại gián tiếp, ngẫu nhiên, đặc biệt hoặc hệ quả, bao gồm chi phí, phí tổn, phí luật sư, mất dữ liệu, mất khả năng sử dụng, mất lợi nhuận hoặc gián đoạn hoạt động kinh doanh mà Bên được cấp phép hoặc bất kỳ người nào khác phải gánh chịu, dù phát sinh theo cách nào liên quan đến Thỏa thuận này hoặc việc thực hiện Thỏa thuận, bất kể nguyên nhân hay lý thuyết trách nhiệm nào (bao gồm cả sự sơ suất), ngay cả khi Bên cấp phép đã được cảnh báo về khả năng xảy ra tổn thất hoặc thiệt hại đó. Bên cấp phép và bên kế thừa sẽ không chịu trách nhiệm theo Thỏa thuận này (i) nếu Phần mềm không được sử dụng theo Tài liệu hoặc vi phạm Thỏa thuận này; hoặc (ii) nếu lỗi hoặc trách nhiệm pháp lý phát sinh do Bên được cấp phép hoặc phần mềm/dịch vụ của bên thứ ba gây ra. Bên cấp phép sẽ không chịu trách nhiệm đối với bất kỳ khiếu nại hoặc thiệt hại nào phát sinh từ hoặc liên quan đến phần mềm của bên thứ ba được cấp phép theo đây.
+
+**Bên cấp phép sẽ không chịu trách nhiệm đối với bất kỳ sai sót, thiếu chính xác, mất mát hoặc hư hỏng nào của dữ liệu nghiệp vụ của Bên được cấp phép, hoặc đối với bất kỳ tổn thất hay thiệt hại nào do đó gây ra, nếu các sự việc này phát sinh từ hoặc liên quan đến việc Bên được cấp phép không cài đặt, cấu hình hoặc vận hành Phần mềm theo Tài liệu, bao gồm hướng dẫn cài đặt, hướng dẫn cấu hình và yêu cầu phần cứng.**
 
 ## Nghĩa vụ bảo mật
 
@@ -116,7 +119,9 @@ Thỏa thuận này được điều chỉnh và giải thích theo pháp luật
 
 Các Bên đồng ý thêm rằng mọi thủ tục tố tụng trọng tài được tiến hành theo mục này, bao gồm sự tồn tại của bất kỳ thủ tục tố tụng trọng tài nào, thông tin được tiết lộ trong quá trình tố tụng trọng tài đó, và bất kỳ dàn xếp, đàm phán, thảo luận, đề xuất và phán quyết liên quan, sẽ được coi là Thông tin Bảo mật như đã định nghĩa ở trên. Tuy nhiên, các Bên có thể tiết lộ thông tin đó cho tòa án có thẩm quyền, khi cần thiết để yêu cầu thi hành bất kỳ phán quyết nào do trọng tài viên đưa ra.
 
-**Tuân thủ xuất khẩu.** Bên được cấp phép xác nhận rằng Phần mềm có thể chịu sự điều chỉnh của các quy định kiểm soát xuất khẩu tại các quốc gia nơi hoạt động, và Bên được cấp phép theo đây tuyên bố và đồng ý sẽ không trực tiếp hoặc gián tiếp xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng Phần mềm trái với luật hoặc quy định của bất kỳ cơ quan chính phủ nào khác có thẩm quyền đối với việc xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng đó.
+## Tuân thủ xuất khẩu
+
+Bên được cấp phép xác nhận rằng Phần mềm có thể chịu sự điều chỉnh của các quy định kiểm soát xuất khẩu tại các quốc gia nơi hoạt động, và Bên được cấp phép theo đây tuyên bố và đồng ý sẽ không trực tiếp hoặc gián tiếp xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng Phần mềm trái với luật hoặc quy định của bất kỳ cơ quan chính phủ nào khác có thẩm quyền đối với việc xuất khẩu, nhập khẩu, truyền tải hoặc sử dụng đó.
 
 ## Chuyển nhượng
 

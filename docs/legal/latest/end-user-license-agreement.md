@@ -17,7 +17,7 @@ LICENSEE HEREBY AGREES TO COMPLY AND ABIDE WITH THE FOLLOWING:
 
 - **"Authorized Partner"** means any of Software's distributors, resellers or other business partners authorized by the Licensor.
 - **"Confidential Information"** means all information furnished by or on behalf of the Licensor to the Licensee which relates, but is not limited to, the Licensor's past, present and future policy, products, services, plans, pricing, marketing, finances, market opportunities, process, sales and/or business affairs, technology, technical data, software, know-how, trade secrets, research, development, trade practices, management viewpoints, economic activities, business activities, commercial activities and technical knowledge, any information or materials with the name, sign, trade name or trade mark and/or intellectual property rights; the terms and conditions of this Agreement and any other information is confidential or proprietary in nature. Such information may be in the form and nature of handbooks, documents, bulletins, reports, letters, drawings, computer files, print-outs, computer software, CD-Rom Discs, video tapes, verbal communications or otherwise. In the event of disclosure in written form, the Confidential Information shall be marked, stamped and labeled "Confidential" or another similar warning; or any disclosure in verbal and other forms, the Confidential Information must be identified orally as confidential or proprietary at the disclosing time and thereafter a written summary of such disclosure, conspicuously marked as "Confidential" or "Proprietary" or the like, shall be delivered to the receiving party within thirty (30) days of the original disclosure.
-- **"Documentation"** means the user manual and other written material relating to the Software that Licensor makes available to end users of that same Software.
+- **"Documentation"** means the user manual, installation guides, configuration guides, hardware requirements, and other written material relating to the Software that Licensor makes available to end users of that same Software.
 - **"Licensee"** means the individual or entity that is licensed or authorized to use the Software under this EULA.
 - **"Software"** means the Licensor proprietary computer programs and other materials provided in relation to the use of such program(s) identified as being licensed to Licensee in applicable Purchase Order.
 - **"Licensor Materials"** means any software, programs, tools, systems, data or other materials made available by Licensor to Licensee in the course of the performance under this EULA including, but not limited to, the Software and Documentation, as well as any information, materials or feedback provided by Licensee to Licensor relating to the Software and Documentation.
@@ -39,6 +39,7 @@ The Licensee acknowledges that Licensor has a proprietary interest in the Softwa
 The Licensee:
 
 - agrees to comply with all legal requirements in connection with the use of the Software;
+- agrees to install, configure and operate the Software in full compliance with the Documentation, including the installation guides, configuration guides and hardware requirements, and to ensure that the environment in which the Software is deployed meets such hardware requirements;
 - agrees that all rights in and to any of the Software not expressly licensed are reserved to Licensor;
 - agrees not to sublicense, assign, transfer, pledge, offer as security, or otherwise encumber the Software or any of the rights granted in this EULA in any way other than as expressly provided in the EULA;
 - agrees not to use any of the Software in any manner or for any purpose in violation of the terms of this EULA;
@@ -77,6 +78,8 @@ The Licensor may control the defense of any Indemnified Claim, including appeals
 THE LICENSOR'S LIABILITY TO THE LICENSEE UNDER ANY PROVISIONS OF THIS EULA FOR DAMAGES FINALLY AWARDED SHALL BE LIMITED TO THE AMOUNT THE LICENSEE PAID SPECIFICALLY FOR THIS SOFTWARE. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, INCLUDING COSTS, EXPENSES, ATTORNEY'S FEES, LOSS OF DATA, LOSS OF USE, LOSS OF PROFITS OR INTERRUPTION OF BUSINESS SUFFERED BY THE LICENSEE OR ANY OTHER PERSON IN ANY WAY ARISING OUT OF OR RELATED TO THE EULA OR PERFORMANCE HEREBY HOWEVER CAUSED OR ON ANY THEORY OF LIABILITY (INCLUDING NEGLIGENCE), EVEN THOUGH THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSS OR DAMAGE.
 
 The Licensor and its successors will not be responsible under this EULA (i) if the Software is not used in accordance with the Documentation or in breach of this EULA; or (ii) if the defect or liability is caused by the Licensee or third-party software or service. THE LICENSOR SHALL NOT BE LIABLE FOR ANY CLAIMS OR DAMAGES ARISING FROM OR RELATED TO THIRD-PARTY SOFTWARE LICENSED HEREUNDER.
+
+THE LICENSOR SHALL NOT BE LIABLE FOR ANY ERROR, INACCURACY, LOSS OR CORRUPTION OF THE LICENSEE'S BUSINESS DATA, OR FOR ANY RESULTING LOSS OR DAMAGE, ARISING FROM OR RELATED TO THE LICENSEE'S FAILURE TO INSTALL, CONFIGURE OR OPERATE THE SOFTWARE IN ACCORDANCE WITH THE DOCUMENTATION, INCLUDING THE INSTALLATION GUIDES, CONFIGURATION GUIDES AND HARDWARE REQUIREMENTS.
 
 ## Confidential Obligation
 
@@ -120,7 +123,9 @@ The EULA will be governed by and construed in accordance with the laws of where 
 
 The Parties further agree that all arbitral proceedings conducted pursuant to this section, including the existence of any arbitral proceedings, information disclosed in the course of such arbitral proceedings, and any settlements, negotiations, discussions, proposals, and awards related thereto shall be considered the Confidential Information as defined above. The Parties may, however, disclose such information to an appropriate court, as is necessary to seek enforcement of any award rendered by the arbitrator.
 
-**Export Compliance.** The Licensee acknowledges that the Software may be subject to export control regulations in countries in which they operate, and the Licensee hereby declares and agrees that it will not directly or indirectly export, import, transmit or use the Software contrary to the laws or regulations of any other governmental entity that has jurisdiction over such export, import, transmission or use.
+## Export Compliance
+
+The Licensee acknowledges that the Software may be subject to export control regulations in countries in which they operate, and the Licensee hereby declares and agrees that it will not directly or indirectly export, import, transmit or use the Software contrary to the laws or regulations of any other governmental entity that has jurisdiction over such export, import, transmission or use.
 
 ## Assignment
 
