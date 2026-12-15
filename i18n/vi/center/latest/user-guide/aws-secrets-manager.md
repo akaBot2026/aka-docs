@@ -28,15 +28,7 @@ akaBot Center hỗ trợ AWS Secrets Manager ở 2 khu vực chính:
 | **Tài khoản Agent** | Chọn **AWS Secrets Manager** và chọn **Secret Name** (không cần nhập mật khẩu). | Khi Agent gửi Heartbeat và nhận Job, Center tự động lấy username và password thật từ AWS, mã hóa mật khẩu rồi gửi xuống cho Agent đăng nhập chạy Job. |
 | **Asset (`AWS_SECRET`)** | Tạo Asset loại **`AWS_SECRET`** và chọn **Secret Name** (**Common Value** hoặc **Value Per Agent**). | Khi Workflow gọi **Get Asset**, Center đọc toàn bộ cặp key-value từ AWS và trả về dạng chuỗi JSON. |
 
-```mermaid
-flowchart LR
-    Admin["Người dùng (Admin)"] -->|"1. Chọn tên Secret trên giao diện"| Center["akaBot Center"]
-    Center -->|"2. Chỉ lưu tên Secret"| DB[("Cơ sở dữ liệu")]
-    Agent["akaBot Agent"] -->|"3. Gửi Heartbeat / Gọi Get Asset"| Center
-    Center -->|"4. Lấy giá trị thật theo Secret Name"| AWS["AWS Secrets Manager"]
-    AWS -->|"5. Trả về tài khoản hoặc JSON"| Center
-    Center -->|"6. Gửi thông tin an toàn cho Agent"| Agent
-```
+![Tổng quan luồng tích hợp AWS Secrets Manager](/static/img/center-aws-secrets-flow-overview-vi.png)
 
 ---
 
@@ -110,84 +102,19 @@ Hoạt động **Set Asset** **không** ghi dữ liệu ngược lên AWS Secret
 
 ### 4.1. Luồng cấu hình trên giao diện (`Choose secret key`)
 
-```mermaid
-sequenceDiagram
-    actor User as Người dùng (Admin)
-    participant Center as akaBot Center
-    participant DB as Cơ sở dữ liệu
-    participant AWS as AWS Secrets Manager
-
-    User->>Center: Mở form tạo/sửa Agent hoặc Asset
-    Center-->>User: Trả danh sách Secrets Manager đang bật (AWS_SECRET)
-    User->>Center: Chọn AWS Secrets Manager và bấm Choose secret key
-    Center->>AWS: Gọi ListSecrets theo thư mục gốc (root-path)
-    AWS-->>Center: Trả về danh sách tên Secret (chỉ tên, không kèm mật khẩu)
-    Center-->>User: Hiển thị thư mục và danh sách Secret Name
-    User->>Center: Chọn 1 Secret Name và bấm Save
-    Center->>DB: Chỉ lưu Secret Name vào DB
-    Center-->>User: Thông báo lưu thành công
-```
+![Luồng cấu hình trên giao diện - Choose secret key](/static/img/center-aws-secrets-flow-ui-select-vi.png)
 
 ### 4.2. Luồng Agent Heartbeat & lấy tài khoản chạy Job
 
-```mermaid
-sequenceDiagram
-    participant Agent as akaBot Agent
-    participant Center as akaBot Center
-    participant DB as Cơ sở dữ liệu
-    participant AWS as AWS Secrets Manager
-
-    Agent->>Center: Gửi Heartbeat định kỳ (kèm robotKey)
-    Center->>DB: Kiểm tra cấu hình Agent (secretsManagerType = AWS_SECRET)
-    DB-->>Center: Trả về Secret Name đã lưu
-    Center->>AWS: Gọi GetSecretValue(Secret Name)
-    AWS-->>Center: Trả về chuỗi JSON chứa username và password thật
-    Center->>Center: Đọc theo user-mapping / pass-mapping và mã hóa password
-    Center-->>Agent: Trả về Username, Password đã mã hóa kèm danh sách Job
-    Agent->>Agent: Đăng nhập phiên Windows và thực thi Job
-```
+![Luồng Agent Heartbeat và lấy tài khoản chạy Job](/static/img/center-aws-secrets-flow-heartbeat-vi.png)
 
 ### 4.3. Luồng Workflow gọi `Get Asset`
 
-```mermaid
-sequenceDiagram
-    participant Agent as akaBot Agent / Studio
-    participant Center as akaBot Center
-    participant DB as Cơ sở dữ liệu
-    participant AWS as AWS Secrets Manager
-
-    Agent->>Center: Gọi Get Asset (assetName, robotKey)
-    Center->>DB: Tìm Asset theo tên (Common Value hoặc Value Per Agent)
-    DB-->>Center: Trả về Asset (type = AWS_SECRET, value = Secret Name)
-    Center->>AWS: Gọi GetSecretValue(Secret Name)
-    AWS-->>Center: Trả về các cặp Key-Value bí mật
-    Center->>Center: Đóng gói thành chuỗi JSON (type = STRING)
-    Center-->>Agent: Trả về chuỗi JSON giá trị thật
-    Agent->>Agent: Parse JSON và sử dụng dữ liệu trong Workflow
-```
+![Luồng Workflow gọi Get Asset](/static/img/center-aws-secrets-flow-get-asset-vi.png)
 
 ### 4.4. Luồng Workflow gọi `Set Asset` & Đổi mật khẩu (Rotate Secret)
 
-```mermaid
-sequenceDiagram
-    actor Admin as Admin / DevOps
-    participant Agent as akaBot Agent / Studio
-    participant Center as akaBot Center
-    participant DB as Cơ sở dữ liệu
-    participant AWS as AWS Secrets Manager
-
-    Note over Agent,DB: Trường hợp A - Workflow gọi Set Asset
-    Agent->>Center: Gọi Set Asset (assetName, giá trị mới)
-    Center->>DB: Chỉ ghi đè Secret Name trong DB
-    Note right of Center: KHÔNG ghi lên AWS Secrets Manager
-    Center-->>Agent: Trả về true
-
-    Note over Admin,AWS: Trường hợp B - Đổi mật khẩu / giá trị thật trên AWS
-    Admin->>AWS: Cập nhật giá trị Secret mới trên AWS Console (hoặc tự động rotate)
-    Admin->>Center: Chờ lịch tự động (1 giờ) hoặc gọi API Refresh Cache
-    Center->>Center: Xóa bộ nhớ đệm secret cục bộ
-    Note right of Center: Lần Heartbeat hoặc Get Asset tiếp theo sẽ lấy giá trị mới từ AWS
-```
+![Luồng Workflow gọi Set Asset và xoay vòng Secret](/static/img/center-aws-secrets-flow-set-asset-rotation-vi.png)
 
 ---
 
