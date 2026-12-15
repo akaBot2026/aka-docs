@@ -1,0 +1,10 @@
+{
+  "label": "Pipelines",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Pipeline validation rules; Data retention policy; One draft per pipeline; Pipeline test page allowance"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "label": "ScaleConnect",
+  "position": 10,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Import documents automatically from email or other apps; Stop importing from a connector"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "label": "Documents",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Delete a document or job; Download extraction results as a file; Extract data from a document; Change a confirmed or rejected document; Review and correct extraction results"
+  }
+}

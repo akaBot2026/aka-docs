@@ -1,0 +1,10 @@
+{
+  "label": "Documents",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Document is confirmed; Document is waiting for review"
+  }
+}

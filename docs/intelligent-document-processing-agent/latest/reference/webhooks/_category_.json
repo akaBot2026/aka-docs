@@ -1,0 +1,10 @@
+{
+  "label": "Webhooks",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Webhook configuration and delivery rules"
+  }
+}

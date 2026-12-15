@@ -1,0 +1,10 @@
+{
+  "label": "Webhooks",
+  "position": 9,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Receive results automatically by webhook; Find out why a webhook was not received"
+  }
+}

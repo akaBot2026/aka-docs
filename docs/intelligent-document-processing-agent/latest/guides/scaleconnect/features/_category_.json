@@ -1,0 +1,10 @@
+{
+  "label": "Features",
+  "position": 98,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "ScaleConnect connectors"
+  }
+}
