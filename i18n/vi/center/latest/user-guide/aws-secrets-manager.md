@@ -28,7 +28,7 @@ akaBot Center hỗ trợ AWS Secrets Manager ở 2 khu vực chính:
 | **Tài khoản Agent** | Chọn **AWS Secrets Manager** và chọn **Secret Name** (không cần nhập mật khẩu). | Khi Agent gửi Heartbeat và nhận Job, Center tự động lấy username và password thật từ AWS, mã hóa mật khẩu rồi gửi xuống cho Agent đăng nhập chạy Job. |
 | **Asset (`AWS_SECRET`)** | Tạo Asset loại **`AWS_SECRET`** và chọn **Secret Name** (**Common Value** hoặc **Value Per Agent**). | Khi Workflow gọi **Get Asset**, Center đọc toàn bộ cặp key-value từ AWS và trả về dạng chuỗi JSON. |
 
-![Tổng quan luồng tích hợp AWS Secrets Manager](/static/img/center-aws-secrets-flow-overview.png)
+![Tổng quan luồng tích hợp AWS Secrets Manager](/static/img/center-aws-secrets-flow-overview-vi.png)
 
 ---
 
@@ -102,19 +102,19 @@ Hoạt động **Set Asset** **không** ghi dữ liệu ngược lên AWS Secret
 
 ### 4.1. Luồng cấu hình trên giao diện (`Choose secret key`)
 
-![Luồng cấu hình trên giao diện - Choose secret key](/static/img/center-aws-secrets-flow-ui-select.png)
+![Luồng cấu hình trên giao diện - Choose secret key](/static/img/center-aws-secrets-flow-ui-select-vi.png)
 
 ### 4.2. Luồng Agent Heartbeat & lấy tài khoản chạy Job
 
-![Luồng Agent Heartbeat và lấy tài khoản chạy Job](/static/img/center-aws-secrets-flow-heartbeat.png)
+![Luồng Agent Heartbeat và lấy tài khoản chạy Job](/static/img/center-aws-secrets-flow-heartbeat-vi.png)
 
 ### 4.3. Luồng Workflow gọi `Get Asset`
 
-![Luồng Workflow gọi Get Asset](/static/img/center-aws-secrets-flow-get-asset.png)
+![Luồng Workflow gọi Get Asset](/static/img/center-aws-secrets-flow-get-asset-vi.png)
 
 ### 4.4. Luồng Workflow gọi `Set Asset` & Đổi mật khẩu (Rotate Secret)
 
-![Luồng Workflow gọi Set Asset và xoay vòng Secret](/static/img/center-aws-secrets-flow-set-asset-rotation.png)
+![Luồng Workflow gọi Set Asset và xoay vòng Secret](/static/img/center-aws-secrets-flow-set-asset-rotation-vi.png)
 
 ---
 

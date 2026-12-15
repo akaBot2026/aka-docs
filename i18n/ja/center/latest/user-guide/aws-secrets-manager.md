@@ -28,7 +28,7 @@ akaBot Center では次の 2 つの領域で AWS Secrets Manager を利用でき
 | **Agent 資格情報** | **AWS Secrets Manager** を選択し、**Secret Name** を指定します（パスワード入力不要）。 | Agent がハートビートを送信してジョブを受信する際、Center が AWS から実際のユーザー名とパスワードを取得し、暗号化して Agent に送信します。 |
 | **Asset（`AWS_SECRET`）** | Type に **`AWS_SECRET`** を選択し、**Secret Name** を指定します（**Common Value** または **Value Per Agent**）。 | Workflow が **Get Asset** を呼び出すと、Center が AWS からすべてのキー・バリューを取得し、JSON 文字列として返却します。 |
 
-![AWS Secrets Manager 連携概要フロー](/static/img/center-aws-secrets-flow-overview.png)
+![AWS Secrets Manager 連携概要フロー](/static/img/center-aws-secrets-flow-overview-ja.png)
 
 ---
 
@@ -102,19 +102,19 @@ Workflow が `AWS_SECRET` タイプの Asset に対して **Get Asset** を実�
 
 ### 4.1. UI 設定フロー（`Choose secret key`）
 
-![UI 設定フロー - Choose secret key](/static/img/center-aws-secrets-flow-ui-select.png)
+![UI 設定フロー - Choose secret key](/static/img/center-aws-secrets-flow-ui-select-ja.png)
 
 ### 4.2. Agent ハートビートと資格情報取得フロー
 
-![Agent ハートビートと資格情報取得フロー](/static/img/center-aws-secrets-flow-heartbeat.png)
+![Agent ハートビートと資格情報取得フロー](/static/img/center-aws-secrets-flow-heartbeat-ja.png)
 
 ### 4.3. Workflow の `Get Asset` フロー
 
-![Workflow Get Asset フロー](/static/img/center-aws-secrets-flow-get-asset.png)
+![Workflow Get Asset フロー](/static/img/center-aws-secrets-flow-get-asset-ja.png)
 
 ### 4.4. Workflow の `Set Asset` とシークレットローテーションフロー
 
-![Workflow Set Asset とシークレットローテーションフロー](/static/img/center-aws-secrets-flow-set-asset-rotation.png)
+![Workflow Set Asset とシークレットローテーションフロー](/static/img/center-aws-secrets-flow-set-asset-rotation-ja.png)
 
 ---
 
