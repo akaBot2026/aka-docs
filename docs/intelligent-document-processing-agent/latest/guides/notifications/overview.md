@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "See the Notifications section."
+description: "Choose which events notify you, and read the notifications you received."
 id: overview
 sidebar_label: "Notifications"
 sidebar_position: 1
@@ -9,8 +9,9 @@ displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 
 # Notifications
 
-See the Notifications section.
+Choose which events notify you, and read the notifications you received.
 
-- [Choose which notifications I receive](configure.md)
-- [Review my notifications](review.md)
-- [How-to](how-to/overview.md)
+## Pages in this section
+
+- [Notification settings](./configure.md) — Your preferences affect new notifications for your account. Turning off a group or an event does not remove notifications you already received.
+- [Review notifications](./review.md) — Use the bell in the header to check recent updates and open the documents, quota, or webhook history they point to.

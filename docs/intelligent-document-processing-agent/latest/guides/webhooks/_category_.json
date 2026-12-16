@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Receive results automatically by webhook; Find out why a webhook was not received"
+    "description": "Receive extraction results at your own endpoint and check each delivery."
   }
 }

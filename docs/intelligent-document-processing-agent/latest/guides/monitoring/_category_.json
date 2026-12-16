@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "See processing statistics"
+    "description": "The dashboard shows processing metrics for all pipelines or for one pipeline."
   }
 }
