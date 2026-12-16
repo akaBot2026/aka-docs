@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Classify documents by type; Copy a pipeline; Create a document-extraction pipeline; Delete a pipeline; Control how long documents are kept; Test a pipeline before publishing; Change a published pipeline"
+    "description": "Create a pipeline that classifies documents and extracts their fields, test it, publish new versions, copy or delete it."
   }
 }

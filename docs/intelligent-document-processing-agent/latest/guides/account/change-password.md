@@ -1,27 +1,21 @@
 ---
-title: "Change my password"
-description: "Change the password you use to sign in to Intelligent Document Processing Agent."
+title: "Password"
+description: "Passwords are managed in the ScaleX account portal."
 id: change-password
-sidebar_label: "Change my password"
+sidebar_label: "Password"
 sidebar_position: 3
 displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 ---
 
-# Change my password
+# Password
+
+Passwords are managed in the ScaleX account portal.
 
 **When to use:**
 
 - User wants a new password
 
-Passwords are managed in the ScaleX account portal.
-
-## Ways to do this
-
-- [Change your password](how-to/change-password.md) — Change your sign-in password through the ScaleX account portal.
-
 ## Steps
-
-[Change your password](how-to/change-password.md)
 
 1. Click your avatar in the top bar and click your name or email to open **Profile**.
 2. Click **Change Password**. The ScaleX account portal opens in a new tab.

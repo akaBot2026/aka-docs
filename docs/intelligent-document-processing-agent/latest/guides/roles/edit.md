@@ -1,32 +1,25 @@
 ---
-title: "Change a role's permissions"
-description: "Edit or delete a custom role."
+title: "Edit a role"
+description: "Changes apply to every user who has the role. System roles cannot be changed."
 id: edit
-sidebar_label: "Change a role's permissions"
+sidebar_label: "Edit a role"
 sidebar_position: 3
 displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 ---
 
-# Change a role's permissions
+# Edit a role
+
+Changes apply to every user who has the role. System roles cannot be changed.
 
 **When to use:**
 
 - Everyone with a role needs more or fewer permissions
 
-Changes apply to every user who has the role. System roles cannot be changed.
-
-## Ways to do this
-
-- [Edit a custom role](how-to/edit.md) — Change a custom role's description or permissions, or delete it.
-
 ## Before you start
 
-- **[Role rules](../../reference/roles/role-rules.md)**\
-  System roles cannot be changed or deleted, role names cannot be renamed, and you can grant only permissions you have yourself.
+- **[Role rules](./overview.md#role-rules)** — System roles cannot be changed or deleted, role names cannot be renamed, and you can grant only permissions you have yourself.
 
 ## Steps
-
-[Edit a custom role](how-to/edit.md)
 
 1. Open **Settings → Roles & Permissions** and click the custom role's card (or its … menu → **Edit**).
 2. In **Edit role**, update the **Description** and click **Continue**. A changed description is saved now.

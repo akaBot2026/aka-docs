@@ -1,6 +1,6 @@
 ---
 title: "ScaleConnect"
-description: "See the ScaleConnect section."
+description: "Bring documents in automatically from Gmail, a CRM or other systems through ScaleConnect connectors."
 id: overview
 sidebar_label: "ScaleConnect"
 sidebar_position: 1
@@ -9,9 +9,9 @@ displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 
 # ScaleConnect
 
-See the ScaleConnect section.
+Bring documents in automatically from Gmail, a CRM or other systems through ScaleConnect connectors.
 
-- [Import documents automatically from email or other apps](connect.md)
-- [Stop importing from a connector](disconnect.md)
-- [Features](features/overview.md)
-- [How-to](how-to/overview.md)
+## Pages in this section
+
+- [Connect a connector](./connect.md) — ScaleConnect turns events from connected services into jobs on a pipeline.
+- [Disconnect a connector](./disconnect.md) — Disconnecting removes the event subscription. The pipeline stops receiving the connector's events.

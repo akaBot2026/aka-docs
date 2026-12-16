@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Create a custom role; Change a role's permissions"
+    "description": "Create roles and choose the permissions they grant."
   }
 }
