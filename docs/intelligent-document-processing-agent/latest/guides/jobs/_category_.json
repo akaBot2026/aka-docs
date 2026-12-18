@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Stop a job that is processing; Retry a failed job; Check the status of a job"
+    "description": "Follow extraction jobs, retry the ones that failed, or stop one that is still running."
   }
 }

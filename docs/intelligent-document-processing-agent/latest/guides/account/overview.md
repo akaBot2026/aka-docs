@@ -1,6 +1,6 @@
 ---
 title: "Account"
-description: "See the Account section."
+description: "Personal settings: language, password, theme and the company you work in."
 id: overview
 sidebar_label: "Account"
 sidebar_position: 1
@@ -9,10 +9,11 @@ displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 
 # Account
 
-See the Account section.
+Personal settings: language, password, theme and the company you work in.
 
-- [Change the interface language](change-language.md)
-- [Change my password](change-password.md)
-- [Switch to dark mode](change-theme.md)
-- [Work in another company](switch-company.md)
-- [How-to](how-to/overview.md)
+## Pages in this section
+
+- [Language](./change-language.md) — The language is chosen per browser from the user menu.
+- [Password](./change-password.md) — Passwords are managed in the ScaleX account portal.
+- [Theme](./change-theme.md) — The theme is chosen from the user menu.
+- [Switch company](./switch-company.md) — Switching company signs you out. You pick the company when you sign in again.

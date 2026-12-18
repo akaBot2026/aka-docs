@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Check how much quota is left; Get more extraction quota"
+    "description": "Check extraction pages, storage and data retention, and get more quota when you run out."
   }
 }

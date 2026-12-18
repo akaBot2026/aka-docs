@@ -1,10 +1,10 @@
 {
-  "label": "Correction Memory",
+  "label": "Correction memory",
   "position": 4,
   "collapsible": true,
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Manage learned corrections; Make the AI learn from my corrections"
+    "description": "Let the AI learn from corrections made during review, and manage what it has learned."
   }
 }

@@ -1,18 +1,18 @@
 ---
 id: on-prem-network-requirements
-title: "Configure akaBot Center/Studio/Agent in an on-premises network with an internet proxy"
+title: "Configure Akabot Center/Studio/Agent in an on-premises network with an internet proxy"
 sidebar_label: "On-premises network requirements"
 sidebar_position: 9
-description: "How to configure akaBot Center/Studio/Agent in an on-premises network with an internet proxy."
+description: "How to configure Akabot Center/Studio/Agent in an on-premises network with an internet proxy."
 displayed_sidebar: studioSidebar
 ---
-# Configure akaBot in an on-premises network with an internet proxy
+# Configure Akabot in an on-premises network with an internet proxy
 
-This guide explains how to configure akaBot Studio, Agent, and Executor when akaBot Center is hosted inside the company network and internet access is available only through a forward proxy.
+This guide explains how to configure Akabot Studio, Agent, and Executor when Akabot Center is hosted inside the company network and internet access is available only through a forward proxy.
 
 | Connection | Route |
 |---|---|
-| Studio/Agent to akaBot Center | Direct connection inside the on-premises network |
+| Studio/Agent to Akabot Center | Direct connection inside the on-premises network |
 | Studio/Executor to GitLab and NuGet.org | Through the enterprise proxy |
 | Center to Studio/Agent | No inbound connection is required |
 
@@ -26,9 +26,9 @@ Configure DNS, firewall, and proxy rules before configuring the applications.
 
 | Service name | URL | Domain | IP address | Port | Purpose |
 |---|---|---|---|---|---|
-| akaBot Center | `https://center.company.local/` | Customer-defined Center host | Customer-defined Center IP or load-balancer VIP | TCP 443 (recommended), or the port specified in the Center URL | Authentication, heartbeat, jobs, logs, workflow publishing, assets, and workflow package download |
+| Akabot Center | `https://center.company.local/` | Customer-defined Center host | Customer-defined Center IP or load-balancer VIP | TCP 443 (recommended), or the port specified in the Center URL | Authentication, heartbeat, jobs, logs, workflow publishing, assets, and workflow package download |
 | Enterprise proxy | `http://proxy.company.local:8080` (example) | Customer-defined proxy host | Customer-defined proxy IP or VIP | Customer-defined TCP port | Provides controlled access to the internet services below |
-| akaBot GitLab package feed | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | `gitlab.com` | Dynamic; do not use a fixed IP allowlist | TCP 443 | Downloads akaBot activity packages and their metadata |
+| Akabot GitLab package feed | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | `gitlab.com` | Dynamic; do not use a fixed IP allowlist | TCP 443 | Downloads Akabot activity packages and their metadata |
 | NuGet.org package service | `https://api.nuget.org/v3/index.json` | `api.nuget.org` | Dynamic; do not use a fixed IP allowlist | TCP 443 | Resolves dependencies and downloads public NuGet packages |
 | NuGet.org search | `https://azuresearch-usnc.nuget.org/` and `https://azuresearch-ussc.nuget.org/` | `azuresearch-usnc.nuget.org`, `azuresearch-ussc.nuget.org` | Dynamic; do not use a fixed IP allowlist | TCP 443 | Searches and autocompletes packages in Studio Package Manager |
 | NuGet.org website | `https://www.nuget.org/` | `www.nuget.org` | Dynamic; do not use a fixed IP allowlist | TCP 443 | Opens package information and related links; optional for workflow execution |
@@ -37,14 +37,15 @@ Public package services use load-balanced and CDN addresses. Allow them by FQDN/
 
 ### Firewall allowlist
 
-Allow the following outbound connections on the firewall or proxy. akaBot does not use fixed public IP addresses for these services, so allow them by **domain name (FQDN/SNI)**, not by IP address. All connections are outbound from Studio, Agent or Center; no inbound port is required.
+Allow the following outbound connections on the firewall or proxy. Akabot does not use fixed public IP addresses for these services, so allow them by **domain name (FQDN/SNI)**, not by IP address. All connections are outbound from Studio, Agent or Center; no inbound port is required.
 
-**akaBot services**
+**Akabot services**
 
 | Domain / URL | Port | Used by | Purpose | Required |
 |---|---|---|---|---|
 | `https://aegis.akabot.com` | TCP 443 (HTTPS) | Agent/Studio, Center | License activation, renewal and deactivation | Yes, for online license activation |
-| `https://center-cloud.akabot.io` | TCP 443 (HTTPS) | Agent/Studio | akaBot Center Cloud | When Studio/Agent connect to akaBot Center Cloud |
+| `https://center-cloud.akabot.io` | TCP 443 (HTTPS) | Agent/Studio | Only in case using Akabot Center Cloud | When Studio/Agent connect to Akabot Center Cloud |
+| `https://cloud.akabot.com` | TCP 443 (HTTPS) | Agent/Studio | Only in case using Akabot Cloud | When Studio/Agent connect to Akabot Cloud |
 | `https://akaninja.akabot.com` | TCP 443 (HTTPS) | Studio | AI features: akaNinja chat, expression and workflow generation | When AI features are used |
 | `https://docs.akabot.com` | TCP 443 (HTTPS) | Studio, users | Product documentation and in-product help links | Recommended |
 | `https://ws3.akabot.com` | TCP 443 (HTTPS) | Users, administrators | Download of installers and packages | Optional. If it is blocked, download the files on another computer and copy them. |
@@ -53,7 +54,7 @@ Allow the following outbound connections on the firewall or proxy. akaBot does n
 
 | Domain / URL | Port | Used by | Purpose | Required |
 |---|---|---|---|---|
-| `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | TCP 443 (HTTPS) | Studio, Executor | akaBot activity packages | Yes |
+| `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | TCP 443 (HTTPS) | Studio, Executor | Akabot activity packages | Yes |
 | `https://api.nuget.org/v3/index.json` | TCP 443 (HTTPS) | Studio, Executor | Public NuGet packages and dependencies | Yes |
 | `https://www.nuget.org` | TCP 443 (HTTPS) | Studio | Package information and links | Optional |
 | `https://azuresearch-usnc.nuget.org`, `https://azuresearch-ussc.nuget.org` | TCP 443 (HTTPS) | Studio | Package search in Studio Package Manager | Yes, for package search |
@@ -62,22 +63,22 @@ Allow the following outbound connections on the firewall or proxy. akaBot does n
 
 | Domain | Port | Used by | Purpose |
 |---|---|---|---|
-| `clients2.google.com` | TCP 443 (HTTPS) | Google Chrome | Chrome Web Store update check for the akaBot extension |
-| `clients2.googleusercontent.com` | TCP 443 (HTTPS) | Google Chrome | Download of the akaBot extension package from the Chrome Web Store |
-| `edge.microsoft.com` | TCP 443 (HTTPS) | Microsoft Edge | Edge Add-ons update check for the akaBot extension |
-| `*.dl.delivery.mp.microsoft.com` | TCP 80 (HTTP) and TCP 443 (HTTPS) | Microsoft Edge | Download of the akaBot extension package from Edge Add-ons |
+| `clients2.google.com` | TCP 443 (HTTPS) | Google Chrome | Chrome Web Store update check for the Akabot extension |
+| `clients2.googleusercontent.com` | TCP 443 (HTTPS) | Google Chrome | Download of the Akabot extension package from the Chrome Web Store |
+| `edge.microsoft.com` | TCP 443 (HTTPS) | Microsoft Edge | Edge Add-ons update check for the Akabot extension |
+| `*.dl.delivery.mp.microsoft.com` | TCP 80 (HTTP) and TCP 443 (HTTPS) | Microsoft Edge | Download of the Akabot extension package from Edge Add-ons |
 
-The browser domains are needed only when the akaBot Web Extension is installed in **Policy** mode, where the browser downloads the extension from its store. In **User** and **Policy (Offline)** mode the extension is installed from the package shipped with akaBot Studio, so these domains are not required. See [Browser Group Policies](../user-guide/browser-group-policies.md).
+The browser domains are needed only when the Akabot Web Extension is installed in **Policy** mode, where the browser downloads the extension from its store. In **User** and **Policy (Offline)** mode the extension is installed from the package shipped with Akabot Studio, so these domains are not required. See [Browser Group Policies](../user-guide/browser-group-policies.md).
 
 ### Center ports
 
 | Direction | Source | Destination | Port | Requirement |
 |---|---|---|---|---|
-| Outbound | Studio workstation | akaBot Center | TCP 443, or the port in the configured Center URL | Required |
-| Outbound | Agent host | akaBot Center | TCP 443, or the port in the configured Center URL | Required |
-| Inbound | akaBot Center | Studio or Agent | None | Not required |
+| Outbound | Studio workstation | Akabot Center | TCP 443, or the port in the configured Center URL | Required |
+| Outbound | Agent host | Akabot Center | TCP 443, or the port in the configured Center URL | Required |
+| Inbound | Akabot Center | Studio or Agent | None | Not required |
 
-Studio and Agent initiate all Center communication. Local communication among Agent, Executor, and other akaBot processes uses Windows named pipes and does not require a network firewall port.
+Studio and Agent initiate all Center communication. Local communication among Agent, Executor, and other Akabot processes uses Windows named pipes and does not require a network firewall port.
 
 ## 2. Configure routing and the proxy
 
@@ -100,7 +101,7 @@ aegis.akabot.com      -> PROXY proxy.company.local:8080
 
 Do not configure Center by raw IP when its HTTPS certificate is issued to a DNS name.
 
-## 3. Configure akaBot Agent
+## 3. Configure Akabot Agent
 
 1. Disconnect Agent from Center if it is currently connected.
 2. Open **Agent Settings**, then select **Network**.
@@ -118,9 +119,9 @@ Do not configure Center by raw IP when its HTTPS certificate is issued to a DNS 
 
 For unattended execution, configure proxy access for the Windows account that runs Agent/Executor. Interactive-user proxy credentials may not be available to that account.
 
-## 4. Configure akaBot Studio
+## 4. Configure Akabot Studio
 
-Studio inherits its Center connection settings from akaBot Agent.
+Studio inherits its Center connection settings from Akabot Agent.
 
 1. Configure Agent as described in the previous section.
 2. Confirm that Agent can connect to Center successfully.
@@ -139,7 +140,7 @@ Confirm that these package sources are enabled in Studio Package Manager:
 
 | Package source | Address |
 |---|---|
-| akaBot packages | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` |
+| Akabot packages | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` |
 | Public packages | `https://api.nuget.org/v3/index.json` |
 
 The proxy setting on the Studio or Agent Network page does not configure every NuGet package request. Configure the Windows/.NET or NuGet proxy for each account that designs or executes workflows. The user package configuration is stored at:
@@ -223,6 +224,6 @@ Perform these checks from a Studio computer and from the Windows account used by
 | HTTPS requests fail only when TLS inspection is enabled | Install the enterprise inspection CA in the trust store used by the affected user or service account |
 | Access fails intermittently after public IPs are allowlisted | Replace IP rules with FQDN/SNI rules for all domains in the firewall allowlist |
 | License activation fails | Allow `aegis.akabot.com` on TCP 443 for the computer or account that activates the license |
-| The akaBot extension is not installed in Chrome or Edge after a Policy-mode installation | Allow the browser extension domains in the firewall allowlist, or install in **Policy (Offline)** mode |
+| The Akabot extension is not installed in Chrome or Edge after a Policy-mode installation | Allow the browser extension domains in the firewall allowlist, or install in **Policy (Offline)** mode |
 
 The destinations required by customer workflows or optional activity packages are outside this list. For example, a workflow that uses email, FTP, a browser, or a third-party API also requires access to that service.

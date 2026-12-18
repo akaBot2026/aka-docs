@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Delete a document or job; Download extraction results as a file; Extract data from a document; Change a confirmed or rejected document; Review and correct extraction results"
+    "description": "Upload documents for extraction, review and correct the results, export them, or delete documents and jobs."
   }
 }

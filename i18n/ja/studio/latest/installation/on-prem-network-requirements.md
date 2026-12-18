@@ -1,18 +1,18 @@
 ---
 id: on-prem-network-requirements
-title: "インターネット プロキシを経由するオンプレミス ネットワークでの akaBot Center/Studio/Agent の構成"
+title: "インターネット プロキシを経由するオンプレミス ネットワークでの Akabot Center/Studio/Agent の構成"
 sidebar_label: "オンプレミスネットワーク要件"
 sidebar_position: 9
-description: "インターネット プロキシを経由するオンプレミス ネットワークでの akaBot Center/Studio/Agent の構成方法について説明します。"
+description: "インターネット プロキシを経由するオンプレミス ネットワークでの Akabot Center/Studio/Agent の構成方法について説明します。"
 displayed_sidebar: studioSidebar
 ---
-# インターネット プロキシを経由するオンプレミス ネットワークでの akaBot の構成
+# インターネット プロキシを経由するオンプレミス ネットワークでの Akabot の構成
 
-このガイドでは、akaBot Center が社内ネットワーク内に配置され、インターネット アクセスがフォワード プロキシ経由でのみ可能な環境で、akaBot Studio、Agent、Executor を構成する方法を説明します。
+このガイドでは、Akabot Center が社内ネットワーク内に配置され、インターネット アクセスがフォワード プロキシ経由でのみ可能な環境で、Akabot Studio、Agent、Executor を構成する方法を説明します。
 
 | 接続 | 経路 |
 |---|---|
-| Studio/Agent から akaBot Center への接続 | オンプレミス ネットワーク内での直接接続 |
+| Studio/Agent から Akabot Center への接続 | オンプレミス ネットワーク内での直接接続 |
 | Studio/Executor から GitLab および NuGet.org への接続 | エンタープライズ プロキシ経由 |
 | Center から Studio/Agent への接続 | 受信接続は不要 |
 
@@ -26,9 +26,9 @@ displayed_sidebar: studioSidebar
 
 | サービス名 | URL | ドメイン | IP アドレス | ポート | 用途 |
 |---|---|---|---|---|---|
-| akaBot Center | `https://center.company.local/` | 顧客定義の Center ホスト | 顧客定義の Center IP またはロード バランサー VIP | TCP 443（推奨）、または Center URL で指定されたポート | 認証、ハートビート、ジョブ、ログ、ワークフローの公開、アセット、ワークフロー パッケージのダウンロード |
+| Akabot Center | `https://center.company.local/` | 顧客定義の Center ホスト | 顧客定義の Center IP またはロード バランサー VIP | TCP 443（推奨）、または Center URL で指定されたポート | 認証、ハートビート、ジョブ、ログ、ワークフローの公開、アセット、ワークフロー パッケージのダウンロード |
 | エンタープライズ プロキシ | `http://proxy.company.local:8080`（例） | 顧客定義のプロキシ ホスト | 顧客定義のプロキシ IP または VIP | 顧客定義の TCP ポート | 以下のインターネット サービスへの制御付きアクセスを提供 |
-| akaBot GitLab パッケージ フィード | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | `gitlab.com` | 動的。固定 IP の許可リストは使用しない | TCP 443 | akaBot アクティビティ パッケージとそのメタデータのダウンロード |
+| Akabot GitLab パッケージ フィード | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | `gitlab.com` | 動的。固定 IP の許可リストは使用しない | TCP 443 | Akabot アクティビティ パッケージとそのメタデータのダウンロード |
 | NuGet.org パッケージ サービス | `https://api.nuget.org/v3/index.json` | `api.nuget.org` | 動的。固定 IP の許可リストは使用しない | TCP 443 | 依存関係の解決と公開 NuGet パッケージのダウンロード |
 | NuGet.org 検索 | `https://azuresearch-usnc.nuget.org/` および `https://azuresearch-ussc.nuget.org/` | `azuresearch-usnc.nuget.org`、`azuresearch-ussc.nuget.org` | 動的。固定 IP の許可リストは使用しない | TCP 443 | Studio Package Manager でのパッケージ検索と自動補完 |
 | NuGet.org Web サイト | `https://www.nuget.org/` | `www.nuget.org` | 動的。固定 IP の許可リストは使用しない | TCP 443 | パッケージ情報や関連リンクの表示。ワークフロー実行には必須ではない |
@@ -37,14 +37,15 @@ displayed_sidebar: studioSidebar
 
 ### ファイアウォールの許可リスト \{#firewall-allowlist}
 
-ファイアウォールまたはプロキシで、次の送信接続を許可してください。akaBot はこれらのサービスに固定のパブリック IP アドレスを使用していないため、IP アドレスではなく **ドメイン名 (FQDN/SNI)** で許可してください。すべての接続は Studio、Agent、Center からの送信接続であり、受信ポートは不要です。
+ファイアウォールまたはプロキシで、次の送信接続を許可してください。Akabot はこれらのサービスに固定のパブリック IP アドレスを使用していないため、IP アドレスではなく **ドメイン名 (FQDN/SNI)** で許可してください。すべての接続は Studio、Agent、Center からの送信接続であり、受信ポートは不要です。
 
-**akaBot サービス**
+**Akabot サービス**
 
 | ドメイン / URL | ポート | 使用元 | 目的 | 必須 |
 |---|---|---|---|---|
 | `https://aegis.akabot.com` | TCP 443 (HTTPS) | Agent/Studio、Center | ライセンスのアクティベーション、更新、非アクティブ化 | はい (オンラインでのライセンス アクティベーション) |
-| `https://center-cloud.akabot.io` | TCP 443 (HTTPS) | Agent/Studio | akaBot Center Cloud | Studio/Agent を akaBot Center Cloud に接続する場合 |
+| `https://center-cloud.akabot.io` | TCP 443 (HTTPS) | Agent/Studio | Akabot Center Cloud を使用する場合のみ | Studio/Agent を Akabot Center Cloud に接続する場合 |
+| `https://cloud.akabot.com` | TCP 443 (HTTPS) | Agent/Studio | Akabot Cloud を使用する場合のみ | Studio/Agent を Akabot Cloud に接続する場合 |
 | `https://akaninja.akabot.com` | TCP 443 (HTTPS) | Studio | AI 機能: akaNinja チャット、式とワークフローの生成 | AI 機能を使用する場合 |
 | `https://docs.akabot.com` | TCP 443 (HTTPS) | Studio、ユーザー | 製品ドキュメントと製品内のヘルプ リンク | 推奨 |
 | `https://ws3.akabot.com` | TCP 443 (HTTPS) | ユーザー、管理者 | インストーラーとパッケージのダウンロード | 任意。ブロックされている場合は、別のコンピューターでファイルをダウンロードしてコピーしてください。 |
@@ -53,7 +54,7 @@ displayed_sidebar: studioSidebar
 
 | ドメイン / URL | ポート | 使用元 | 目的 | 必須 |
 |---|---|---|---|---|
-| `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | TCP 443 (HTTPS) | Studio、Executor | akaBot アクティビティ パッケージ | はい |
+| `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` | TCP 443 (HTTPS) | Studio、Executor | Akabot アクティビティ パッケージ | はい |
 | `https://api.nuget.org/v3/index.json` | TCP 443 (HTTPS) | Studio、Executor | 公開 NuGet パッケージと依存関係 | はい |
 | `https://www.nuget.org` | TCP 443 (HTTPS) | Studio | パッケージ情報とリンク | 任意 |
 | `https://azuresearch-usnc.nuget.org`、`https://azuresearch-ussc.nuget.org` | TCP 443 (HTTPS) | Studio | Studio Package Manager でのパッケージ検索 | はい (パッケージ検索) |
@@ -62,22 +63,22 @@ displayed_sidebar: studioSidebar
 
 | ドメイン | ポート | 使用元 | 目的 |
 |---|---|---|---|
-| `clients2.google.com` | TCP 443 (HTTPS) | Google Chrome | akaBot 拡張機能の Chrome ウェブストア更新チェック |
-| `clients2.googleusercontent.com` | TCP 443 (HTTPS) | Google Chrome | Chrome ウェブストアからの akaBot 拡張機能パッケージのダウンロード |
-| `edge.microsoft.com` | TCP 443 (HTTPS) | Microsoft Edge | akaBot 拡張機能の Edge アドオン更新チェック |
-| `*.dl.delivery.mp.microsoft.com` | TCP 80 (HTTP) および TCP 443 (HTTPS) | Microsoft Edge | Edge アドオンからの akaBot 拡張機能パッケージのダウンロード |
+| `clients2.google.com` | TCP 443 (HTTPS) | Google Chrome | Akabot 拡張機能の Chrome ウェブストア更新チェック |
+| `clients2.googleusercontent.com` | TCP 443 (HTTPS) | Google Chrome | Chrome ウェブストアからの Akabot 拡張機能パッケージのダウンロード |
+| `edge.microsoft.com` | TCP 443 (HTTPS) | Microsoft Edge | Akabot 拡張機能の Edge アドオン更新チェック |
+| `*.dl.delivery.mp.microsoft.com` | TCP 80 (HTTP) および TCP 443 (HTTPS) | Microsoft Edge | Edge アドオンからの Akabot 拡張機能パッケージのダウンロード |
 
-ブラウザーのドメインは、akaBot Web 拡張機能を **Policy** モードでインストールし、ブラウザーがストアから拡張機能をダウンロードする場合にのみ必要です。**User** および **ポリシー (オフライン)** モードでは akaBot Studio に同梱のパッケージからインストールされるため、これらのドメインは不要です。[ブラウザーのグループ ポリシー](../user-guide/browser-group-policies.md) を参照してください。
+ブラウザーのドメインは、Akabot Web 拡張機能を **Policy** モードでインストールし、ブラウザーがストアから拡張機能をダウンロードする場合にのみ必要です。**User** および **ポリシー (オフライン)** モードでは Akabot Studio に同梱のパッケージからインストールされるため、これらのドメインは不要です。[ブラウザーのグループ ポリシー](../user-guide/browser-group-policies.md) を参照してください。
 
 ### Center のポート
 
 | 方向 | ソース | 宛先 | ポート | 要件 |
 |---|---|---|---|---|
-| アウトバウンド | Studio ワークステーション | akaBot Center | TCP 443、または構成済み Center URL のポート | 必須 |
-| アウトバウンド | Agent ホスト | akaBot Center | TCP 443、または構成済み Center URL のポート | 必須 |
-| インバウンド | akaBot Center | Studio または Agent | なし | 不要 |
+| アウトバウンド | Studio ワークステーション | Akabot Center | TCP 443、または構成済み Center URL のポート | 必須 |
+| アウトバウンド | Agent ホスト | Akabot Center | TCP 443、または構成済み Center URL のポート | 必須 |
+| インバウンド | Akabot Center | Studio または Agent | なし | 不要 |
 
-Studio と Agent が Center 通信のすべてを開始します。Agent、Executor、およびその他の akaBot プロセス間のローカル通信には Windows 名前付きパイプが使用され、ネットワーク ファイアウォールのポートは不要です。
+Studio と Agent が Center 通信のすべてを開始します。Agent、Executor、およびその他の Akabot プロセス間のローカル通信には Windows 名前付きパイプが使用され、ネットワーク ファイアウォールのポートは不要です。
 
 ## 2. ルーティングとプロキシの構成
 
@@ -100,7 +101,7 @@ aegis.akabot.com      -> PROXY proxy.company.local:8080
 
 Center の HTTPS 証明書が DNS 名に対して発行されている場合は、Center を生の IP で構成しないでください。
 
-## 3. akaBot Agent の構成
+## 3. Akabot Agent の構成
 
 1. Agent が現在 Center に接続されている場合は切断します。
 2. **Agent Settings** を開き、**Network** を選択します。
@@ -118,9 +119,9 @@ Center の HTTPS 証明書が DNS 名に対して発行されている場合は�
 
 未接続の実行では、Agent/Executor を実行する Windows アカウントに対してプロキシ アクセスを構成してください。対話型ユーザーのプロキシ認証情報がそのアカウントで利用できない場合があります。
 
-## 4. akaBot Studio の構成
+## 4. Akabot Studio の構成
 
-Studio は akaBot Agent の Center 接続設定を継承します。
+Studio は Akabot Agent の Center 接続設定を継承します。
 
 1. 前のセクションで説明した手順に従って Agent を構成します。
 2. Agent が Center に正常に接続できることを確認します。
@@ -139,7 +140,7 @@ Studio Package Manager で次のパッケージ ソースが有効になって�
 
 | パッケージ ソース | アドレス |
 |---|---|
-| akaBot パッケージ | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` |
+| Akabot パッケージ | `https://gitlab.com/api/v4/projects/75840319/packages/nuget/index.json` |
 | 公開パッケージ | `https://api.nuget.org/v3/index.json` |
 
 Studio または Agent の Network ページのプロキシ設定は、すべての NuGet パッケージ要求を構成するわけではありません。ワークフローの設計または実行を行う各アカウントに対して、Windows/.NET または NuGet のプロキシを構成してください。ユーザー パッケージ構成は次の場所に保存されます。
@@ -223,6 +224,6 @@ Studio コンピューター、および Agent/Executor で使用する Windows 
 | TLS 検査が有効な場合のみ HTTPS リクエストが失敗する | 影響を受けるユーザーまたはサービス アカウントの信頼ストアに、企業の検査用 CA をインストールしてください |
 | 公開 IP を許可リストに追加した後、アクセスが断続的に失敗する | ファイアウォールの許可リストのすべてのドメインについて、IP ルールを FQDN/SNI ルールに置き換えてください |
 | ライセンスのアクティベーションが失敗する | ライセンスをアクティベートするコンピューターまたはアカウントに対して、`aegis.akabot.com` の TCP 443 を許可してください |
-| Policy モードでインストールした後、Chrome または Edge に akaBot 拡張機能がインストールされない | ファイアウォールの許可リストのブラウザー拡張機能ドメインを許可するか、**ポリシー (オフライン)** モードでインストールしてください |
+| Policy モードでインストールした後、Chrome または Edge に Akabot 拡張機能がインストールされない | ファイアウォールの許可リストのブラウザー拡張機能ドメインを許可するか、**ポリシー (オフライン)** モードでインストールしてください |
 
 顧客のワークフローやオプションのアクティビティ パッケージに必要な宛先は、この一覧の外にあります。たとえば、電子メール、FTP、ブラウザー、またはサードパーティ API を使用するワークフローでは、そのサービスへのアクセスも必要です。

@@ -5,6 +5,6 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Get an API key; Integrate Intelligent Document Processing Agent into my system via API; Change or disable an API key; Revoke a leaked or unused API key"
+    "description": "Create and manage API keys, then send documents and read results from your own system."
   }
 }
