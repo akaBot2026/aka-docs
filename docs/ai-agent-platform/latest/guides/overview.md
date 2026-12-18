@@ -11,6 +11,7 @@ displayed_sidebar: aiAgentPlatformSidebar
 
 Browse guides.
 
+- [Access](access/overview.md)
 - [AI models](model/overview.md)
 - [Agents](agent/overview.md)
 - [Workflows](workflow/overview.md)
@@ -30,4 +31,3 @@ Browse guides.
 - [Human tasks](human-task/overview.md)
 - [Monitoring](monitor/overview.md)
 - [Organization and users](organization/overview.md)
-- [Access](access/overview.md)

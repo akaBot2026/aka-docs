@@ -11,6 +11,7 @@ displayed_sidebar: aiAgentPlatformSidebar
 
 Xem mục hướng dẫn.
 
+- [Truy cập ứng dụng](access/overview.md)
 - [Mô hình AI](model/overview.md)
 - [Agent](agent/overview.md)
 - [Workflow](workflow/overview.md)
@@ -30,4 +31,3 @@ Xem mục hướng dẫn.
 - [Tác vụ thủ công](human-task/overview.md)
 - [Giám sát](monitor/overview.md)
 - [Tổ chức và người dùng](organization/overview.md)
-- [Truy cập ứng dụng](access/overview.md)
