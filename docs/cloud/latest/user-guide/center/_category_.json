@@ -1,0 +1,11 @@
+{
+  "label": "Center",
+  "key": "cloud-user-guide-center",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Center runs your automations: machines, workflows, tasks, schedules, queues and assets. Open Center from Home or from the app launcher."
+  }
+}

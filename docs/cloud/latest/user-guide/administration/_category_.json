@@ -1,0 +1,11 @@
+{
+  "label": "Administration",
+  "key": "cloud-user-guide-administration",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Open Administration from Home or from the app launcher. You need an administrator role."
+  }
+}
