@@ -1,0 +1,11 @@
+{
+  "label": "Integration Service",
+  "key": "cloud-user-guide-integration-service",
+  "position": 6,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Integration Service connects Akabot to other applications, for example Gmail, Google Drive or Slack. Open Integration Service from Home or from the app launcher."
+  }
+}
