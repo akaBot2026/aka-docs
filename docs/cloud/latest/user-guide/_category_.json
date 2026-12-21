@@ -1,0 +1,11 @@
+{
+  "label": "User Guide",
+  "key": "cloud-user-guide",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Step-by-step instructions for Akabot Cloud: sign in, administer your company, and work in Center, Data Service and Integration Service."
+  }
+}

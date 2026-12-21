@@ -15,5 +15,5 @@ AkaBot Cloud is a cloud-based automation platform that enables organizations to 
 
 - [Release notes](./release-notes.md)
 - [Installation](./installation.md)
-- [User guide](./user-guide.md)
+- [User guide](./user-guide/about.md)
 - [API guide](./api-guide.md)
