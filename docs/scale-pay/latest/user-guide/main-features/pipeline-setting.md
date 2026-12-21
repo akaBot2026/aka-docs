@@ -182,7 +182,7 @@ In the **Approval workflow** step, you can see the approval flows bound to the p
 
 ![Approval flow editor with a start trigger, automatic approval conditions, and a manager review step](/static/img/approval-flow-option2-createnew.png)
 
-When a matched invoice meets the entry conditions of a bound flow, it follows that flow. Otherwise, it goes to the default fallback flow. Approvers can review the active step and make a decision in [Documents](/autonomous-payment-agent/latest/user-guide/main-features/document-upload#approve-or-reject-an-invoice).
+When a matched invoice meets the entry conditions of a bound flow, it follows that flow. Otherwise, it goes to the default fallback flow. Approvers can review the active step and make a decision in [Documents](/scale-pay/latest/user-guide/main-features/document-upload#approve-or-reject-an-invoice).
 
 ### Step 2.5: Notifications
 
