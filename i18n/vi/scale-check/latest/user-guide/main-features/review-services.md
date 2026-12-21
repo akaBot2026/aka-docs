@@ -136,7 +136,7 @@ Vào Quản lý dịch vụ > OCR hoá đơn để bóc tách dữ liệu từ h
 
 Ngoài luồng xử lý trên, nút **Cấu hình ngưỡng** ở đầu trang (cạnh nút Tải hoá đơn) cho phép bạn đặt sẵn ngưỡng độ tin cậy (%) cho từng trường dữ liệu (đơn vị bán hàng, mã số thuế, tiền hàng, hàng hoá dịch vụ...) — không phụ thuộc vào việc đã tải hóa đơn nào hay chưa. Hóa đơn có trường bóc tách dưới ngưỡng sẽ luôn cần xác nhận thủ công ở bước 5; bạn cũng có thể bật **Tự động xác nhận & lưu khi đạt ngưỡng** để bỏ qua bước xác nhận cho các hóa đơn đạt đủ độ tin cậy.
 
-![ocr-invoice-threshold-Intelligent Invoice Processing Agent](/static/img/ocr-invoice-threshold-scalecheck.png)
+![ocr-invoice-threshold-Intelligent Invoice Processing Agent](/static/img/ocr-invoice-threshold-scalecheck-vi.png)
 
 ## Giai đoạn 2 — Xác thực và đối chiếu hóa đơn
 
@@ -175,14 +175,14 @@ Vào Quản lý dịch vụ > Kiểm tra chữ ký số để kiểm tra tính h
 
 - **File PDF đã ký**: Tải lên 1 file PDF đã ký số (PAdES), hoặc 1 file ZIP chứa nhiều PDF, để kiểm tra hàng loạt — không nhất thiết phải là hóa đơn.
 
-![signature-check-pdf-Intelligent Invoice Processing Agent](/static/img/signature-check-pdf-scalecheck.png)
+![signature-check-pdf-Intelligent Invoice Processing Agent](/static/img/signature-check-pdf-scalecheck-vi.png)
 
 ### Kiểm tra chữ ký/con dấu
 Vào Quản lý dịch vụ > Kiểm tra chữ ký/con dấu để phát hiện **chữ ký tay và con dấu vật lý** trên ảnh hoặc PDF của tài liệu (khác với chữ ký điện tử ở mục trên), đồng thời xác định các chữ ký/con dấu đó nằm trong hay ngoài khu vực ký được định nghĩa.
 
 - Tab **Cơ bản**: Tải lên 1 tệp, tùy chọn nhập External ID để tự quản lý, rồi bấm **Gửi kiểm tra**.
 
-![stamp-signature-check-Intelligent Invoice Processing Agent](/static/img/stamp-signature-check-scalecheck.png)
+![stamp-signature-check-Intelligent Invoice Processing Agent](/static/img/stamp-signature-check-scalecheck-vi.png)
 
 - Bảng kết quả bên dưới hiển thị số lượng chữ ký và con dấu tìm thấy trong/ngoài khu vực ký cho mỗi yêu cầu. Bấm biểu tượng con mắt trên một yêu cầu để mở **Chi tiết kiểm tra** — gồm số liệu theo từng trang và một ghi chú do AI tạo ra giải thích những gì tìm thấy trên tài liệu (ví dụ xác nhận số chữ ký tay/con dấu vật lý phát hiện được, hoặc làm rõ rằng nhãn "Signature Valid" trên hóa đơn điện tử không phải là chữ ký tay hay con dấu vật lý):
 
@@ -192,7 +192,7 @@ Vào Quản lý dịch vụ > Kiểm tra chữ ký/con dấu để phát hiện 
 
 > Kết quả so khớp chỉ mang tính GỢI Ý tham khảo, không phải kết luận pháp lý.
 
-![stamp-signature-advanced-Intelligent Invoice Processing Agent](/static/img/stamp-signature-advanced-scalecheck.png)
+![stamp-signature-advanced-Intelligent Invoice Processing Agent](/static/img/stamp-signature-advanced-scalecheck-vi.png)
 
 ## Quản lý tệp
 Đây là kho lưu trữ chung cho mọi tệp đã đi qua các dịch vụ ở trên — không riêng Giai đoạn 1 hay Giai đoạn 2. Vào Quản lý dịch vụ > Quản lý tệp để tra cứu hoặc tải lại một tệp gốc (hóa đơn PDF/XML bạn đã tải lên) hoặc tệp kết quả trung gian (ảnh trang OCR, ảnh kết quả tra cứu...) do hệ thống sinh ra trong quá trình xử lý.
