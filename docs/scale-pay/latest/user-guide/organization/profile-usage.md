@@ -1,15 +1,15 @@
 ---
 id: profile-usage
-title: Profile Usage
-sidebar_label: Profile Usage
+title: Your profile
+sidebar_label: Your profile
 sidebar_position: 1
-description: Beginner-friendly guide to view and update your personal ScalePay profile.
-displayed_sidebar: scalePaySidebar
+description: Beginner-friendly guide to view and update your personal Autonomous Payment Agent profile.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Profile Usage
+# Your profile
 
-Your Profile is your personal account information in ScalePay. Keeping it updated helps teammates identify you when conversations, tickets, or internal notes are assigned to you.
+Your Profile is your personal account information in Autonomous Payment Agent. Keeping it updated helps teammates identify you when conversations, tickets, or internal notes are assigned to you.
 
 ## What you can do in Profile
 

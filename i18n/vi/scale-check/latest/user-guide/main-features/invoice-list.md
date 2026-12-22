@@ -4,7 +4,7 @@ title: Danh sách hóa đơn
 sidebar_label: Danh sách hóa đơn
 sidebar_position: 3
 description: Tổng hợp hóa đơn đã tải và xác minh.
-displayed_sidebar: scaleCheckSidebar
+displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 ---
 
 # Danh sách hóa đơn
@@ -16,4 +16,4 @@ displayed_sidebar: scaleCheckSidebar
 3. Bấm **Lọc** để tìm kiếm hoặc **Xóa lọc** để đưa điều kiện về mặc định.
 4. Bấm **Xuất Excel** nếu cần xuất dữ liệu phục vụ đối soát/báo cáo.
 
-![danhsachhoadon-scalecheck](/static/img/danhsachhoadon-scalecheck.png)
+![danhsachhoadon-Intelligent Invoice Processing Agent](/static/img/danhsachhoadon-scalecheck.png)

@@ -3,20 +3,19 @@ id: log-in
 title: Đăng nhập hệ thống
 sidebar_label: Đăng nhập
 sidebar_position: 1
-description: Hướng dẫn đăng nhập vào AkaCheck.
-displayed_sidebar: scaleCheckSidebar
+description: Hướng dẫn đăng nhập vào Intelligent Invoice Processing Agent.
+displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 ---
 
 # Đăng nhập hệ thống
 
-1. Truy cập đường dẫn [AkaCheck](https://check.akanext.com/login).
+1. Truy cập đường dẫn [Intelligent Invoice Processing Agent](https://check.akanext.com/login).
 2. Nhập tên đăng nhập và mật khẩu.
 3. Sau khi đăng nhập thành công, hệ thống hiển thị trang làm việc chính với menu chức năng bên trái.
 
 
 > Nếu bạn là người dùng mới và chưa có tài khoản, hãy liên hệ với Quản trị viên hệ thống (Admin) của công ty bạn để được cấp quyền truy cập.
 
-![dangnhap-scalecheck](/static/img/dangnhap-scalecheck.png)
 
 ## Vai trò của người dùng
 

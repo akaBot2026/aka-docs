@@ -1,0 +1,10 @@
+{
+  "label": "支払い",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "mark-paid"
+  }
+}

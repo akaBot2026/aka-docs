@@ -16,3 +16,5 @@ Tại đây có các điều khoản sử dụng, chính sách quyền riêng t�
 - [Chính sách quyền riêng tư và xử lý dữ liệu](./privacy-and-data-processing-policy.md)
 - [Phụ lục sử dụng AI và xử lý dữ liệu](./ai-services-and-data-processing-addendum.md)
 - [Mô tả bảo mật kỹ thuật và luồng dữ liệu](./technical-security-and-data-flow-description.md)
+- [Thông báo về Quyền riêng tư đối với Dữ liệu Người dùng Google](./google-workspace/google-user-data-privacy-notice.md): Cách Akabot truy cập, sử dụng, lưu trữ và chia sẻ dữ liệu nhận được từ Google.
+- [Điều khoản về Dịch vụ Google](./google-workspace/google-services-terms.md): Điều khoản áp dụng cho đăng nhập bằng Google và các kết nối Google.

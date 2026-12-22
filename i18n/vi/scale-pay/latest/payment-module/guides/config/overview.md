@@ -1,0 +1,17 @@
+---
+title: "Cấu hình"
+description: "Thiết lập loại đề nghị và quy tắc đối soát dùng chung."
+id: overview
+sidebar_label: Cấu hình
+sidebar_position: 1
+displayed_sidebar: autonomousPaymentAgentSidebar
+---
+
+# Cấu hình
+
+Thiết lập loại đề nghị và quy tắc đối soát dùng chung.
+
+## Các trang trong mục này
+
+- [Loại đề nghị](publish-request-type.md) — Quản trị viên muốn tạo hoặc thay đổi một loại đề nghị và đưa vào sử dụng.
+- [Quy tắc đối chiếu dùng chung](manage-reconciliation-rule.md) — Quản trị viên muốn tạo hoặc sửa một quy tắc đối soát chứng từ một lần và dùng cho nhiều loại đề nghị.

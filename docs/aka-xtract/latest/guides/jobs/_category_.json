@@ -1,0 +1,10 @@
+{
+  "label": "Jobs",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Follow extraction jobs, retry the ones that failed, or stop one that is still running."
+  }
+}

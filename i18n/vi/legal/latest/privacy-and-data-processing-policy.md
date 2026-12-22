@@ -65,7 +65,8 @@ Ví dụ:
 - cấu hình Agent;
 - thông tin kết nối;
 - cấu hình môi trường;
-- cấu hình tài nguyên.
+- cấu hình tài nguyên;
+- cấu hình pipeline trích xuất.
 
 ### 4.3. Dữ liệu nghiệp vụ
 
@@ -92,7 +93,7 @@ Có thể bao gồm:
 - tài liệu;
 - hình ảnh;
 - dữ liệu được trích xuất;
-- phản hồi của mô hình.
+- phản hồi/kết quả do Hệ thống AI tạo ra.
 
 ### 4.6. Dữ liệu kỹ thuật
 
@@ -182,9 +183,23 @@ Dữ liệu chỉ được chia sẻ với bên thứ ba khi:
 
 Bên nhận dữ liệu có nghĩa vụ bảo mật Dữ liệu Khách hàng phù hợp với Chính sách này và quy định pháp luật hiện hành.
 
+### 10.1. Dữ liệu người dùng Google
+
+Mục này áp dụng khi bạn đăng nhập bằng Google hoặc kết nối Gmail, Google Lịch, Drive, Trang tính hoặc Tài liệu với Akabot Suite thông qua ứng dụng khách OAuth của Google do Akabot vận hành.
+
+- **Truy cập:** tính năng đăng nhập sử dụng mã định danh tài khoản Google, địa chỉ email, tên và hồ sơ cơ bản của bạn. Các kết nối có thể đọc, tạo, thay đổi, gửi, chia sẻ hoặc xóa email, sự kiện trên lịch, tệp, bảng tính và tài liệu, trong phạm vi quyền bạn cấp. Việc xóa có thể là vĩnh viễn.
+- **Sử dụng:** chúng tôi chỉ sử dụng dữ liệu này để đăng nhập cho bạn, chạy các kết nối và quy trình tự động do bạn hoặc công ty bạn cấu hình, hiển thị lịch sử hoạt động, khắc phục lỗi, bảo vệ dịch vụ và tuân thủ pháp luật. Chúng tôi không sử dụng dữ liệu này để quảng cáo hoặc cho vay, hoặc để tạo, huấn luyện hay cải thiện các mô hình AI hoặc học máy.
+- **Lưu trữ:** chúng tôi lưu trữ thông tin tài khoản, thông tin xác thực của kết nối đã được mã hóa, trạng thái trình kích hoạt, nhật ký, cùng lịch sử hoạt động và sự kiện; lịch sử và sự kiện có thể chứa nội dung từ Google.
+- **Chia sẻ:** chúng tôi không bán dữ liệu này. Chúng tôi chỉ chuyển dữ liệu cho người dùng được phép và quy trình tự động của công ty bạn, cho các dịch vụ (bao gồm nhà cung cấp AI) mà công ty bạn lựa chọn với sự đồng ý cần thiết, cho nhà cung cấp lưu trữ và vận hành dịch vụ, vì lý do an ninh hoặc pháp luật, hoặc trong trường hợp sáp nhập, mua lại hay bán tài sản với sự đồng ý rõ ràng trước đó của bạn. Nhân sự của chúng tôi không đọc dữ liệu này, trừ khi bạn đồng ý cho xem dữ liệu cụ thể, việc đó là cần thiết vì an ninh hoặc pháp luật, hoặc dữ liệu đã được tổng hợp và ẩn danh để phục vụ hoạt động nội bộ.
+- **Bảo vệ:** dữ liệu được mã hóa khi truyền qua internet, và thông tin xác thực của kết nối được mã hóa khi lưu trữ.
+- **Lưu giữ và xóa:** việc xóa kết nối sẽ xóa thông tin xác thực đã lưu. Lịch sử hoạt động không tự động bị xóa sau một thời hạn cố định. Để yêu cầu xóa, vui lòng sử dụng thông tin liên hệ tại Mục 22. Bạn có thể gỡ bỏ quyền truy cập của Akabot tại https://myaccount.google.com/connections; việc này không xóa dữ liệu đã lưu.
+- **Sử dụng hạn chế (Limited Use):** việc sử dụng thông tin nhận được từ các phạm vi quyền của Google Workspace sẽ tuân thủ [Chính sách Dữ liệu Người dùng của Dịch vụ API Google](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu về Sử dụng hạn chế (Limited Use).
+
+Nếu Mục này có nội dung khác với các phần còn lại của Chính sách về dữ liệu người dùng Google, Mục này được áp dụng.
+
 ## 11. Chuyển dữ liệu xuyên biên giới
 
-Việc sử dụng dịch vụ đám mây hoặc nhà cung cấp AI bên ngoài có thể dẫn đến việc dữ liệu được xử lý bên ngoài quốc gia nơi Khách hàng hoạt động.
+Việc sử dụng dịch vụ đám mây hoặc nhà cung cấp AI bên ngoài có thể dẫn đến việc dữ liệu được xử lý bên ngoài quốc gia nơi Khách hàng hoạt động. Việc chuyển dữ liệu này phải tuân thủ các quy định của Luật Bảo vệ dữ liệu cá nhân Việt Nam. Khách hàng có trách nhiệm đảm bảo đã thu thập đủ sự đồng ý cần thiết của chủ thể dữ liệu trước khi gửi dữ liệu cá nhân qua các Hệ thống AI xuyên biên giới.
 
 Khách hàng chịu trách nhiệm đánh giá các yêu cầu pháp lý áp dụng trước khi kích hoạt các chức năng đó.
 

@@ -1,13 +1,13 @@
 ---
 id: subscription-management
-title: Subscription Management
-sidebar_label: Subscription Management
+title: Subscription
+sidebar_label: Subscription
 sidebar_position: 6
 description: View document and storage usage limits, monitor consumption by type and time range, export reports, and set threshold alerts.
-displayed_sidebar: scalePaySidebar
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Subscription Management
+# Subscription
 
 This guide shows you how to monitor your plan limits, track document and storage consumption, export usage reports, and configure alert thresholds so you know before you reach your limit.
 
@@ -18,7 +18,6 @@ This guide shows you how to monitor your plan limits, track document and storage
 3. In the left menu, choose **Subscription Management**.
 
 ![Subscription](/static/img/sp_subs.png)
-![Subscription](/static/img/sp_subs_tab.png)
 ## Usage summary
 
 The top of the page shows your current usage in three cards:
@@ -92,14 +91,14 @@ The exported report can include document counts, storage usage, and consumption 
 
 ## Configure alert thresholds
 
-You can set thresholds so Scale Pay notifies you before you reach a limit.
+You can set thresholds so Autonomous Payment Agent notifies you before you reach a limit.
 
 1. Click the **Alert** button.
 2. Set the **Document threshold**: choose a percentage or absolute number.
 3. Set the **Storage threshold**: choose a percentage or absolute number.
 4. Click **Save** to activate the alert.
 
-Example: You set a storage threshold at 80%. When storage reaches 80% of your plan limit, Scale Pay sends a warning so your admin can upgrade or clean up unused documents.
+Example: You set a storage threshold at 80%. When storage reaches 80% of your plan limit, Autonomous Payment Agent sends a warning so your admin can upgrade or clean up unused documents.
 
 ![Subscription](/static/img/sp_alerts.png)
 ![Subscription](/static/img/sp_set_alert.png)
@@ -108,7 +107,7 @@ Example: You set a storage threshold at 80%. When storage reaches 80% of your pl
 
 If your usage is approaching the limit and you need more capacity, contact your admin to review the current plan or upgrade.
 
-If you want to understand why storage grows quickly, check document statuses in [Import Documents](../main-features/documents.md).
+If you want to understand why storage grows quickly, check document statuses in [Documents](../main-features/documents.md).
 
 ## Common issues and quick fixes
 
@@ -120,7 +119,7 @@ If you want to understand why storage grows quickly, check document statuses in 
 ### I did not receive an alert even though I reached the threshold
 
 - Verify the alert was saved and enabled.
-- Check your notification settings in [Profile Usage](./profile-usage.md).
+- Check your notification settings in [Your profile](./profile-usage.md).
 
 ### The export report is empty or missing data
 

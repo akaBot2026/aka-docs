@@ -1,10 +1,10 @@
 {
-  "label": "AkaXtract",
+  "label": "Intelligent Document Processing Agent",
   "position": 2,
   "collapsible": true,
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "AkaXtract User Guide for pipelines, document processing, and integrations."
+    "description": "Intelligent Document Processing Agent: pipelines, documents, review, integrations and administration."
   }
 }

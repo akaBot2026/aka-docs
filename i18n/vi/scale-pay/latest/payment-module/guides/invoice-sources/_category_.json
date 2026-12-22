@@ -1,0 +1,10 @@
+{
+  "label": "Nguồn hóa đơn",
+  "position": 15,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  }
+}

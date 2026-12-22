@@ -9,6 +9,21 @@ displayed_sidebar: activitiesSidebar
 
 # リリースノート
 
+## **v3.3.0**
+
+ビルド日: 2026 年 11 月 30 日
+
+**追加と変更**
+
+- Common 5.0 の指定機能を使用する UIA、MSAA、ブラウザー、Internet Explorer、マルチ スクリーンのターゲット指定を追加しました。
+- ローカル CV サーバーをセッション対応にし、必要なモデルまたは方式が変わると再起動するようにしました。
+- CV Local Server パッケージに設定可能な Start/Stop Server アクティビティを追加しました。
+- 従来の Selector Window、不要になった変換/終了ツールボックス アクティビティ、および RestSharp 依存関係を削除しました。
+
+**修正**
+
+- ローカル サーバーのポート競合、CV Dropdown Select、CV Screen Scope の破棄、近接コントロールのアンカー照合、セレクター強調表示、IE スクリーンショット、Win32 の Simulate クリックを修正しました。
+
 ## **v3.2.0.1**
 
 ビルド日: 2026年9月29日

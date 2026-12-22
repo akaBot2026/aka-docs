@@ -4,12 +4,12 @@ title: Quản lý Matching Sets
 sidebar_label: Quản lý Matching Sets
 sidebar_position: 3
 description: Xem xét các bộ tài liệu được ánh xạ tự động, theo dõi tiến trình đối soát tự động, điều chỉnh đối soát thủ công và phê duyệt hoặc từ chối kết quả đã đối chiếu.
-displayed_sidebar: scalePaySidebar
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Quản lý Matching Sets
 
-Hướng dẫn này chỉ cho bạn cách xem xét các bộ tài liệu đã ánh xạ, theo dõi việc đối soát tự động, điều chỉnh thủ công và hoàn tất kết quả đối soát trong Scale Pay.
+Hướng dẫn này chỉ cho bạn cách xem xét các bộ tài liệu đã ánh xạ, theo dõi việc đối soát tự động, điều chỉnh thủ công và hoàn tất kết quả đối soát trong Autonomous Payment Agent.
 
 ## Mở Matching Sets
 
@@ -22,7 +22,7 @@ Hướng dẫn này chỉ cho bạn cách xem xét các bộ tài liệu đã á
 
 Automap tuân theo các quy tắc ánh xạ được cấu hình trong [Pipeline Setting](./pipeline-setting.md) của bạn.
 
-Khi các tài liệu có cùng mapping key, Scale Pay sẽ tự động nhóm chúng vào một matching set. Mỗi set hiển thị:
+Khi các tài liệu có cùng mapping key, Autonomous Payment Agent sẽ tự động nhóm chúng vào một matching set. Mỗi set hiển thị:
 
 - **Matching key**: giá trị được tự động tạo dùng để nhóm tài liệu (ví dụ: số PO, số hóa đơn hoặc số tham chiếu).
 - **File count**: số lượng tài liệu bên trong set.
@@ -33,7 +33,7 @@ Khi các tài liệu có cùng mapping key, Scale Pay sẽ tự động nhóm ch
 
 Auto match cũng tuân theo các quy tắc đối soát được cấu hình trong [Pipeline Setting](./pipeline-setting.md) của bạn.
 
-Sau khi automap hoàn tất, Scale Pay bắt đầu so sánh các trường giữa những tài liệu trong từng set.
+Sau khi automap hoàn tất, Autonomous Payment Agent bắt đầu so sánh các trường giữa những tài liệu trong từng set.
 
 Khi hệ thống đang đối chiếu, trạng thái của matching set hiển thị **Matching**.
 
@@ -61,7 +61,7 @@ Nếu một matching set đang chờ xem xét, bạn có thể thêm hoặc xóa
 2. Nhấp vào **Add file** bên cạnh thanh tìm kiếm.
 3. Chọn tài liệu bạn muốn thêm hoặc tải lên từ thiết bị của mình
 4. Xác nhận để đưa tài liệu vào set hiện tại.
-5. ScalePay sẽ tự động phân loại loại tài liệu và thêm vào matching set.
+5. Autonomous Payment Agent sẽ tự động phân loại loại tài liệu và thêm vào matching set.
 6. Kích hoạt rematch để xem kết quả đối soát mới nhất.
 
 ![Đối soát lại](/static/img/sp_rematch.png)

@@ -8,6 +8,11 @@ displayed_sidebar: centerSidebar
 ---
 # Trigger
 
+:::info Version Note
+This page describes **Trigger** for akaBot Center versions **prior to v5.0.0.4**.  
+If you are using **akaBot Center v5.0.0.4 or later** (multi-value conditions, active schedule search, Agent Pool triggers, and improved timeout/email handling), see [Trigger (v5.0.0.4+)](./trigger-v5.md).
+:::
+
 Trigger can help you to run Bot automatically with some conditions/
 
 S1: Click in **Create New**button at the top right corner of the **Trigger**page to create a new trigger.

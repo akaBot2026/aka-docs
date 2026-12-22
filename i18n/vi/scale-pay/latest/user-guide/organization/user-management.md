@@ -3,13 +3,13 @@ id: user-management
 title: Quản lý User
 sidebar_label: Quản lý User
 sidebar_position: 2
-description: Hướng dẫn dành cho người mới bắt đầu để mời người dùng, quản lý tài khoản và gán vai trò trong ScalePay.
-displayed_sidebar: scalePaySidebar
+description: Hướng dẫn dành cho người mới bắt đầu để mời người dùng, quản lý tài khoản và gán vai trò trong Autonomous Payment Agent.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Quản lý User
 
-Quản lý người dùng là nơi quản trị viên thêm người vào ScalePay và quản lý quyền truy cập của họ.
+Quản lý người dùng là nơi quản trị viên thêm người vào Autonomous Payment Agent và quản lý quyền truy cập của họ.
 
 Sử dụng mục này khi một đồng đội mới tham gia, ai đó chuyển nhóm hoặc một người dùng không còn được truy cập workspace.
 
@@ -22,10 +22,9 @@ Trong **Organization -> User Management**, bạn có thể:
 - Di chuyển qua danh sách người dùng được phân trang
 - Mời một hoặc nhiều thành viên nhóm qua email
 - Thêm người dùng thủ công
-- Chỉnh sửa thông tin cơ bản của người dùng
 - Gán hoặc cập nhật vai trò
 - Mở trang chi tiết người dùng
-- Xóa người dùng
+- Lock user
 
 ## Quyền truy cập và quyền hạn
 
@@ -104,20 +103,6 @@ Quy tắc xác thực:
 - Bắt buộc có tên và họ
 - Mật khẩu phải có ít nhất 6 ký tự
 
-## Chỉnh sửa người dùng
-![Chỉnh sửa, xóa và gán vai trò cho người dùng](/static/img/sp_edit_us.png)
-1. Trong hàng của người dùng, nhấp vào biểu tượng **Edit**.
-2. Cập nhật thông tin người dùng.
-
-![Hộp thoại chỉnh sửa người dùng](/static/img/edit_user_dialog.png)
-
-3. Nhấp vào **Save Changes**.
-
-Lưu ý:
-
-- Email ở chế độ chỉ đọc khi chỉnh sửa.
-- Thao tác này cập nhật các trường hồ sơ (không cập nhật việc gán vai trò).
-
 ## Gán vai trò cho người dùng
 
 1. Trong hàng của người dùng, nhấp vào biểu tượng **Assign Role** (hình khiên).
@@ -143,16 +128,11 @@ Bạn có thể xem xét:
 - Trạng thái và ngày tham gia
 - Thông tin hồ sơ liên quan đến workspace
 
-## Xóa người dùng
+## Lock user
 
-1. Trong hàng của người dùng, nhấp vào biểu tượng **Delete**.
-2. Xác nhận trong hộp thoại.
+Mở menu thao tác ở hàng của người dùng và chọn **Lock**.
 
-![Hộp thoại xác nhận xóa người dùng](/static/img/remove_user.png)
-
-3. Người dùng sẽ bị xóa sau khi xác nhận thành công.
-
-Hãy cẩn thận khi thực hiện thao tác này vì nó có thể ảnh hưởng đến quyền truy cập và quyền sở hữu quy trình.
+![Khóa người dùng từ menu thao tác](/static/img/lock-user.png)
 
 ## Ví dụ onboarding thực tế
 
@@ -177,7 +157,7 @@ Hãy cẩn thận khi thực hiện thao tác này vì nó có thể ảnh hư�
 - Bạn có thể không có quyền xem người dùng.
 - Yêu cầu quản trị viên cấp quyền xem người dùng của tổ chức.
 
-### Tôi có thể xem bảng nhưng không thể mời/thêm/chỉnh sửa/xóa
+### Tôi có thể xem bảng nhưng không thể mời/thêm người dùng hoặc khóa người dùng
 
 - Bạn có thể chỉ có quyền xem.
 - Yêu cầu quản trị viên cấp quyền quản lý người dùng.

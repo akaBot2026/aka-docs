@@ -3,13 +3,13 @@ id: tenant-management
 title: Quản lý Tenant
 sidebar_label: Quản lý Tenant
 sidebar_position: 5
-description: Hướng dẫn dành cho người mới bắt đầu để hiểu và cập nhật thông tin workspace ScalePay.
-displayed_sidebar: scalePaySidebar
+description: Hướng dẫn dành cho người mới bắt đầu để hiểu và cập nhật thông tin workspace Autonomous Payment Agent.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Quản lý Tenant
 
-Tenant là workspace ScalePay của công ty bạn. Đây là không gian dùng chung nơi người dùng, channel, thiết lập AI, cuộc trò chuyện, liên hệ và ticket của bạn thuộc về.
+Tenant là workspace Autonomous Payment Agent của công ty bạn. Đây là không gian dùng chung nơi người dùng, channel, thiết lập AI, cuộc trò chuyện, liên hệ và ticket của bạn thuộc về.
 
 Hầu hết người dùng không cần quản lý cài đặt tenant mỗi ngày. Trang này chủ yếu dành cho chủ sở hữu workspace và quản trị viên.
 
@@ -23,7 +23,7 @@ Trong **Organization -> Tenant Management**, bạn có thể:
 - Xem xét trạng thái workspace.
 - Sao chép ID khi bộ phận hỗ trợ yêu cầu.
 
-ID là mã duy nhất ScalePay sử dụng để nhận diện workspace của bạn. Thông thường bạn chỉ cần mã này khi liên hệ bộ phận hỗ trợ.
+ID là mã duy nhất Autonomous Payment Agent sử dụng để nhận diện workspace của bạn. Thông thường bạn chỉ cần mã này khi liên hệ bộ phận hỗ trợ.
 
 Nếu trang ở chế độ chỉ đọc hoặc bị chặn, hãy yêu cầu quản trị viên kiểm tra quyền truy cập tổ chức của bạn.
 

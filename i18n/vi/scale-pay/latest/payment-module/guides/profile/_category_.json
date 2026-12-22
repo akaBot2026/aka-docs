@@ -1,0 +1,10 @@
+{
+  "label": "Hồ sơ",
+  "position": 11,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  }
+}

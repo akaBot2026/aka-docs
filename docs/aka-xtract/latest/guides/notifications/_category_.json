@@ -1,0 +1,10 @@
+{
+  "label": "Notifications",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Choose which events notify you, and read the notifications you received."
+  }
+}

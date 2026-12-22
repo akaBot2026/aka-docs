@@ -89,11 +89,11 @@ akaBot Center で新しいエージェントプールを作成するには、**�
 | 利用可否 | オンプレミス、Center v4.0.0.5 以降。Center Cloud では利用できません。 | Center Cloud およびオンプレミス |
 
 :::note
-Center Cloud では、*新しいスケジュールの作成* ダイアログの **実行ターゲット** タブにエージェントが個別に一覧表示されるだけで、選択できるエージェントプールはありません。この場合は、オプション B を使用してください。
+Center Cloud では、*新しいスケジュールの作成* ダイアログの **ExecutionTarget** タブにエージェントが個別に一覧表示されるだけで、選択できるエージェントプールはありません。この場合は、オプション B を使用してください。Center Cloud のスケジュールの詳細については、[スケジュール (Center Cloud)](./how-to-use-by-function/operation-functions/automation/schedule-cloud.md) を参照してください。
 
 ![agent-pool-schedule-cloud-execution-target.png](/static/img/agent-pool-schedule-cloud-execution-target.png)
 
-確認するには、**オートメーション > スケジュール > 新規作成** を開き、**実行ターゲット** タブを選択します。**ターゲットタイプ** の一覧に **エージェントプール** がある場合は、オプション A を使用できます。
+確認するには、**オートメーション > スケジュール > 新規作成** を開き、**実行ターゲット** タブ (Center Cloud では **ExecutionTarget**) を選択します。**ターゲットタイプ** の一覧に **エージェントプール** がある場合は、オプション A を使用できます。
 :::
 
 ### オプション A: スケジュールを使用してトリガーする (オンプレミスのみ)

@@ -1,0 +1,11 @@
+{
+  "label": "Data Service",
+  "key": "cloud-user-guide-data-service",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Data Service stores your business data in entities (tables) without code. Open Data Service from Home or from the app launcher."
+  }
+}

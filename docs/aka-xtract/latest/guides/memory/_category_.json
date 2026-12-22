@@ -1,0 +1,10 @@
+{
+  "label": "Correction memory",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Let the AI learn from corrections made during review, and manage what it has learned."
+  }
+}
