@@ -79,7 +79,7 @@ Tìm thông báo bạn gặp, rồi mở hướng dẫn được liên kết. C�
 
 | Thông báo hoặc hiện tượng | Trang hướng dẫn |
 | --- | --- |
-| Không tải được phiên bản này. Hãy thử lại. | [Loại đề nghị](../guides/config/publish-request-type.md#khắc-phục-sự-cố) |
+| Không tải được phiên bản này. Hãy thử lại. | [Xuất bản & khôi phục loại đề nghị](../guides/config/publish-request-type.md#khắc-phục-sự-cố) |
 
 ## Nguồn hóa đơn
 
