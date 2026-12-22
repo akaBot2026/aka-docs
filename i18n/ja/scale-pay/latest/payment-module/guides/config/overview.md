@@ -13,5 +13,6 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 ## このセクションのページ
 
-- [申請タイプ](publish-request-type.md) — 管理者は、申請タイプを作成または更新し、利用できるようにします。
+- [申請タイプの公開と復元](publish-request-type.md) — 管理者は、申請タイプを作成または更新し、利用できるようにします。
+- [申請フロー](request-flow.md) — 申請タイプの「申請フロー」タブの設定手順です。フィールドの追加から公開までを説明します。
 - [共有の照合ルール](manage-reconciliation-rule.md) — 管理者は、証憑の照合ルールを一度作成または編集すれば、複数の申請タイプで使用できます。

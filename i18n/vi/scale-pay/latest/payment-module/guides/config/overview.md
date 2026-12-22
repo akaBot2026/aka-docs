@@ -13,5 +13,6 @@ Thiết lập loại đề nghị và quy tắc đối soát dùng chung.
 
 ## Các trang trong mục này
 
-- [Loại đề nghị](publish-request-type.md) — Quản trị viên muốn tạo hoặc thay đổi một loại đề nghị và đưa vào sử dụng.
+- [Xuất bản & khôi phục loại đề nghị](publish-request-type.md) — Quản trị viên muốn tạo hoặc thay đổi một loại đề nghị và đưa vào sử dụng.
+- [Luồng đề nghị](request-flow.md) — Hướng dẫn cấu hình tab Luồng đề nghị của một loại đề nghị, từ thêm trường đến phát hành.
 - [Quy tắc đối chiếu dùng chung](manage-reconciliation-rule.md) — Quản trị viên muốn tạo hoặc sửa một quy tắc đối soát chứng từ một lần và dùng cho nhiều loại đề nghị.
