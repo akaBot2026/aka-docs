@@ -1,13 +1,13 @@
 ---
-title: "Loại đề nghị"
+title: "Xuất bản & khôi phục loại đề nghị"
 description: "Quản trị viên muốn tạo hoặc thay đổi một loại đề nghị và đưa vào sử dụng."
 id: publish-request-type
-sidebar_label: Loại đề nghị
+sidebar_label: Xuất bản & khôi phục loại đề nghị
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Loại đề nghị
+# Xuất bản & khôi phục loại đề nghị
 
 Quản trị viên muốn tạo hoặc thay đổi một loại đề nghị và đưa vào sử dụng.
 

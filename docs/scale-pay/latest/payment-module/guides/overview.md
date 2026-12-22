@@ -85,7 +85,7 @@ Task guides in 15 sections. Each page covers when to use it, what to check first
 ## Config
 
 - [Overview](config/overview.md)
-- [Request types](config/publish-request-type.md)
+- [Publish & restore request types](config/publish-request-type.md)
 - [Shared reconciliation rules](config/manage-reconciliation-rule.md)
 
 ## Master data

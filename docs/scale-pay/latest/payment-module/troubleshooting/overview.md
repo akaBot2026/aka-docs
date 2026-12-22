@@ -80,7 +80,7 @@ Find the message you see, then open the linked guide. The fix is explained on th
 
 | Message or symptom | Where it is explained |
 | --- | --- |
-| Could not load this version. Try again. | [Request types](../guides/config/publish-request-type.md#troubleshooting) |
+| Could not load this version. Try again. | [Publish & restore request types](../guides/config/publish-request-type.md#troubleshooting) |
 
 ## Invoice sources
 

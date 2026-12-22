@@ -3,7 +3,7 @@ title: "Quy tắc đối chiếu dùng chung"
 description: "Quản trị viên muốn tạo hoặc sửa một quy tắc đối soát chứng từ một lần và dùng cho nhiều loại đề nghị."
 id: manage-reconciliation-rule
 sidebar_label: Quy tắc đối chiếu dùng chung
-sidebar_position: 3
+sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

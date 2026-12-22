@@ -80,7 +80,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 | メッセージまたは症状 | 説明のあるページ |
 | --- | --- |
-| Could not load this version. Try again. | [申請タイプ](../guides/config/publish-request-type.md#トラブルシューティング) |
+| Could not load this version. Try again. | [申請タイプの公開と復元](../guides/config/publish-request-type.md#トラブルシューティング) |
 
 ## 請求書ソース
 

@@ -13,5 +13,6 @@ Set up request types and shared reconciliation rules.
 
 ## Pages in this section
 
-- [Request types](publish-request-type.md) — Administrators can create or update a request type and make it available for use.
+- [Publish & restore request types](publish-request-type.md) — Administrators can create or update a request type and make it available for use.
+- [Request flow](request-flow.md) — Step-by-step guide to the Request flow tab of a request type, from adding a field to publishing.
 - [Shared reconciliation rules](manage-reconciliation-rule.md) — Administrators can create or edit a document reconciliation rule once and use it across multiple request types.

@@ -89,7 +89,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 ## 設定
 
 - [概要](config/overview.md)
-- [申請タイプ](config/publish-request-type.md)
+- [申請タイプの公開と復元](config/publish-request-type.md)
 - [共有の照合ルール](config/manage-reconciliation-rule.md)
 
 ## マスターデータ

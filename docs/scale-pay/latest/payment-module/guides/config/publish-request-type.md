@@ -1,13 +1,13 @@
 ---
-title: "Request types"
+title: "Publish & restore request types"
 description: "Administrators can create or update a request type and make it available for use."
 id: publish-request-type
-sidebar_label: Request types
+sidebar_label: Publish & restore request types
 sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Request types
+# Publish & restore request types
 
 Administrators can create or update a request type and make it available for use.
 

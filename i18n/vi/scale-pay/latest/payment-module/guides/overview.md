@@ -85,7 +85,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 ## Cấu hình
 
 - [Tổng quan](config/overview.md)
-- [Loại đề nghị](config/publish-request-type.md)
+- [Xuất bản & khôi phục loại đề nghị](config/publish-request-type.md)
 - [Quy tắc đối chiếu dùng chung](config/manage-reconciliation-rule.md)
 
 ## Danh mục
