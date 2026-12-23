@@ -86,6 +86,9 @@ Task guides in 15 sections. Each page covers when to use it, what to check first
 
 - [Overview](config/overview.md)
 - [Publish & restore request types](config/publish-request-type.md)
+- [Request flow](config/request-flow.md)
+- [Approval flow](config/approval-flow.md)
+- [Payment request form](config/payment-request-form.md)
 - [Shared reconciliation rules](config/manage-reconciliation-rule.md)
 
 ## Master data

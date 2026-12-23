@@ -90,6 +90,9 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 - [概要](config/overview.md)
 - [申請タイプの公開と復元](config/publish-request-type.md)
+- [申請フロー](config/request-flow.md)
+- [承認フロー](config/approval-flow.md)
+- [支払申請書フォーム](config/payment-request-form.md)
 - [共有の照合ルール](config/manage-reconciliation-rule.md)
 
 ## マスターデータ

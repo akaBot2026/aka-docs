@@ -3,7 +3,7 @@ title: "Shared reconciliation rules"
 description: "Administrators can create or edit a document reconciliation rule once and use it across multiple request types."
 id: manage-reconciliation-rule
 sidebar_label: Shared reconciliation rules
-sidebar_position: 4
+sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

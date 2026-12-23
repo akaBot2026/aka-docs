@@ -3,7 +3,7 @@ title: "共有の照合ルール"
 description: "管理者は、証憑の照合ルールを一度作成または編集すれば、複数の申請タイプで使用できます。"
 id: manage-reconciliation-rule
 sidebar_label: 共有の照合ルール
-sidebar_position: 4
+sidebar_position: 6
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
