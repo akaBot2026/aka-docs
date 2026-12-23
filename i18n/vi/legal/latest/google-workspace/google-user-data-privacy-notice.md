@@ -27,7 +27,8 @@ Thông báo này áp dụng khi các tính năng trên sử dụng ứng dụng 
 | Kết nối | Quyền của Google | Quy trình tự động có thể làm gì |
 | --- | --- | --- |
 | Gmail | `https://mail.google.com/` | Đọc, tìm kiếm, gửi, trả lời, chuyển tiếp, gắn nhãn, di chuyển và xóa email, kể cả xóa vĩnh viễn; tạo thư nháp; đọc tệp đính kèm |
-| Gmail (tùy chọn) | `calendar` | Đọc, tạo, cập nhật và xóa sự kiện trên lịch, phản hồi lời mời |
+| Gmail (tùy chọn) | `calendar.events` | Đọc, tạo, cập nhật và xóa sự kiện trên lịch, phản hồi lời mời |
+| Gmail (tùy chọn) | `calendar.calendarlist.readonly` | Liệt kê các lịch trong danh sách lịch của bạn |
 | Gmail (tùy chọn) | `gmail.settings.basic` | Bật hoặc tắt trả lời tự động |
 | Gmail (tùy chọn) | `drive.readonly` | Đọc tệp trên Drive để đính kèm vào email |
 | Google Drive | `drive` | Tìm kiếm, đọc, tải lên, tải xuống, sao chép, di chuyển, chia sẻ và xóa tệp và thư mục, quản lý quyền truy cập và nhãn |
