@@ -27,7 +27,8 @@ It applies when these features use a Google OAuth client operated by Akabot. If 
 | Connection | Google permission | What automations can do |
 | --- | --- | --- |
 | Gmail | `https://mail.google.com/` | Read, search, send, reply to, forward, label, move and delete email, including permanent deletion; create drafts; read attachments |
-| Gmail (optional) | `calendar` | Read, create, update and delete calendar events, and respond to invitations |
+| Gmail (optional) | `calendar.events` | Read, create, update and delete calendar events, and respond to invitations |
+| Gmail (optional) | `calendar.calendarlist.readonly` | List the calendars in your calendar list |
 | Gmail (optional) | `gmail.settings.basic` | Turn automatic replies on or off |
 | Gmail (optional) | `drive.readonly` | Read Drive files to attach them to email |
 | Google Drive | `drive` | Search, read, upload, download, copy, move, share and delete files and folders, and manage permissions and labels |

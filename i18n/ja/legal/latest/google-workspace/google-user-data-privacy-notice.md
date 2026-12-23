@@ -27,7 +27,8 @@ displayed_sidebar: legalSidebar
 | 接続 | Googleの権限 | 自動化が実行できる操作 |
 | --- | --- | --- |
 | Gmail | `https://mail.google.com/` | メールの閲覧、検索、送信、返信、転送、ラベル付け、移動および削除（完全な削除を含む）、下書きの作成、添付ファイルの閲覧 |
-| Gmail（任意） | `calendar` | カレンダーの予定の閲覧、作成、更新および削除、招待への返信 |
+| Gmail（任意） | `calendar.events` | カレンダーの予定の閲覧、作成、更新および削除、招待への返信 |
+| Gmail（任意） | `calendar.calendarlist.readonly` | カレンダーリストにあるカレンダーの一覧表示 |
 | Gmail（任意） | `gmail.settings.basic` | 自動返信の有効化または無効化 |
 | Gmail（任意） | `drive.readonly` | メールに添付するためのドライブのファイルの閲覧 |
 | Googleドライブ | `drive` | ファイルおよびフォルダの検索、閲覧、アップロード、ダウンロード、コピー、移動、共有および削除、ならびにアクセス権およびラベルの管理 |
