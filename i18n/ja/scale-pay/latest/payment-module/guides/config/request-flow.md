@@ -3,7 +3,7 @@ title: "申請タイプ"
 description: "管理者は、申請タイプの「申請フロー」タブを設定します。フィールドの追加、経費明細ステップ、必要書類、照合、公開について説明します。"
 id: request-flow
 sidebar_label: 申請フロー
-sidebar_position: 3
+sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

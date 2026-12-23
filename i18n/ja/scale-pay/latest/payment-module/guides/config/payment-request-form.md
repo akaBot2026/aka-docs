@@ -3,7 +3,7 @@ title: "支払申請書フォーム"
 description: "管理者は、申請タイプの PDF フォームをデザインします。フィールドの追加、文字スタイルの調整、経費の表、ロゴ、フォームのコピー、公開について説明します。"
 id: payment-request-form
 sidebar_label: 支払申請書フォーム
-sidebar_position: 5
+sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

@@ -3,7 +3,7 @@ title: "Xuất bản & khôi phục loại đề nghị"
 description: "Quản trị viên muốn tạo hoặc thay đổi một loại đề nghị và đưa vào sử dụng."
 id: publish-request-type
 sidebar_label: Xuất bản & khôi phục loại đề nghị
-sidebar_position: 2
+sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

@@ -1,13 +1,13 @@
 ---
-title: "Loại đề nghị"
+title: "Luồng đề nghị"
 description: "Quản trị viên cấu hình tab Luồng đề nghị của một loại đề nghị: thêm trường, bước Bảng kê chi phí, bộ chứng từ, đối soát và phát hành."
 id: request-flow
 sidebar_label: Luồng đề nghị
-sidebar_position: 3
+sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Loại đề nghị
+# Luồng đề nghị
 
 Tab **Luồng đề nghị** của một loại đề nghị quyết định người đề nghị phải điền gì, đính kèm chứng từ nào và chứng từ được kiểm tra theo quy tắc nào. Tài liệu này đi qua toàn bộ tab, từ thêm một trường đến phát hành.
 

@@ -3,7 +3,7 @@ title: "Biểu mẫu đề nghị thanh toán"
 description: "Quản trị viên thiết kế biểu mẫu PDF của một loại đề nghị: thêm trường, chỉnh kiểu chữ, bảng chi phí, logo, sao chép biểu mẫu và phát hành."
 id: payment-request-form
 sidebar_label: Biểu mẫu đề nghị thanh toán
-sidebar_position: 5
+sidebar_position: 4
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
