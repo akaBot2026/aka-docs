@@ -3,7 +3,7 @@ title: "申請タイプの公開と復元"
 description: "管理者は、申請タイプを作成または更新し、利用できるようにします。"
 id: publish-request-type
 sidebar_label: 申請タイプの公開と復元
-sidebar_position: 2
+sidebar_position: 5
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

@@ -3,7 +3,7 @@ title: "Luồng phê duyệt"
 description: "Quản trị viên cấu hình tab Luồng phê duyệt của một loại đề nghị: thêm bước duyệt, chọn người duyệt, rẽ nhánh theo điều kiện, tự động duyệt hoặc từ chối và phát hành."
 id: approval-flow
 sidebar_label: Luồng phê duyệt
-sidebar_position: 4
+sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

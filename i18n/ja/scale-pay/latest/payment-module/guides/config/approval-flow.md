@@ -3,7 +3,7 @@ title: "承認フロー"
 description: "管理者は、申請タイプの「承認フロー」タブを設定します。承認ステップの追加、承認者の選択、条件による分岐、自動承認と自動却下、公開について説明します。"
 id: approval-flow
 sidebar_label: 承認フロー
-sidebar_position: 4
+sidebar_position: 3
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
