@@ -3,7 +3,7 @@ title: "Request types"
 description: "Administrators configure the Request Flow tab of a request type: adding fields, the Expense Breakdown step, required documents, reconciliation, and publishing."
 id: request-flow
 sidebar_label: Request flow
-sidebar_position: 3
+sidebar_position: 2
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
