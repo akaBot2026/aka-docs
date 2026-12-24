@@ -101,7 +101,7 @@ Tìm thông báo bạn gặp, rồi mở hướng dẫn được liên kết. C�
 | Lỗi xác thực / Tài khoản bị khóa / Không kết nối được | [Cổng hóa đơn điện tử](../guides/invoice-sources/connect-tax-portal.md#khắc-phục-sự-cố) |
 | Tên đăng nhập cổng này đã được khai báo. | [Cổng hóa đơn điện tử](../guides/invoice-sources/connect-tax-portal.md#khắc-phục-sự-cố) |
 | Không bắt đầu được đồng bộ | [Cổng hóa đơn điện tử](../guides/invoice-sources/connect-tax-portal.md#khắc-phục-sự-cố) |
-| Autonomous Payment Agent từ chối API key này. / API key này không đọc được pipeline nào. | [Pipeline APA](../guides/invoice-sources/connect-apa.md#khắc-phục-sự-cố) |
+| Akabot Pay từ chối API key này. / API key này không đọc được pipeline nào. | [Pipeline APA](../guides/invoice-sources/connect-apa.md#khắc-phục-sự-cố) |
 | Không tải được pipeline / Không thêm được tài khoản | [Pipeline APA](../guides/invoice-sources/connect-apa.md#khắc-phục-sự-cố) |
 
 ## Quản trị

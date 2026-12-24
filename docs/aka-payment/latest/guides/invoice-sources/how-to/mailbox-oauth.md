@@ -33,7 +33,7 @@ Select OAuth - Microsoft 365, OAuth - Google, or OAuth - Other identity provider
 
 ## Features used
 
-- [Manage incoming invoice sources](../features/settings.md) — Admin → Incoming invoices page: enable or disable sources, configure mailboxes and e-invoice portal accounts, and connect AkaConnect and AkaPay. Administrators only.
+- [Manage incoming invoice sources](../features/settings.md) — Admin → Incoming invoices page: enable or disable sources, configure mailboxes and e-invoice portal accounts, and connect AkaConnect and Akabot Pay. Administrators only.
 
 ## Used in these guides
 

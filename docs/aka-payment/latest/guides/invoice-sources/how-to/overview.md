@@ -13,7 +13,7 @@ See the how-to guide.
 
 - [Enable/disable invoice sources and save settings](configure.md)
 - [Connect a Gmail/Outlook mailbox via AkaConnect](connect-akaconnect.md)
-- [Connect an AkaPay account using an API key](connect-akapay.md)
+- [Connect an Akabot Pay account using an API key](connect-akapay.md)
 - [Add a mailbox for receiving invoices via IMAP](connect-mailbox.md)
 - [Download recurring invoices from the General Department of Taxation e-Invoice Portal](connect-tax-portal.md)
 - [Sign in to a mailbox using OAuth (Microsoft 365, Google, other servers)](mailbox-oauth.md)

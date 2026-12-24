@@ -1,17 +1,17 @@
 ---
 id: overview
-title: Automation Payment Agent
+title: Akabot Pay
 sidebar_label: Tổng quan
 sidebar_position: 1
-description: Tìm hiểu cách Automation Payment Agent đối soát chứng từ công nợ phải trả và quản lý đề nghị thanh toán từ lúc tạo đến khi xác nhận đã thanh toán.
+description: Tìm hiểu cách Akabot Pay đối soát chứng từ công nợ phải trả và quản lý đề nghị thanh toán từ lúc tạo đến khi xác nhận đã thanh toán.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# **Automation Payment Agent**
+# **Akabot Pay**
 
-Automation Payment Agent giúp doanh nghiệp tự động hóa toàn bộ quy trình công nợ phải trả. Hệ thống đối soát hóa đơn với đơn đặt hàng và hồ sơ thanh toán, đồng thời quản lý từng đề nghị thanh toán từ lúc tạo đến khi xác nhận đã thanh toán.
+Akabot Pay giúp doanh nghiệp tự động hóa toàn bộ quy trình công nợ phải trả. Hệ thống đối soát hóa đơn với đơn đặt hàng và hồ sơ thanh toán, đồng thời quản lý từng đề nghị thanh toán từ lúc tạo đến khi xác nhận đã thanh toán.
 
-Bạn không cần kiến thức kỹ thuật để sử dụng Automation Payment Agent. Hãy bắt đầu với các thiết lập cơ bản, sau đó chọn phân hệ phù hợp với công việc của bạn. Dùng **AP Matching** để tự động đối soát chứng từ và **Payment** để lập, duyệt và ghi nhận thanh toán.
+Bạn không cần kiến thức kỹ thuật để sử dụng Akabot Pay. Hãy bắt đầu với các thiết lập cơ bản, sau đó chọn phân hệ phù hợp với công việc của bạn. Dùng **AP Matching** để tự động đối soát chứng từ và **Payment** để lập, duyệt và ghi nhận thanh toán.
 
 ## Các phân hệ
 
@@ -20,14 +20,14 @@ Bạn không cần kiến thức kỹ thuật để sử dụng Automation Payme
 | **AP Matching** | Tự động ánh xạ và đối soát hóa đơn, đơn đặt hàng và chứng từ thanh toán. | Nhóm phụ trách công nợ phải trả |
 | **Payment** | Quản lý toàn bộ vòng đời của đề nghị thanh toán, từ lúc tạo đến khi xác nhận đã thanh toán. | Nhân viên, người duyệt và kế toán |
 
-## Automation Payment Agent hoạt động như thế nào
+## Akabot Pay hoạt động như thế nào
 
 ### AP Matching
 
 1. Bạn đăng ký tài khoản và đăng nhập.
 2. Bạn thiết lập pipeline với các quy tắc đối soát và quy trình xử lý chứng từ.
 3. Bạn tải hóa đơn, đơn đặt hàng và chứng từ thanh toán lên hoặc nhập chúng từ các nguồn khác.
-4. Automation Payment Agent tự động ánh xạ và đối soát chứng từ.
+4. Akabot Pay tự động ánh xạ và đối soát chứng từ.
 5. Nhóm phụ trách xem lại kết quả đối soát, xử lý ngoại lệ và xuất kết quả.
 
 ### Payment

@@ -16,4 +16,4 @@ displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 3. Bấm **Lọc** để tìm kiếm hoặc **Xóa lọc** để đưa điều kiện về mặc định.
 4. Bấm **Xuất Excel** nếu cần xuất dữ liệu phục vụ đối soát/báo cáo.
 
-![danhsachhoadon-Intelligent Invoice Processing Agent](/static/img/danhsachhoadon-scalecheck.png)
+![danhsachhoadon-Akabot Check](/static/img/danhsachhoadon-scalecheck.png)

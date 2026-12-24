@@ -20,7 +20,7 @@ Ví dụ: *Tải hóa đơn TCT ➞ Kiểm tra hợp lệ ➞ Tra cứu người
 
 ## Tạo quy trình mới
 
-![pipeline-Intelligent Invoice Processing Agent](/static/img/pipeline-scalecheck.png)
+![pipeline-Akabot Check](/static/img/pipeline-scalecheck.png)
 
 1. Bấm **Tạo pipeline**.
 2. Nhập **Tên pipeline** và **Mô tả**.
@@ -35,7 +35,7 @@ Khi cấu hình dữ liệu cho từng bước, có thể chọn một trong cá
 - **Nhập khi chạy**: Dùng để chạy thử quy trình.
 - **Lấy từ bước trước**: Tự động lấy dữ liệu từ kết quả của bước phía trên.
 
-![taopipeline-Intelligent Invoice Processing Agent](/static/img/taopipeline-scalecheck.png)
+![taopipeline-Akabot Check](/static/img/taopipeline-scalecheck.png)
 
 ## Theo dõi quy trình
 Sau khi quy trình hoặc lịch tải được kích hoạt, kiểm tra lịch sử chạy để biết kết quả xử lý.
@@ -43,7 +43,7 @@ Sau khi quy trình hoặc lịch tải được kích hoạt, kiểm tra lịch 
 1. Vào **Quy trình xử lý**.
 2. Chọn tab **Lịch sử chạy**.
 
-![lichsuchay-Intelligent Invoice Processing Agent](/static/img/lichsuchay-scalecheck.png)
+![lichsuchay-Akabot Check](/static/img/lichsuchay-scalecheck.png)
 
 3. Kiểm tra trạng thái từng lần chạy và xử lý các dòng lỗi nếu có.
 

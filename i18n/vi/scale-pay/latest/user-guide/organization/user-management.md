@@ -3,13 +3,13 @@ id: user-management
 title: Quản lý User
 sidebar_label: Quản lý User
 sidebar_position: 2
-description: Hướng dẫn dành cho người mới bắt đầu để mời người dùng, quản lý tài khoản và gán vai trò trong Autonomous Payment Agent.
+description: Hướng dẫn dành cho người mới bắt đầu để mời người dùng, quản lý tài khoản và gán vai trò trong Akabot Pay.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Quản lý User
 
-Quản lý người dùng là nơi quản trị viên thêm người vào Autonomous Payment Agent và quản lý quyền truy cập của họ.
+Quản lý người dùng là nơi quản trị viên thêm người vào Akabot Pay và quản lý quyền truy cập của họ.
 
 Sử dụng mục này khi một đồng đội mới tham gia, ai đó chuyển nhóm hoặc một người dùng không còn được truy cập workspace.
 

@@ -1,6 +1,6 @@
 ---
 title: "Chọn mô hình AI cho trợ lý"
-description: "Ở Cài đặt AI, tab Trợ lý, thẻ Mô hình của trợ lý, chọn AkaPayment AI hoặc nhà cung cấp riêng, đặt Mức độ suy nghĩ nếu có, rồi bấm Lưu."
+description: "Ở Cài đặt AI, tab Trợ lý, thẻ Mô hình của trợ lý, chọn Akabot Pay AI hoặc nhà cung cấp riêng, đặt Mức độ suy nghĩ nếu có, rồi bấm Lưu."
 id: set-assistant-model
 sidebar_label: Chọn mô hình AI cho trợ lý
 sidebar_position: 9
@@ -9,16 +9,16 @@ displayed_sidebar: akaPaymentSidebar
 
 # Chọn mô hình AI cho trợ lý
 
-Ở Cài đặt AI, tab Trợ lý, thẻ Mô hình của trợ lý, chọn AkaPayment AI hoặc nhà cung cấp riêng, đặt Mức độ suy nghĩ nếu có, rồi bấm Lưu.
+Ở Cài đặt AI, tab Trợ lý, thẻ Mô hình của trợ lý, chọn Akabot Pay AI hoặc nhà cung cấp riêng, đặt Mức độ suy nghĩ nếu có, rồi bấm Lưu.
 
 
 ## Các bước
 
 1. Ở thanh bên, mục **Quản trị**, mở **Cài đặt AI** (chỉ quản trị viên, trên máy tính) và chọn tab **Trợ lý** (1).
 
-   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Trợ lý; thẻ Mô hình của trợ lý với (2) hai lựa chọn AkaPayment AI (Khuyên dùng) và Nhà cung cấp AI của bạn, nút Lưu; bên dưới là các mục Hướng dẫn cho trợ lý và Cách hiển thị trợ lý](/static/img/set-assistant-model.webp)
+   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Trợ lý; thẻ Mô hình của trợ lý với (2) hai lựa chọn Akabot Pay AI (Khuyên dùng) và Nhà cung cấp AI của bạn, nút Lưu; bên dưới là các mục Hướng dẫn cho trợ lý và Cách hiển thị trợ lý](/static/img/set-assistant-model.webp)
 
-2. Ở thẻ **Mô hình của trợ lý** (có thể khác với AI xử lý chứng từ), chọn **AkaPayment AI** (khuyên dùng) hoặc **Nhà cung cấp AI của bạn** (2).
+2. Ở thẻ **Mô hình của trợ lý** (có thể khác với AI xử lý chứng từ), chọn **Akabot Pay AI** (khuyên dùng) hoặc **Nhà cung cấp AI của bạn** (2).
 3. Nếu chọn nhà cung cấp riêng: chọn **Nhà cung cấp**, chọn hoặc nhập **Mô hình** (phải gọi được công cụ) và nhập **API key**. Muốn đổi **Mức độ suy nghĩ** (Mặc định (theo nhà cung cấp), Thấp, Trung bình, Cao) thì mở **Nâng cao**; mục này chỉ có với OpenAI không đặt Base URL, Anthropic và Google Gemini.
 4. Bấm **Lưu**. Với nhà cung cấp riêng, nút hiện "Đang kiểm tra mô hình…"; mô hình chỉ được lưu khi qua kiểm tra.
 
@@ -30,7 +30,7 @@ displayed_sidebar: akaPaymentSidebar
 ## Lưu ý
 
 - **[Khi tổ chức dùng mô hình AI riêng](../../../reference/ai/own-model.md)**\
-  Mô hình riêng phải qua kiểm tra mới được áp dụng; key không hiển thị lại; nhà cung cấp lỗi thì tính năng AI dừng, không tự chuyển sang AkaPayment AI.
+  Mô hình riêng phải qua kiểm tra mới được áp dụng; key không hiển thị lại; nhà cung cấp lỗi thì tính năng AI dừng, không tự chuyển sang Akabot Pay AI.
 
 ## Được dùng trong các hướng dẫn
 

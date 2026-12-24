@@ -38,7 +38,7 @@ Enable Scheduled download from TCT, set the download schedule, scope, invoice ty
 
 ## Feature
 
-- [Manage incoming invoice sources](../features/settings.md) — Administration → Incoming Invoices: enable or disable sources, configure mailboxes and Tax e-Invoice Portal accounts, and connect AkaConnect and AkaPay. Administrators only.
+- [Manage incoming invoice sources](../features/settings.md) — Administration → Incoming Invoices: enable or disable sources, configure mailboxes and Tax e-Invoice Portal accounts, and connect AkaConnect and Akabot Pay. Administrators only.
 
 ## Used in these guides
 

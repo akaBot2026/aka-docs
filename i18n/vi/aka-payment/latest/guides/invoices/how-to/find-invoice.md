@@ -32,4 +32,4 @@ displayed_sidebar: akaPaymentSidebar
 
 ## Được dùng trong các hướng dẫn
 
-- [Tìm và xem một hóa đơn đầu vào](../find-invoice.md) — Người dùng muốn tìm một hóa đơn đã tiếp nhận (tải lên, email, Cổng HĐĐT, AkaConnect, AkaPay) và xem tệp gốc, thông tin đã đọc, nguồn.
+- [Tìm và xem một hóa đơn đầu vào](../find-invoice.md) — Người dùng muốn tìm một hóa đơn đã tiếp nhận (tải lên, email, Cổng HĐĐT, AkaConnect, Akabot Pay) và xem tệp gốc, thông tin đã đọc, nguồn.

@@ -3,13 +3,13 @@ id: overview
 title: 概要
 sidebar_label: 概要
 sidebar_position: 1
-description: Autonomous Payment Agent で買掛金関連書類を照合し、支払申請の作成から支払確認までを管理する流れを説明します。
+description: Akabot Pay で買掛金関連書類を照合し、支払申請の作成から支払確認までを管理する流れを説明します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # 概要
 
-Autonomous Payment Agent は、請求書と発注書・支払記録の照合から、支払申請の作成、支払確認まで、買掛金管理の一連の業務を自動化します。
+Akabot Pay は、請求書と発注書・支払記録の照合から、支払申請の作成、支払確認まで、買掛金管理の一連の業務を自動化します。
 
 専門的な知識は必要ありません。基本設定を済ませたら、業務に合わせてモジュールを選びます。書類の自動照合には **AP Matching**、支払申請の作成・承認と支払いの記録には **Payment** を使用します。
 
@@ -20,7 +20,7 @@ Autonomous Payment Agent は、請求書と発注書・支払記録の照合か�
 | **AP Matching** | 請求書、発注書、支払書類の自動マッピングと照合 | 買掛金管理チーム |
 | **Payment** | 支払申請の作成から支払確認までの管理 | 従業員、承認者、経理担当者 |
 
-## Autonomous Payment Agent の処理の流れ
+## Akabot Pay の処理の流れ
 
 ### AP Matching
 

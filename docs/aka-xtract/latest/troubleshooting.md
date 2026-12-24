@@ -65,4 +65,4 @@ Find the message you see, then open the linked guide. The fix is explained on th
 
 | Message or symptom | Where it is explained |
 | --- | --- |
-| This user already has access to Intelligent Document Processing Agent. | [Add users](./guides/users/add-user.md#troubleshooting) |
+| This user already has access to Akabot Vision. | [Add users](./guides/users/add-user.md#troubleshooting) |

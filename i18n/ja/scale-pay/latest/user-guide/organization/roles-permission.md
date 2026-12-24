@@ -3,7 +3,7 @@ id: roles-permissions
 title: ロールと権限
 sidebar_label: ロールと権限
 sidebar_position: 4
-description: Autonomous Payment Agent のロールと権限の仕組みと、安全にアクセスを管理する方法を説明します。
+description: Akabot Pay のロールと権限の仕組みと、安全にアクセスを管理する方法を説明します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

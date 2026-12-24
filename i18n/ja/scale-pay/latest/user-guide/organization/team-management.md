@@ -3,7 +3,7 @@ id: team-management
 title: チーム
 sidebar_label: チーム
 sidebar_position: 3
-description: Autonomous Payment Agent でチームを作成し、担当業務に合わせてメンバーを管理する方法を説明します。
+description: Akabot Pay でチームを作成し、担当業務に合わせてメンバーを管理する方法を説明します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

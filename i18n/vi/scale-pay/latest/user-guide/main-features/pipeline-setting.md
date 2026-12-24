@@ -3,13 +3,13 @@ id: pipeline-setting
 title: Thiết lập Pipeline
 sidebar_label: Thiết lập Pipeline
 sidebar_position: 1
-description: Cấu hình các quy tắc đối soát AP linh hoạt và động với pipeline của Autonomous Payment Agent, từ tạo quy trình đến phân phối outbound.
+description: Cấu hình các quy tắc đối soát AP linh hoạt và động với pipeline của Akabot Pay, từ tạo quy trình đến phân phối outbound.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Thiết lập Pipeline
 
-Hướng dẫn này chỉ cho bạn cách xây dựng một pipeline đối soát trong Autonomous Payment Agent. Pipeline cho phép bạn cấu hình các quy tắc ánh xạ và đối soát linh hoạt, có tính động. Autonomous Payment Agent đã bao gồm một số pipeline phổ biến với cài đặt mặc định cơ bản, vì vậy bạn có thể bắt đầu nhanh chóng hoặc tùy chỉnh một pipeline hiện có cho phù hợp với doanh nghiệp của mình.
+Hướng dẫn này chỉ cho bạn cách xây dựng một pipeline đối soát trong Akabot Pay. Pipeline cho phép bạn cấu hình các quy tắc ánh xạ và đối soát linh hoạt, có tính động. Akabot Pay đã bao gồm một số pipeline phổ biến với cài đặt mặc định cơ bản, vì vậy bạn có thể bắt đầu nhanh chóng hoặc tùy chỉnh một pipeline hiện có cho phù hợp với doanh nghiệp của mình.
 
 ## Mở tab Pipeline
 
@@ -46,13 +46,13 @@ Bắt đầu bằng cách xác định thông tin cơ bản cho pipeline:
 
 ### Bước 2.2: Thiết lập inbound
 
-Cấu hình cách Autonomous Payment Agent nhận và trích xuất dữ liệu từ từng loại tài liệu:
+Cấu hình cách Akabot Pay nhận và trích xuất dữ liệu từ từng loại tài liệu:
 
 - **Source**: chọn nguồn dữ liệu cho từng loại tài liệu.
 
 ![Tạo Pipeline](/static/img/input_source.png)
 
-- **Required fields for extraction**: chọn các trường Autonomous Payment Agent phải trích xuất từ từng tệp.
+- **Required fields for extraction**: chọn các trường Akabot Pay phải trích xuất từ từng tệp.
 
 ![Tạo Pipeline](/static/img/require_fields.png)
 
@@ -135,7 +135,7 @@ Sau khi tài liệu được ghép thành bộ, quy tắc đối soát so sánh 
 
 Ở mỗi cấp độ, bạn có thể thêm hoặc xóa các trường cần đối soát.
 
-Autonomous Payment Agent cũng cho phép bạn kiểm soát loại tài liệu nào tham gia vào từng phép so sánh. Ví dụ: bạn có thể chỉ so sánh **tax ID** giữa PO và hóa đơn mà không đưa tài liệu thanh toán vào.
+Akabot Pay cũng cho phép bạn kiểm soát loại tài liệu nào tham gia vào từng phép so sánh. Ví dụ: bạn có thể chỉ so sánh **tax ID** giữa PO và hóa đơn mà không đưa tài liệu thanh toán vào.
 
 ![Tạo Pipeline](/static/img/matching_fields.png)
 
@@ -179,7 +179,7 @@ Cấu hình thời điểm và cách thức người dùng nhận thông báo:
 
 ### Bước 2.6: Cấu hình outbound
 
-Xác định nơi Autonomous Payment Agent phân phối các kết quả đã đối soát:
+Xác định nơi Akabot Pay phân phối các kết quả đã đối soát:
 
 - Đẩy kết quả đến nhiều đích song song, chẳng hạn như ERP, phần mềm kế toán hoặc kho dữ liệu.
 - Cung cấp **Pull API** để các hệ thống phụ trợ có thể lấy dữ liệu đã đối soát theo nhu cầu.
@@ -188,7 +188,7 @@ Xác định nơi Autonomous Payment Agent phân phối các kết quả đã đ
 
 ### Bước 2.7: Xem xét và kích hoạt
 
-Sau khi hoàn tất tất cả bước cấu hình, hãy xem xét từng cài đặt trước khi kích hoạt. Autonomous Payment Agent hiển thị bản tóm tắt workflow, cấu hình inbound, cấu hình matching, luồng phê duyệt, thông báo và cấu hình outbound. Xác nhận mọi thứ chính xác, sau đó kích hoạt pipeline.
+Sau khi hoàn tất tất cả bước cấu hình, hãy xem xét từng cài đặt trước khi kích hoạt. Akabot Pay hiển thị bản tóm tắt workflow, cấu hình inbound, cấu hình matching, luồng phê duyệt, thông báo và cấu hình outbound. Xác nhận mọi thứ chính xác, sau đó kích hoạt pipeline.
 
 ![Tạo Pipeline](/static/img/review.png)
 
@@ -200,6 +200,6 @@ Sau khi pipeline hoạt động, bạn vẫn có thể:
 
 ## Việc cần làm tiếp theo
 
-Nếu bạn đang thiết lập Autonomous Payment Agent lần đầu, hãy chuyển đến [Nhập tài liệu](./documents.md) tiếp theo để tìm hiểu cách thêm hóa đơn, đơn đặt hàng và tệp thanh toán.
+Nếu bạn đang thiết lập Akabot Pay lần đầu, hãy chuyển đến [Nhập tài liệu](./documents.md) tiếp theo để tìm hiểu cách thêm hóa đơn, đơn đặt hàng và tệp thanh toán.
 
 Nếu muốn xem xét và quản lý các kết quả đã đối soát, hãy chuyển đến [Quản lý matching set](./auto-mapping-matching.md).

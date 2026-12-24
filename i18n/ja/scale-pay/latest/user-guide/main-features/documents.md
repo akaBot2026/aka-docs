@@ -3,13 +3,13 @@ id: document-upload
 title: ドキュメント
 sidebar_label: ドキュメント
 sidebar_position: 2
-description: 発注書、検収書、請求書を Autonomous Payment Agent にアップロードし、AI でデータを抽出して照合します。
+description: 発注書、検収書、請求書を Akabot Pay にアップロードし、AI でデータを抽出して照合します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # ドキュメント
 
-Autonomous Payment Agent で発注書（PO）、検収書（GR）、請求書をアップロードし、内容を確認・編集する方法を説明します。正確にマッピングして照合できるよう、指定の順序でアップロードしてください。抽出後はデータを確認して誤りを修正し、照合が完了するまで処理状況を確認できます。
+Akabot Pay で発注書（PO）、検収書（GR）、請求書をアップロードし、内容を確認・編集する方法を説明します。正確にマッピングして照合できるよう、指定の順序でアップロードしてください。抽出後はデータを確認して誤りを修正し、照合が完了するまで処理状況を確認できます。
 
 ここではアップロードからその後の管理までを順に説明します。
 

@@ -14,4 +14,4 @@ Check extraction pages, storage and data retention, and get more quota when you 
 ## Pages in this section
 
 - [Usage and retention](./check-usage.md) — Quota is counted in processed pages. Pages, data storage and retention are shown on the Plan & Usage page and in the Plan Usage card in the sidebar.
-- [Get more quota](./extend.md) — Limits, storage and expiry come from the company's Intelligent Document Processing Agent license, which is changed in the ScaleX portal.
+- [Get more quota](./extend.md) — Limits, storage and expiry come from the company's Akabot Vision license, which is changed in the ScaleX portal.

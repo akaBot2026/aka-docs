@@ -32,7 +32,7 @@ Uploaded invoices are assigned to your business unit, automatically read and val
 ## Used in these guides
 
 - [Add an expense from an invoice](../requests/how-to/add-invoice-expense.md) — In the Expense Details step, select Add from invoice, upload an invoice or select one from the Invoice Management list; each invoice becomes an expense line.
-- [AkaPayment](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
+- [Akabot Pay](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
 
 ## Before you start
 
@@ -53,10 +53,10 @@ Availability requirements: check the plan and permission requirements
 2. [Enable/disable invoice sources and save settings](../invoice-sources/how-to/configure.md) — only if the [User Uploads source is enabled](../../troubleshooting/invoice-sources/upload-enabled.md) requirement is not met
    1. Open **Administration** → **Incoming Invoices** (on desktop).
    2. In the **Business Unit** field, leave **All business units** selected to edit the organization default, or select a unit to set a custom frequency and download schedule for that unit.
-   3. Turn the toggle on or off for each source card (labeled **Enabled** / **Disabled**): **User Uploads**, **Email**, **Periodic download from GDT**, **AkaConnect connection**, **AkaPay account**.
+   3. Turn the toggle on or off for each source card (labeled **Enabled** / **Disabled**): **User Uploads**, **Email**, **Periodic download from GDT**, **AkaConnect connection**, **Akabot Pay account**.
    4. For file-receiving sources (User Uploads, Email, AkaConnect), select the **Accepted formats** (XML, PDF, Images) and **Maximum file size** (5, 10, or 15 MB).
    5. Turn on **Check on the e-Invoice Portal** ("Automatically check after upload" / "after receipt") for sources that need to look up invoice and seller status as soon as files are received.
-   6. Select the **Sync frequency** for Email (Real time, Every 5/15/30 minutes, Every hour), AkaConnect, and AkaPay (Every 5/15/30 minutes, Every hour; Real time is not available), and the **Download schedule** for **Periodic download from GDT**. For an individual unit, click **Use default** to remove its custom value.
+   6. Select the **Sync frequency** for Email (Real time, Every 5/15/30 minutes, Every hour), AkaConnect, and Akabot Pay (Every 5/15/30 minutes, Every hour; Real time is not available), and the **Download schedule** for **Periodic download from GDT**. For an individual unit, click **Use default** to remove its custom value.
    7. Click **Save changes**. If you have a unit selected and have changed a setting that applies to the entire organization, the **Apply to all business units?** dialog lists the changes; click **Save and apply to all**. The confirmation message "Invoice source settings saved" appears.
 3. [Upload invoice files to Invoice Management](how-to/upload.md)
    1. Open **Invoice Management** (1) from the sidebar.
@@ -77,7 +77,7 @@ Availability requirements: check the plan and permission requirements
 ### [Enable/disable invoice sources and save settings](../invoice-sources/how-to/configure.md)
 
 - Which settings apply to the entire organization and which are specific to a business unit: [Invoice source settings: organization-wide or per business unit](../../reference/invoice-sources/unit-scope.md).
-- Enabling a source is not enough to receive invoices via email, the e-Invoice Portal, AkaConnect, or AkaPay: you also need to configure a mailbox or account. See [Add a mailbox to receive invoices via IMAP](../invoice-sources/how-to/connect-mailbox.md), [Download invoices periodically from the General Department of Taxation e-Invoice Portal](../invoice-sources/how-to/connect-tax-portal.md), [Connect a Gmail/Outlook mailbox via AkaConnect](../invoice-sources/how-to/connect-akaconnect.md), [Connect an AkaPay account using an API key](../invoice-sources/how-to/connect-akapay.md).
+- Enabling a source is not enough to receive invoices via email, the e-Invoice Portal, AkaConnect, or Akabot Pay: you also need to configure a mailbox or account. See [Add a mailbox to receive invoices via IMAP](../invoice-sources/how-to/connect-mailbox.md), [Download invoices periodically from the General Department of Taxation e-Invoice Portal](../invoice-sources/how-to/connect-tax-portal.md), [Connect a Gmail/Outlook mailbox via AkaConnect](../invoice-sources/how-to/connect-akaconnect.md), [Connect an Akabot Pay account using an API key](../invoice-sources/how-to/connect-akapay.md).
 
 ### [Upload invoice files to Invoice Management](how-to/upload.md)
 

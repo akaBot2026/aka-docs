@@ -13,7 +13,7 @@ See the invoice sources section.
 
 - [Enable or disable incoming invoice sources](configure.md)
 - [Receive invoices from Gmail/Outlook via AkaConnect](connect-akaconnect.md)
-- [Receive invoices from the AkaPay pipeline](connect-akapay.md)
+- [Receive invoices from the Akabot Pay pipeline](connect-akapay.md)
 - [Receive invoices via an email mailbox (IMAP)](connect-mailbox.md)
 - [Periodically download incoming invoices from the e-invoice portal](connect-tax-portal.md)
 - [Features](features/overview.md)

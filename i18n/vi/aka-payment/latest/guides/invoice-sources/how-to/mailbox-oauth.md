@@ -33,7 +33,7 @@ Chọn OAuth - Microsoft 365, OAuth - Google hoặc OAuth - máy chủ định d
 
 ## Tính năng sử dụng
 
-- [Quản trị nguồn hóa đơn đầu vào](../features/settings.md) — Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo hòm thư, tài khoản Cổng HĐĐT, kết nối AkaConnect và AkaPay. Chỉ quản trị viên.
+- [Quản trị nguồn hóa đơn đầu vào](../features/settings.md) — Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo hòm thư, tài khoản Cổng HĐĐT, kết nối AkaConnect và Akabot Pay. Chỉ quản trị viên.
 
 ## Được dùng trong các hướng dẫn
 

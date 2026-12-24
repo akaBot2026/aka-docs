@@ -1,18 +1,18 @@
 ---
 id: overview
-title: Intelligent Invoice Processing Agent
+title: Akabot Check
 sidebar_label: Overview
 sidebar_position: 1
-description: Introduction to Intelligent Invoice Processing Agent
+description: Introduction to Akabot Check
 displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 ---
 
-# Intelligent Invoice Processing Agent
+# Akabot Check
 
 ## Introduction 
-Intelligent Invoice Processing Agent is a Core Service Invoice Platform that provides e-invoice processing services through APIs and independent microservices. Instead of using one large all-in-one system, Intelligent Invoice Processing Agent offers separate services that businesses can use individually or combine into invoice processing flows based on their needs.
+Akabot Check is a Core Service Invoice Platform that provides e-invoice processing services through APIs and independent microservices. Instead of using one large all-in-one system, Akabot Check offers separate services that businesses can use individually or combine into invoice processing flows based on their needs.
 
-Intelligent Invoice Processing Agent helps businesses:
+Akabot Check helps businesses:
 - Automate e-invoice processing.
 - Reduce manual work when downloading, looking up, and verifying invoices.
 - Standardize invoice data before sending it to ERP or accounting software.

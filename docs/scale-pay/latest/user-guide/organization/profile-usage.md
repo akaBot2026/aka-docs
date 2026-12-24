@@ -3,13 +3,13 @@ id: profile-usage
 title: Your profile
 sidebar_label: Your profile
 sidebar_position: 1
-description: Beginner-friendly guide to view and update your personal Autonomous Payment Agent profile.
+description: Beginner-friendly guide to view and update your personal Akabot Pay profile.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Your profile
 
-Your Profile is your personal account information in Autonomous Payment Agent. Keeping it updated helps teammates identify you when conversations, tickets, or internal notes are assigned to you.
+Your Profile is your personal account information in Akabot Pay. Keeping it updated helps teammates identify you when conversations, tickets, or internal notes are assigned to you.
 
 ## What you can do in Profile
 

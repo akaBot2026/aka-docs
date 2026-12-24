@@ -18,7 +18,7 @@ Email ソースにメールボックスを追加せずに、AkaConnect で接続
 
 **必要な権限:** 管理者
 
-AkaConnect は別の連携製品です。Autonomous Payment Agent - Payment module は、AkaConnect の接続ページをポップアップウィンドウで開き、選択した **Sync frequency** に従ってメールを取得します (管理ページでは、このソースに Real-time は選択できません)。
+AkaConnect は別の連携製品です。Akabot Pay は、AkaConnect の接続ページをポップアップウィンドウで開き、選択した **Sync frequency** に従ってメールを取得します (管理ページでは、このソースに Real-time は選択できません)。
 
 ## 手順
 

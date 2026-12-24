@@ -37,7 +37,7 @@ Unverified: Reading messages and adding their attachments to Invoice Management 
 
 ## Used in these guides
 
-- [Manage incoming invoice sources](features/settings.md) — Administration → Incoming Invoices page: enable or disable sources, configure mailboxes and E-Invoice Portal accounts, and connect AkaConnect and AkaPay. Administrators only.
+- [Manage incoming invoice sources](features/settings.md) — Administration → Incoming Invoices page: enable or disable sources, configure mailboxes and E-Invoice Portal accounts, and connect AkaConnect and Akabot Pay. Administrators only.
 - [Receive invoices from Gmail/Outlook through AkaConnect](connect-akaconnect.md) — An administrator wants to receive invoice attachments from a Gmail or Outlook mailbox connected through AkaConnect, without configuring IMAP.
 
 ## Steps

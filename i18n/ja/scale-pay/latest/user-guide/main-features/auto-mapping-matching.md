@@ -9,7 +9,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # 照合セット
 
-Autonomous Payment Agent でドキュメントの組み合わせを確認し、自動照合の進捗を把握して、必要に応じて手動で調整し、結果を確定する方法を説明します。
+Akabot Pay でドキュメントの組み合わせを確認し、自動照合の進捗を把握して、必要に応じて手動で調整し、結果を確定する方法を説明します。
 
 ## 照合セットを開く
 

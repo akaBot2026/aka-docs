@@ -37,7 +37,7 @@ Unverified: việc đọc thư và đưa tệp đính kèm vào Quản lý hóa 
 
 ## Được dùng trong các hướng dẫn
 
-- [Quản trị nguồn hóa đơn đầu vào](features/settings.md) — Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo hòm thư, tài khoản Cổng HĐĐT, kết nối AkaConnect và AkaPay. Chỉ quản trị viên.
+- [Quản trị nguồn hóa đơn đầu vào](features/settings.md) — Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo hòm thư, tài khoản Cổng HĐĐT, kết nối AkaConnect và Akabot Pay. Chỉ quản trị viên.
 - [Nhận hóa đơn từ Gmail/Outlook qua AkaConnect](connect-akaconnect.md) — Quản trị viên muốn nhận hóa đơn đính kèm thư từ hòm thư Gmail hoặc Outlook đã kết nối qua AkaConnect, không cần khai báo IMAP.
 
 ## Các bước

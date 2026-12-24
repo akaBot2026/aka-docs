@@ -21,11 +21,11 @@ ScaleConnect turns events from connected services into jobs on a pipeline.
 
 ## Steps
 
-1. Allow pop-ups for Intelligent Document Processing Agent in your browser.
+1. Allow pop-ups for Akabot Vision in your browser.
 2. Open **Settings → Pipelines**, click the pipeline and open the **ScaleConnect** tab.
 3. Click **Connect Service**. A ScaleConnect window opens.  ![ScaleConnect tab of a pipeline with no connections yet and the Connect Service button highlighted](/static/img/scale-xtract/scaleconnect/scaleconnect-tab.webp)
 4. Complete the connection in the ScaleConnect window. When it shows "Connection established. Closing window...", the window closes.
-5. Back in Intelligent Document Processing Agent, the toast "ScaleConnect connection registered and subscribed." appears and the connection card is listed.
+5. Back in Akabot Vision, the toast "ScaleConnect connection registered and subscribed." appears and the connection card is listed.
 
 ## Result
 

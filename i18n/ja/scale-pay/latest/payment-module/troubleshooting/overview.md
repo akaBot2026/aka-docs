@@ -102,7 +102,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 | Authentication error / Account locked / Unable to connect | [電子インボイスポータル](../guides/invoice-sources/connect-tax-portal.md#トラブルシューティング) |
 | This portal username has already been added. | [電子インボイスポータル](../guides/invoice-sources/connect-tax-portal.md#トラブルシューティング) |
 | Unable to start sync | [電子インボイスポータル](../guides/invoice-sources/connect-tax-portal.md#トラブルシューティング) |
-| Autonomous Payment Agent rejected this API key. / This API key can't read any pipelines. | [APA パイプライン](../guides/invoice-sources/connect-apa.md#トラブルシューティング) |
+| Akabot Pay rejected this API key. / This API key can't read any pipelines. | [APA パイプライン](../guides/invoice-sources/connect-apa.md#トラブルシューティング) |
 | Could not load pipelines / Could not add account | [APA パイプライン](../guides/invoice-sources/connect-apa.md#トラブルシューティング) |
 
 ## 管理

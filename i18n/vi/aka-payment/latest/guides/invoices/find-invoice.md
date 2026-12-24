@@ -1,6 +1,6 @@
 ---
 title: "Tìm và xem một hóa đơn đầu vào"
-description: "Người dùng muốn tìm một hóa đơn đã tiếp nhận (tải lên, email, Cổng HĐĐT, AkaConnect, AkaPay) và xem tệp gốc, thông tin đã đọc, nguồn."
+description: "Người dùng muốn tìm một hóa đơn đã tiếp nhận (tải lên, email, Cổng HĐĐT, AkaConnect, Akabot Pay) và xem tệp gốc, thông tin đã đọc, nguồn."
 id: find-invoice
 sidebar_label: Tìm và xem một hóa đơn đầu vào
 sidebar_position: 3
@@ -9,14 +9,14 @@ displayed_sidebar: akaPaymentSidebar
 
 # Tìm và xem một hóa đơn đầu vào
 
-Người dùng muốn tìm một hóa đơn đã tiếp nhận (tải lên, email, Cổng HĐĐT, AkaConnect, AkaPay) và xem tệp gốc, thông tin đã đọc, nguồn.
+Người dùng muốn tìm một hóa đơn đã tiếp nhận (tải lên, email, Cổng HĐĐT, AkaConnect, Akabot Pay) và xem tệp gốc, thông tin đã đọc, nguồn.
 
 **Khi nào sử dụng:**
 
 - Người dùng cần kiểm tra một hóa đơn của nhà cung cấp đã về hệ thống chưa.
 - Người dùng muốn xem các hóa đơn chưa lập đề nghị thanh toán.
 - Người dùng muốn tra một hóa đơn đầu vào theo số hóa đơn, nhà cung cấp hoặc mã số thuế.
-- Người dùng muốn xem các hóa đơn đã về qua tải lên, email, Cổng HĐĐT, AkaConnect hoặc AkaPay.
+- Người dùng muốn xem các hóa đơn đã về qua tải lên, email, Cổng HĐĐT, AkaConnect hoặc Akabot Pay.
 
 
 Màn hình Quản lý hóa đơn liệt kê mọi hóa đơn đầu vào bạn được phép xem, kèm nguồn, trạng thái và đề nghị đã dùng hóa đơn.

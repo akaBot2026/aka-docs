@@ -1,6 +1,6 @@
 ---
 title: "Finding invoices"
-description: "Users want to find an invoice that has been received (by upload, email, e-invoice portal, AkaConnect, or Autonomous Payment Agent) and view the original file, extracted information, and source."
+description: "Users want to find an invoice that has been received (by upload, email, e-invoice portal, AkaConnect, or Akabot Pay) and view the original file, extracted information, and source."
 id: find-invoice
 sidebar_label: Finding invoices
 sidebar_position: 3
@@ -9,14 +9,14 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Finding invoices
 
-Users want to find an invoice that has been received (by upload, email, e-invoice portal, AkaConnect, or Autonomous Payment Agent) and view the original file, extracted information, and source.
+Users want to find an invoice that has been received (by upload, email, e-invoice portal, AkaConnect, or Akabot Pay) and view the original file, extracted information, and source.
 
 **When to use:**
 
 - Users need to check whether a supplier invoice has arrived in the system.
 - Users want to view invoices that haven't been used to create a payment request.
 - Users want to search for an incoming invoice by invoice number, supplier, or tax code.
-- Users want to view invoices received by upload, email, e-invoice portal, AkaConnect, or Autonomous Payment Agent.
+- Users want to view invoices received by upload, email, e-invoice portal, AkaConnect, or Akabot Pay.
 
 The Invoice Management page lists all incoming invoices you have permission to view, along with their source, status, and any payment request that has used the invoice.
 

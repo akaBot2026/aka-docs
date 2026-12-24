@@ -24,7 +24,7 @@ In the Add mailbox dialog, select Login method: App password, then enter the IMA
 
 ## Features
 
-- [Manage incoming invoice sources](../features/settings.md) — On the Administration → Incoming invoices page, enable or disable sources, configure mailboxes and e-invoice portal accounts, and connect AkaConnect and AkaPay. Administrators only.
+- [Manage incoming invoice sources](../features/settings.md) — On the Administration → Incoming invoices page, enable or disable sources, configure mailboxes and e-invoice portal accounts, and connect AkaConnect and Akabot Pay. Administrators only.
 
 ## Used in these guides
 

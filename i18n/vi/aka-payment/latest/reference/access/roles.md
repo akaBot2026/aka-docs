@@ -1,6 +1,6 @@
 ---
 title: "Vai trò người dùng và quyền của từng vai trò"
-description: "AkaPayment có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được."
+description: "Akabot Pay có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được."
 id: roles
 sidebar_label: Vai trò người dùng và quyền của từng vai trò
 sidebar_position: 2
@@ -9,14 +9,14 @@ displayed_sidebar: akaPaymentSidebar
 
 # Vai trò người dùng và quyền của từng vai trò
 
-AkaPayment có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
+Akabot Pay có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
 
 **Mức độ yêu cầu:** Bắt buộc
 
 
 Mỗi người dùng có đúng một vai trò, do quản trị viên đặt ở **Quản trị → Người dùng → Thao tác → Vai trò** (xem [Thêm hoặc mời người dùng](../../guides/admin/invite-user.md)):
 
-- **Thành viên**: tạo và nộp đề nghị, duyệt khi được giao, làm việc với hóa đơn của đơn vị mình. Người mới vào AkaPayment là Thành viên (trừ chủ sở hữu tổ chức, luôn là Quản trị).
+- **Thành viên**: tạo và nộp đề nghị, duyệt khi được giao, làm việc với hóa đơn của đơn vị mình. Người mới vào Akabot Pay là Thành viên (trừ chủ sở hữu tổ chức, luôn là Quản trị).
 - **Vận hành**: mọi quyền của Thành viên, cộng thêm thấy mọi đề nghị và hóa đơn, đánh dấu đã thanh toán, quản lý cấu hình và ngân sách.
 - **Quản trị**: mọi quyền của Vận hành, cộng thêm mục **Quản trị** (người dùng, tổ chức, nhóm phê duyệt, nguồn hóa đơn, tích hợp, thời gian làm việc, cài đặt AI).
 
@@ -86,7 +86,7 @@ Ghi chú:
 
 - Chủ sở hữu tổ chức luôn là Quản trị; không đổi được vai trò của họ.
 - Không hạ vai trò hoặc vô hiệu hóa quản trị viên đang hoạt động cuối cùng (xem [quy tắc xóa và vô hiệu hóa](../admin/directory-delete-guards.md)).
-- Ai được vào AkaPayment do cổng ScaleX quyết định; vai trò, đơn vị và nhóm do AkaPayment quản lý.
+- Ai được vào Akabot Pay do cổng ScaleX quyết định; vai trò, đơn vị và nhóm do Akabot Pay quản lý.
 - Thao tác ngoài quyền bị từ chối (lỗi 403), và mục menu tương ứng không hiện.
 
 

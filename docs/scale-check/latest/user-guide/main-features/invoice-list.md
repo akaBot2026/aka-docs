@@ -15,4 +15,4 @@ Invoices that have been downloaded and/or verified are shown in the Invoice List
 3. Click Filter to search, or Clear Filter to reset the search conditions.
 4. Click Export Excel if you need data for reconciliation or reporting.
 
-![invoices-Intelligent Invoice Processing Agent](/static/img/invoices-scalecheck.png)
+![invoices-Akabot Check](/static/img/invoices-scalecheck.png)

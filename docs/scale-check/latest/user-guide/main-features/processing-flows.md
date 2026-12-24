@@ -17,7 +17,7 @@ A processing flow helps the business define a series of service steps. For examp
 
 ## Create a New Flow
 
-![workflow-Intelligent Invoice Processing Agent](/static/img/workflow-scalecheck.png)
+![workflow-Akabot Check](/static/img/workflow-scalecheck.png)
 
 1. Click Create Pipeline.
 2. Enter the Pipeline name and Description.
@@ -32,13 +32,13 @@ Input methods:
 - **Enter when running**: Use this when testing or running the flow manually.
 - **Use previous step output**: Automatically take data from the result of the previous step.
 
-![create-pipeline-Intelligent Invoice Processing Agent](/static/img/create-pipeline-scalecheck.png)
+![create-pipeline-Akabot Check](/static/img/create-pipeline-scalecheck.png)
 
 ## Monitor a Flow
 1. Go to Service Management > Processing Flows.
 2. Open the Run History tab.
 
-![run-history-Intelligent Invoice Processing Agent](/static/img/run-history-scalecheck.png)
+![run-history-Akabot Check](/static/img/run-history-scalecheck.png)
 
 3. Check the status of each run and review any failed items if needed.
 - **Completed**: The flow ran successfully.

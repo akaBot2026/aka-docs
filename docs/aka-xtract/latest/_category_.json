@@ -1,10 +1,10 @@
 {
-  "label": "Intelligent Document Processing Agent",
+  "label": "Akabot Vision",
   "position": 2,
   "collapsible": true,
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Intelligent Document Processing Agent: pipelines, documents, review, integrations and administration."
+    "description": "Akabot Vision: pipelines, documents, review, integrations and administration."
   }
 }

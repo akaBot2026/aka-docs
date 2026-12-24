@@ -1,6 +1,6 @@
 ---
 title: "ユーザーのアクセス権"
-description: "同僚に Autonomous Payment Agent - Payment module へのアクセス権を付与したい。"
+description: "同僚に Akabot Pay へのアクセス権を付与したい。"
 id: invite-user
 sidebar_label: ユーザーのアクセス権
 sidebar_position: 2
@@ -9,12 +9,12 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # ユーザーのアクセス権
 
-同僚に Autonomous Payment Agent - Payment module へのアクセス権を付与したい。
+同僚に Akabot Pay へのアクセス権を付与したい。
 
 **利用する場面:**
 
-- 新しい従業員が Autonomous Payment Agent - Payment module を使う必要がある。
-- 同僚に Autonomous Payment Agent - Payment module へのアクセス権を付与したい。
+- 新しい従業員が Akabot Pay を使う必要がある。
+- 同僚に Akabot Pay へのアクセス権を付与したい。
 
 メールアドレスでユーザーを追加または招待し、ロールと部門を割り当てます。
 
@@ -30,12 +30,12 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 2. 1 人を追加するには、**Add user** (2) をクリックしてメールアドレスを入力し、**Next** (2) をクリックします。確認結果に応じて対応します。
 
-   - すでに Autonomous Payment Agent - Payment module のユーザーである: 追加し直す必要はありません。
-   - すでに会社のメンバーである: **Add** をクリックします。すぐに Autonomous Payment Agent - Payment module を利用できるようになり、メールは送信されません。
+   - すでに Akabot Pay のユーザーである: 追加し直す必要はありません。
+   - すでに会社のメンバーである: **Add** をクリックします。すぐに Akabot Pay を利用できるようになり、メールは送信されません。
    - アカウントはあるが会社のメンバーではない: **Send invitation** をクリックします。相手にメールが届き、承諾すると参加できます。
    - アカウントがない: **First name**、**Last name**、**Temporary password** (6 文字以上。初回サインイン時に本人が変更します) を入力し、**Create account** をクリックします。パスワードは一度しか表示されないため、すぐにコピーしてください。
 
-   ![Add user to Autonomous Payment Agent - Payment module ダイアログ: (2) Email 欄と Next ボタン](/static/img/invite-user-dialog-payment-module.webp)
+   ![Add user to Akabot Pay ダイアログ: (2) Email 欄と Next ボタン](/static/img/invite-user-dialog-payment-module.webp)
 
 3. 複数の人を招待するには、**Invite** (3) をクリックし、メールアドレスを 1 件ずつ入力します (Enter キーで追加)。**Role** (既定は Member) を選択して **Save** をクリックします。「Users invited」と表示され、招待された人は初回サインイン時に自分でパスワードを設定します。招待された人にはメールが届き、招待の Join company (akabot-identity) から参加します。
 
@@ -50,11 +50,11 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 ## ロールと権限
 
-Autonomous Payment Agent - Payment module には、メンバー、オペレーター、管理者の 3 つのロールがあります。部門長には、自分の部門に関する追加の権限があります。下の表に、各ロールでできることを示します。
+Akabot Pay には、メンバー、オペレーター、管理者の 3 つのロールがあります。部門長には、自分の部門に関する追加の権限があります。下の表に、各ロールでできることを示します。
 
 各ユーザーのロールは 1 つだけで、管理者が **Administration → Users → Actions → Role** で割り当てます (このページの手順を参照):
 
-- **メンバー**: 申請の作成と提出、割り当てられた申請の承認、自分の部門の請求書の処理ができます。Autonomous Payment Agent - Payment module の新しいユーザーはメンバーになります (組織の所有者は常に管理者です)。
+- **メンバー**: 申請の作成と提出、割り当てられた申請の承認、自分の部門の請求書の処理ができます。Akabot Pay の新しいユーザーはメンバーになります (組織の所有者は常に管理者です)。
 - **オペレーター**: メンバーのすべての権限に加え、すべての申請と請求書へのアクセス、申請を支払済みにする操作、設定と予算の管理ができます。
 - **管理者**: オペレーターのすべての権限に加え、**Administration** (ユーザー、組織、承認グループ、請求書ソース、連携、勤務時間、AI 設定) にアクセスできます。
 
@@ -124,5 +124,5 @@ Autonomous Payment Agent - Payment module には、メンバー、オペレー�
 
 - 組織の所有者は常に管理者で、ロールは変更できません。
 - 最後の有効な管理者のロールを下げることも、無効にすることもできません ([削除の制限](overview.md#削除の制限) を参照)。
-- Autonomous Payment Agent - Payment module へのアクセス権は ScaleX ポータルで決まります。ロール、部門、グループは Autonomous Payment Agent - Payment module で管理します。
+- Akabot Pay へのアクセス権は ScaleX ポータルで決まります。ロール、部門、グループは Akabot Pay で管理します。
 - 権限のない操作は拒否され (403 エラー)、対応するメニュー項目は表示されません。

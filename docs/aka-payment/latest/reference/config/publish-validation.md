@@ -20,7 +20,7 @@ Validation only runs when you click Publish; the editor does not show errors bef
 - **Approval Flow**: At least one step is required; each step must have a name and a unique code; the group or assignee-selection field must still exist; additional fields for a step must have a name and options or a list; conditions must have complete clauses and at least one branch; no steps can follow an end step.
 - **Request Flow**: Required documents must have a name, be unique, and have a document type selected; if invoice lookup is enabled, the document set must include an invoice; reconciliation rules must have unique names, and their instructions must use at least one valid variable; any document required by a rule must be a required document (the system marks it as required automatically when publishing); archived or deleted shared rules must be unlinked; no system fields can be missing, and field codes must be unique; dependent fields must reference an existing field or budget setting; repeatable items must include a budget line item field and a cost center.
 
-When reconciliation runs through AkaPay, additional limits apply: 2 to 6 document types, at least one required rule, and no more than 20 rules. Publishing with no changes from the latest version does not create a new version; the existing version is retained.
+When reconciliation runs through Akabot Pay, additional limits apply: 2 to 6 document types, at least one required rule, and no more than 20 rules. Publishing with no changes from the latest version does not create a new version; the existing version is retained.
 
 
 ## Used in these guides

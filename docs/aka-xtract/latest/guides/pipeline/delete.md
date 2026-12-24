@@ -41,7 +41,7 @@ Deleting a pipeline cannot be undone. Its versions are deleted and related proce
 ### Steps
 
 1. Verify the target pipeline UUID and export any configuration or confirmed results you need to keep. Deletion cannot be undone.
-2. Send `DELETE /core/api/v1/jobs/pipelines/{pipelineId}` to the Intelligent Document Processing Agent API host with the `x-api-key` header and no request body. The key must cover this pipeline and its creator must have `pipeline.manage`.
+2. Send `DELETE /core/api/v1/jobs/pipelines/{pipelineId}` to the Akabot Vision API host with the `x-api-key` header and no request body. The key must cover this pipeline and its creator must have `pipeline.manage`.
 3. Check for HTTP 204. The pipeline and its versions are deleted; its jobs, documents, and stored files are cleaned up asynchronously.
 
 ### Troubleshooting

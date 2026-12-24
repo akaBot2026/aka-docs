@@ -13,7 +13,7 @@ API keys authenticate external systems. They are shown only once when created.
 
 **When to use:**
 
-- User needs credentials for another system to call Intelligent Document Processing Agent
+- User needs credentials for another system to call Akabot Vision
 - User lost an API key and needs a new one
 
 ## Before you start

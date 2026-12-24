@@ -13,7 +13,7 @@ Xem mục invoice sources.
 
 - [Bật/tắt nguồn nhận hóa đơn đầu vào](configure.md)
 - [Nhận hóa đơn từ Gmail/Outlook qua AkaConnect](connect-akaconnect.md)
-- [Nhận hóa đơn từ pipeline AkaPay](connect-akapay.md)
+- [Nhận hóa đơn từ pipeline Akabot Pay](connect-akapay.md)
 - [Nhận hóa đơn qua hòm thư email (IMAP)](connect-mailbox.md)
 - [Tải hóa đơn đầu vào định kỳ từ Cổng HĐĐT](connect-tax-portal.md)
 - [Tính năng](features/overview.md)

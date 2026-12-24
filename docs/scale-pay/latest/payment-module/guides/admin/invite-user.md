@@ -1,6 +1,6 @@
 ---
 title: "User access"
-description: "An administrator wants to give a colleague access to Autonomous Payment Agent - Payment module."
+description: "An administrator wants to give a colleague access to Akabot Pay."
 id: invite-user
 sidebar_label: User access
 sidebar_position: 2
@@ -9,12 +9,12 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # User access
 
-An administrator wants to give a colleague access to Autonomous Payment Agent - Payment module.
+An administrator wants to give a colleague access to Akabot Pay.
 
 **When to use:**
 
-- A new employee needs to use Autonomous Payment Agent - Payment module.
-- An administrator wants to grant a colleague access to Autonomous Payment Agent - Payment module.
+- A new employee needs to use Akabot Pay.
+- An administrator wants to grant a colleague access to Akabot Pay.
 
 Add or invite users by email, then assign their role and unit.
 
@@ -30,12 +30,12 @@ Add or invite users by email, then assign their role and unit.
 
 2. To add one user: click **Add user** (2), enter an email, then click **Next** (2). Follow the result of the check:
 
-   - Already an Autonomous Payment Agent - Payment module user: no need to add them again.
-   - Already a company member: click **Add**; they get access to Autonomous Payment Agent - Payment module immediately, and no email is sent.
+   - Already an Akabot Pay user: no need to add them again.
+   - Already a company member: click **Add**; they get access to Akabot Pay immediately, and no email is sent.
    - Has an account but isn't in the company: click **Send invitation**; they receive an email and join after accepting.
    - Doesn't have an account: enter **First name**, **Last name**, and **Temporary password** (at least 6 characters; they change the password when they first sign in), then click **Create account**; copy the password immediately because it is shown only once.
 
-   ![Add user to Autonomous Payment Agent - Payment module dialog: (2) Email field and Next button](/static/img/invite-user-dialog-payment-module.webp)
+   ![Add user to Akabot Pay dialog: (2) Email field and Next button](/static/img/invite-user-dialog-payment-module.webp)
 
 3. To invite multiple people: click **Invite** (3), enter each email (press Enter to add an email), select a **Role** (Member by default), then click **Save**; the page displays "Users invited," and they set their own password the first time they sign in. Invited users receive an email and join using Join company from the invitation (akabot-identity).
 
@@ -50,11 +50,11 @@ Add or invite users by email, then assign their role and unit.
 
 ## Roles and permissions
 
-Autonomous Payment Agent - Payment module has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do.
+Akabot Pay has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do.
 
 Each user has exactly one role, assigned by an administrator under **Administration → Users → Actions → Role** (see **Add or Invite a User**):
 
-- **Member**: create and submit requests, approve requests when assigned, and work with invoices for their department. New users in Autonomous Payment Agent - Payment module are Members (except the organization owner, who is always an Admin).
+- **Member**: create and submit requests, approve requests when assigned, and work with invoices for their department. New users in Akabot Pay are Members (except the organization owner, who is always an Admin).
 - **Operations**: all Member permissions, plus access to all requests and invoices, the ability to mark requests as paid, and the ability to manage configuration and budgets.
 - **Admin**: all Operations permissions, plus access to **Administration** (users, organization, approval groups, invoice sources, integrations, working hours, and AI settings).
 
@@ -124,5 +124,5 @@ Notes:
 
 - The organization owner is always an Admin; their role cannot be changed.
 - You cannot downgrade or deactivate the last active administrator (see [Deletion limits](overview.md#deletion-limits)).
-- Access to Autonomous Payment Agent - Payment module is determined by the ScaleX portal; roles, departments, and groups are managed in Autonomous Payment Agent - Payment module.
+- Access to Akabot Pay is determined by the ScaleX portal; roles, departments, and groups are managed in Akabot Pay.
 - Actions outside a user's permissions are denied (403 error), and the corresponding menu item is hidden.

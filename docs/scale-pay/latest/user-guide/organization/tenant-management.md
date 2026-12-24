@@ -3,13 +3,13 @@ id: tenant-management
 title: Tenant
 sidebar_label: Tenant
 sidebar_position: 5
-description: Beginner-friendly guide to understand and update your Autonomous Payment Agent workspace information.
+description: Beginner-friendly guide to understand and update your Akabot Pay workspace information.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Tenant
 
-A tenant is your company's Autonomous Payment Agent workspace. It is the shared space where your users, channels, AI setup, conversations, contacts, and tickets belong.
+A tenant is your company's Akabot Pay workspace. It is the shared space where your users, channels, AI setup, conversations, contacts, and tickets belong.
 
 Most users do not need to manage tenant settings every day. This page is mainly for workspace owners and admins.
 
@@ -23,7 +23,7 @@ In **Organization -> Tenant Management**, you can:
 - Review workspace status.
 - Copy IDs when support asks for them.
 
-An ID is a unique code Autonomous Payment Agent uses to identify your workspace. You usually only need it when contacting support.
+An ID is a unique code Akabot Pay uses to identify your workspace. You usually only need it when contacting support.
 
 If the page is read-only or blocked, ask your admin to review your organization access.
 

@@ -32,4 +32,4 @@ In Invoice Management, select a tab, search by invoice number/vendor/TIN, filter
 
 ## Used in these guides
 
-- [Find and view an incoming invoice](../find-invoice.md) — For users who want to find a received invoice (uploaded, emailed, or received through the e-invoice portal, AkaConnect, or AkaPay) and view its original file, extracted information, and source.
+- [Find and view an incoming invoice](../find-invoice.md) — For users who want to find a received invoice (uploaded, emailed, or received through the e-invoice portal, AkaConnect, or Akabot Pay) and view its original file, extracted information, and source.

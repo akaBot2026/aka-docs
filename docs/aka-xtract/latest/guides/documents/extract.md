@@ -13,7 +13,7 @@ Each uploaded document starts an extraction job on a published pipeline. Upload 
 
 **When to use:**
 
-- User wants Intelligent Document Processing Agent to read the fields of an invoice, receipt, contract or other document
+- User wants Akabot Vision to read the fields of an invoice, receipt, contract or other document
 - User wants to upload a file and get structured data back
 
 ## Before you start

@@ -13,14 +13,14 @@ Quản lý người dùng, cơ cấu tổ chức, nhóm phê duyệt, thời gia
 
 ## Các trang trong mục này
 
-- [Quyền truy cập người dùng](invite-user.md) — Quản trị viên muốn cho một đồng nghiệp truy cập Autonomous Payment Agent - Payment module.
+- [Quyền truy cập người dùng](invite-user.md) — Quản trị viên muốn cho một đồng nghiệp truy cập Akabot Pay.
 - [Cơ cấu tổ chức](manage-organization.md) — Quản trị viên muốn thêm phòng ban, chuyển người giữa các đơn vị hoặc đặt trưởng bộ phận.
 - [Nhóm phê duyệt](manage-approval-group.md) — Quản trị viên muốn đổi người duyệt ở một bước của luồng phê duyệt bằng cách sửa thành viên nhóm.
 - [Thời gian làm việc](set-working-time.md) — Quản trị viên muốn chỉnh giờ làm việc và ngày nghỉ dùng để tính hạn xử lý.
 - [Quyền dùng trợ lý AI](enable-assistant-tools.md) — Quản trị viên muốn bật trợ lý AI cho người dùng và chọn các công cụ (đọc tệp, tra cứu, tạo nháp, duyệt…) mà trợ lý được phép dùng.
 - [Quản lý skill](manage-assistant-skill.md) — Quản trị viên muốn thêm, sửa, tắt hoặc khôi phục một kỹ năng (lệnh /) để trợ lý làm theo quy trình của công ty.
 - [Chỉ dẫn cho trợ lý](set-assistant-instructions.md) — Quản trị viên muốn thêm ghi chú riêng của tổ chức để trợ lý dùng đúng tên gọi, giọng điệu và nhắc chính sách.
-- [Mô hình AI](ai-models.md) — Cài đặt AI có hai mô hình độc lập: **Mô hình xử lý chứng từ** (đọc hóa đơn, tách bộ chứng từ, kiểm tra quy tắc đối soát) và **Mô hình trợ lý** (trả lời trong khung chat trợ lý). Mỗi mô hình có thể dùng Autonomous Payment Agent - Payment module AI (khuyến nghị, không cần key) hoặc nhà cung cấp AI riêng của tổ chức, và hai mô hình có thể khác nhau.
+- [Mô hình AI](ai-models.md) — Cài đặt AI có hai mô hình độc lập: **Mô hình xử lý chứng từ** (đọc hóa đơn, tách bộ chứng từ, kiểm tra quy tắc đối soát) và **Mô hình trợ lý** (trả lời trong khung chat trợ lý). Mỗi mô hình có thể dùng Akabot Pay AI (khuyến nghị, không cần key) hoặc nhà cung cấp AI riêng của tổ chức, và hai mô hình có thể khác nhau.
 - [Mức dùng token AI](view-ai-usage.md) — Quản trị viên muốn xem số token AI đã dùng theo ngày và theo người, cho xử lý chứng từ và cho trợ lý.
 
 ## Giới hạn xóa và vô hiệu hóa

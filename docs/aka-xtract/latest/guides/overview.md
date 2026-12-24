@@ -1,6 +1,6 @@
 ---
 title: "Guides"
-description: "Intelligent Document Processing Agent reads documents such as invoices, receipts and contracts with AI and turns them into structured data. You define what to extract in a pipeline, upload documents in the web app or through the API, review uncertain results, and send confirmed data to your own systems. Notifications help you keep track of processing and workspace updates."
+description: "Akabot Vision reads documents such as invoices, receipts and contracts with AI and turns them into structured data. You define what to extract in a pipeline, upload documents in the web app or through the API, review uncertain results, and send confirmed data to your own systems. Notifications help you keep track of processing and workspace updates."
 id: overview
 sidebar_label: "Guides"
 sidebar_position: 1
@@ -9,7 +9,7 @@ displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 
 # Guides
 
-Intelligent Document Processing Agent reads documents such as invoices, receipts and contracts with AI and turns them into structured data. You define what to extract in a pipeline, upload documents in the web app or through the API, review uncertain results, and send confirmed data to your own systems. Notifications help you keep track of processing and workspace updates.
+Akabot Vision reads documents such as invoices, receipts and contracts with AI and turns them into structured data. You define what to extract in a pipeline, upload documents in the web app or through the API, review uncertain results, and send confirmed data to your own systems. Notifications help you keep track of processing and workspace updates.
 
 Task guides in 14 sections. Each page covers when to use it, what to check first, the steps, the rules that apply and how to fix common problems.
 

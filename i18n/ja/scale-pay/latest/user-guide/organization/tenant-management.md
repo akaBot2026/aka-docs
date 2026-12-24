@@ -3,13 +3,13 @@ id: tenant-management
 title: テナント
 sidebar_label: テナント
 sidebar_position: 5
-description: Autonomous Payment Agent のワークスペース情報を確認・更新する方法を説明します。
+description: Akabot Pay のワークスペース情報を確認・更新する方法を説明します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # テナント
 
-テナントとは、自社の Autonomous Payment Agent ワークスペースです。ユーザー、チャネル、AI 設定、会話、連絡先、チケットを共有・管理する場所です。
+テナントとは、自社の Akabot Pay ワークスペースです。ユーザー、チャネル、AI 設定、会話、連絡先、チケットを共有・管理する場所です。
 
 通常、テナント設定を毎日変更する必要はありません。このページは主にワークスペースのオーナーと管理者を対象としています。
 

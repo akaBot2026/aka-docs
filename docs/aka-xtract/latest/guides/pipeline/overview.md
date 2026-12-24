@@ -13,7 +13,7 @@ Create a pipeline that classifies documents and extracts their fields, test it, 
 
 ## Pages in this section
 
-- [Create a pipeline](./create.md) — A pipeline defines how Intelligent Document Processing Agent classifies a document and which fields it extracts. Create it with AI from sample documents, or configure every stage yourself, then publish it.
+- [Create a pipeline](./create.md) — A pipeline defines how Akabot Vision classifies a document and which fields it extracts. Create it with AI from sample documents, or configure every stage yourself, then publish it.
 - [Test a draft](./test.md) — Test runs process a sample document with the draft configuration and never send webhooks. They use a free test allowance (20 pages per 24 hours by default), not the extraction quota.
 - [Publish a new version](./update.md) — Published versions never change. To change a pipeline, create a draft, edit it, and publish it as a new version.
 - [Copy, import and export](./copy.md) — Clone copies the latest published version within your organization. Export and import move the configuration as a JSON file, for example between environments. Neither copies correction memory.

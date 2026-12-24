@@ -290,7 +290,7 @@ Turn on **Enable Reconciliation** (5) to have the system check documents against
 
 When reconciliation is turned off, the rules are hidden but **kept**. Turn it back on to use them again.
 
-If the company reconciles through **AkaPay**, the request type must have 2 to 6 document types, at least one required rule, and no more than 20 rules before it can be published.
+If the company reconciles through **Akabot Pay**, the request type must have 2 to 6 document types, at least one required rule, and no more than 20 rules before it can be published.
 
 ### 6.3. Write a rule
 
