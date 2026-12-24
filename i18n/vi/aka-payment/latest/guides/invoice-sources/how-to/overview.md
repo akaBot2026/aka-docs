@@ -13,7 +13,7 @@ Xem mục cách thực hiện.
 
 - [Bật/tắt nguồn hóa đơn và lưu thiết lập](configure.md)
 - [Kết nối hòm thư Gmail/Outlook qua AkaConnect](connect-akaconnect.md)
-- [Kết nối tài khoản AkaPay bằng API key](connect-akapay.md)
+- [Kết nối tài khoản Akabot Pay bằng API key](connect-akapay.md)
 - [Thêm hòm thư nhận hóa đơn qua IMAP](connect-mailbox.md)
 - [Tải hóa đơn định kỳ từ Cổng HĐĐT Tổng cục Thuế](connect-tax-portal.md)
 - [Đăng nhập hòm thư bằng OAuth (Microsoft 365, Google, máy chủ khác)](mailbox-oauth.md)

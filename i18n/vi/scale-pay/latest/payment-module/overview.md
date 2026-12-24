@@ -1,14 +1,14 @@
 ---
 id: overview
-title: Autonomous Payment Agent - Payment module
+title: Akabot Pay
 sidebar_label: Overview
 sidebar_position: 1
-description: Autonomous Payment Agent - Payment module giúp nhân viên lập đề nghị thanh toán kèm hóa đơn và chứng từ, nộp theo luồng phê duyệt của đơn vị, và giúp người duyệt và kế toán xử lý, đối soát…
+description: Akabot Pay giúp nhân viên lập đề nghị thanh toán kèm hóa đơn và chứng từ, nộp theo luồng phê duyệt của đơn vị, và giúp người duyệt và kế toán xử lý, đối soát…
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
-Autonomous Payment Agent - Payment module giúp nhân viên lập đề nghị thanh toán kèm hóa đơn và chứng từ, nộp theo luồng phê duyệt của đơn vị,
+Akabot Pay giúp nhân viên lập đề nghị thanh toán kèm hóa đơn và chứng từ, nộp theo luồng phê duyệt của đơn vị,
 và giúp người duyệt và kế toán xử lý, đối soát và ghi nhận chi tiền. Hóa đơn đầu vào được nhận từ tệp người dùng tải lên,
-email, Cổng HĐĐT, AkaConnect hoặc Autonomous Payment Agent; ngân sách được phân bổ và kiểm tra ngay khi lập đề nghị.
+email, Cổng HĐĐT, AkaConnect hoặc Akabot Pay; ngân sách được phân bổ và kiểm tra ngay khi lập đề nghị.
 
 ## Start here
 

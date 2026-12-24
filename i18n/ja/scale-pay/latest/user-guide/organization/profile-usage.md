@@ -3,7 +3,7 @@ id: profile-usage
 title: プロフィール
 sidebar_label: プロフィール
 sidebar_position: 1
-description: Autonomous Payment Agent で自分のプロフィールを確認・更新する手順を説明します。
+description: Akabot Pay で自分のプロフィールを確認・更新する手順を説明します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

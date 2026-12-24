@@ -1,6 +1,6 @@
 ---
 title: "Get more quota"
-description: "Limits, storage and expiry come from the company's Intelligent Document Processing Agent license, which is changed in the ScaleX portal."
+description: "Limits, storage and expiry come from the company's Akabot Vision license, which is changed in the ScaleX portal."
 id: extend
 sidebar_label: "Get more quota"
 sidebar_position: 3
@@ -9,7 +9,7 @@ displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 
 # Get more quota
 
-Limits, storage and expiry come from the company's Intelligent Document Processing Agent license, which is changed in the ScaleX portal.
+Limits, storage and expiry come from the company's Akabot Vision license, which is changed in the ScaleX portal.
 
 **When to use:**
 
@@ -27,7 +27,7 @@ Limits, storage and expiry come from the company's Intelligent Document Processi
 3. After the plan changes, click **Refresh** on **Plan & Usage** and check that the status is Active.
 4. Retry any jobs that failed because of the quota.
 
-Limits, storage, retention and expiry come from the plan; they cannot be edited in Intelligent Document Processing Agent. With **Storage Full**, deleting documents also frees space.
+Limits, storage, retention and expiry come from the plan; they cannot be edited in Akabot Vision. With **Storage Full**, deleting documents also frees space.
 
 ## Result
 

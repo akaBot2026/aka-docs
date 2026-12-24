@@ -3,7 +3,7 @@ id: team-management
 title: Teams
 sidebar_label: Teams
 sidebar_position: 3
-description: Beginner-friendly guide to create teams and organize staff work in Autonomous Payment Agent.
+description: Beginner-friendly guide to create teams and organize staff work in Akabot Pay.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 

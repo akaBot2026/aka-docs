@@ -1,6 +1,6 @@
 ---
 title: "APA パイプライン"
-description: "API キーを使って Autonomous Payment Agent のパイプラインから請求書を Invoice Management に取り込み、Autonomous Payment Agent のステータスで絞り込みたい。"
+description: "API キーを使って Akabot Pay のパイプラインから請求書を Invoice Management に取り込み、Akabot Pay のステータスで絞り込みたい。"
 id: connect-apa
 sidebar_label: APA パイプライン
 sidebar_position: 6
@@ -9,23 +9,23 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # APA パイプライン
 
-API キーを使って Autonomous Payment Agent のパイプラインから請求書を Invoice Management に取り込み、Autonomous Payment Agent のステータスで絞り込みたい。
+API キーを使って Akabot Pay のパイプラインから請求書を Invoice Management に取り込み、Akabot Pay のステータスで絞り込みたい。
 
 **利用する場面:**
 
-- Autonomous Payment Agent で処理済みの請求書を使って、支払申請を作成したい。
-- Autonomous Payment Agent のパイプラインから請求書を Invoice Management に取り込みたい。
+- Akabot Pay で処理済みの請求書を使って、支払申請を作成したい。
+- Akabot Pay のパイプラインから請求書を Invoice Management に取り込みたい。
 
 **必要な権限:** 管理者
 
-Autonomous Payment Agent のアカウントは、それぞれ 1 つのパイプラインを読み取る API キーです。システムは定期的に確認し、選択したステータスに一致する請求書を受領します。
+Akabot Pay のアカウントは、それぞれ 1 つのパイプラインを読み取る API キーです。システムは定期的に確認し、選択したステータスに一致する請求書を受領します。
 
 ## 手順
 
-1. Autonomous Payment Agent の **Organization** → **Integration Access** で API キーを作成します。
+1. Akabot Pay の **Organization** → **Integration Access** で API キーを作成します。
 2. **Administration** → **Invoice configuration** → **Incoming invoices** を開きます。
-3. **AkaPay account** カードで、切り替えが **Disabled** の場合はオンにします。**Sync frequency** (5/15/30 分ごと、または 1 時間ごと。リアルタイムは選択できません) と **Check on e-Invoice Portal** (すべての Autonomous Payment Agent の請求書を電子インボイスポータルで確認するかどうかを決める切り替え) を設定し、ページ上部の **Save changes** をクリックします。
-4. **AkaPay account** で **Add account** をクリックします。**Connect AkaPay** ダイアログが開きます。**Receiving unit** で、このパイプラインからの請求書の受領先を選択します。
+3. **Akabot Pay account** カードで、切り替えが **Disabled** の場合はオンにします。**Sync frequency** (5/15/30 分ごと、または 1 時間ごと。リアルタイムは選択できません) と **Check on e-Invoice Portal** (すべての Akabot Pay の請求書を電子インボイスポータルで確認するかどうかを決める切り替え) を設定し、ページ上部の **Save changes** をクリックします。
+4. **Akabot Pay account** で **Add account** をクリックします。**Connect Akabot Pay** ダイアログが開きます。**Receiving unit** で、このパイプラインからの請求書の受領先を選択します。
    - 空のまま (**All units**) にする: 請求書は **Unallocated** に入り、手動で部門に割り当てます。[請求書の割り当て](../invoices/allocate-unit.md) を参照してください。
    - 1 つの部門を選択する: この接続で受領した請求書は、自動的にその部門に入ります。
 5. **Connect using API key** ステップで **API key** を貼り付けて **Load pipelines** をクリックし、「This key can read N pipelines.」と表示されるまで待ちます。
@@ -35,10 +35,10 @@ Autonomous Payment Agent のアカウントは、それぞれ 1 つのパイプ�
 
 ## トラブルシューティング
 
-- 「Autonomous Payment Agent rejected this API key.」: Autonomous Payment Agent で新しいキーを作成してください。「This API key can't read any pipelines.」: キーに、パイプラインを読み取る権限がありません。
+- 「Akabot Pay rejected this API key.」: Akabot Pay で新しいキーを作成してください。「This API key can't read any pipelines.」: キーに、パイプラインを読み取る権限がありません。
 - 「Could not load pipelines」/「Could not add account」: 後でもう一度お試しください。
-- Autonomous Payment Agent で抽出に成功している請求書は、その抽出結果が使用され、再度読み取られることはありません。Autonomous Payment Agent の Validation ステータスは、電子インボイスポータルでの確認の代わりにはなりません。
-- Autonomous Payment Agent のアカウントは追加後に編集できません (行には **Remove** ボタンだけがあります)。キー、パイプライン、ステータスを変更するには、アカウントを削除してから追加し直します。アカウントを削除すると、そのアカウントからの請求書の受領は停止しますが、受領済みの請求書は残ります。
+- Akabot Pay で抽出に成功している請求書は、その抽出結果が使用され、再度読み取られることはありません。Akabot Pay の Validation ステータスは、電子インボイスポータルでの確認の代わりにはなりません。
+- Akabot Pay のアカウントは追加後に編集できません (行には **Remove** ボタンだけがあります)。キー、パイプライン、ステータスを変更するには、アカウントを削除してから追加し直します。アカウントを削除すると、そのアカウントからの請求書の受領は停止しますが、受領済みの請求書は残ります。
 
 ## 注意事項
 

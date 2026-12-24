@@ -1,6 +1,6 @@
 ---
 title: "請求書の検索"
-description: "受領済みの請求書 (アップロード、メール、電子インボイスポータル、AkaConnect、Autonomous Payment Agent) を探し、元のファイル、抽出された情報、受領元を確認したい。"
+description: "受領済みの請求書 (アップロード、メール、電子インボイスポータル、AkaConnect、Akabot Pay) を探し、元のファイル、抽出された情報、受領元を確認したい。"
 id: find-invoice
 sidebar_label: 請求書の検索
 sidebar_position: 3
@@ -9,14 +9,14 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # 請求書の検索
 
-受領済みの請求書 (アップロード、メール、電子インボイスポータル、AkaConnect、Autonomous Payment Agent) を探し、元のファイル、抽出された情報、受領元を確認したい。
+受領済みの請求書 (アップロード、メール、電子インボイスポータル、AkaConnect、Akabot Pay) を探し、元のファイル、抽出された情報、受領元を確認したい。
 
 **利用する場面:**
 
 - 仕入先の請求書がシステムに届いているか確認したい。
 - まだ支払申請の作成に使われていない請求書を確認したい。
 - 請求書番号、仕入先、税番号で受領した請求書を検索したい。
-- アップロード、メール、電子インボイスポータル、AkaConnect、Autonomous Payment Agent で受領した請求書を確認したい。
+- アップロード、メール、電子インボイスポータル、AkaConnect、Akabot Pay で受領した請求書を確認したい。
 
 Invoice Management ページには、閲覧権限のあるすべての受領請求書が、受領元、ステータス、使用された支払申請とともに一覧表示されます。
 

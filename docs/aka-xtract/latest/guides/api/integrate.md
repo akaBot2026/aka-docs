@@ -13,8 +13,8 @@ Integrate by calling the public REST API yourself, or let an AI coding assistant
 
 **When to use:**
 
-- User wants their ERP or app to send documents to Intelligent Document Processing Agent automatically
-- Developer needs the steps and endpoints to call the Intelligent Document Processing Agent API
+- User wants their ERP or app to send documents to Akabot Vision automatically
+- Developer needs the steps and endpoints to call the Akabot Vision API
 
 **On this page:**
 
@@ -34,7 +34,7 @@ Integrate by calling the public REST API yourself, or let an AI coding assistant
 
 ### Steps
 
-1. Send the header x-api-key with every call to the Intelligent Document Processing Agent API (base URL on **Integration → Documentation**).
+1. Send the header x-api-key with every call to the Akabot Vision API (base URL on **Integration → Documentation**).
 2. Optionally call GET jobs/pipelines to find the pipelineId.
 3. Call POST jobs/presigned-url with originalName, mimeType and sizeBytes, and pageCount when you know it (GET jobs/upload-limits gives the page limit). Keep reference.fileId, policy.url and policy.fields from the answer.
 4. Upload the file with a multipart POST to policy.url: send every field from policy.fields exactly as returned and put the file field last. Do not send x-api-key to this storage URL. Success is HTTP 204.
@@ -77,7 +77,7 @@ The live status stream (`jobs/{jobId}/events`) is for the app only and does not 
 2. In **AI Integration Skill**, click **Download SKILL.md** (or **Copy Skill**).
 3. Add the skill to your AI tool as shown under **How to Use** (for example Claude Code, Cursor or Copilot).
 4. Configure the base URL and your API key as environment variables in your project.
-5. Ask your AI assistant to integrate Intelligent Document Processing Agent, for example to upload documents, start a job on your pipeline and receive results by webhook.
+5. Ask your AI assistant to integrate Akabot Vision, for example to upload documents, start a job on your pipeline and receive results by webhook.
 
 Download the skill from the same environment (dev, staging or production) you integrate with, and download it again when the API changes.
 
@@ -93,7 +93,7 @@ Main endpoints (each path follows `/api/v1/` on the base URL):
 
 The Documentation page's **Manual** tab is an interactive API reference: the endpoint list by group (Introduction, Ingestion, Jobs, Pipelines, Models), request and response schemas, code samples in several languages, the server URL, and **Download OpenAPI Document**.
 
-![Documentation page, Manual tab: API reference with the endpoint sidebar (Introduction, Ingestion, Jobs, Pipelines, Models) and search on the left, and the Intelligent Document Processing Agent API overview with Download OpenAPI Document, Authentication, Submit a document and Errors on the right](/static/img/scale-xtract/api/manual-tab.webp)
+![Documentation page, Manual tab: API reference with the endpoint sidebar (Introduction, Ingestion, Jobs, Pipelines, Models) and search on the left, and the Akabot Vision API overview with Download OpenAPI Document, Authentication, Submit a document and Errors on the right](/static/img/scale-xtract/api/manual-tab.webp)
 
 ## Public API limits
 

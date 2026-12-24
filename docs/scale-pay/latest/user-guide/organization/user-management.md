@@ -3,13 +3,13 @@ id: user-management
 title: Users
 sidebar_label: Users
 sidebar_position: 2
-description: Beginner-friendly guide to invite users, manage accounts, and assign roles in Autonomous Payment Agent.
+description: Beginner-friendly guide to invite users, manage accounts, and assign roles in Akabot Pay.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Users
 
-User Management is where admins add people to Autonomous Payment Agent and manage their access.
+User Management is where admins add people to Akabot Pay and manage their access.
 
 Use it when a new teammate joins, someone changes teams, or a user should no longer access the workspace.
 

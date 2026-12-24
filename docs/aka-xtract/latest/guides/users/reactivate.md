@@ -17,7 +17,7 @@ Reactivated users get only the roles you pick again.
 
 ## Before you start
 
-- **[User and role assignment rules](./overview.md#membership-rules)** — Active users need a product role. Only an Intelligent Document Processing Agent administrator can manage another administrator or delete a deactivated user.
+- **[User and role assignment rules](./overview.md#membership-rules)** — Active users need a product role. Only an Akabot Vision administrator can manage another administrator or delete a deactivated user.
 
 ## Steps
 
@@ -25,4 +25,4 @@ Reactivated users get only the roles you pick again.
 2. Open the row's **Actions** menu and choose **Reactivate**.
 3. In **Reactivate user**, pick the roles the user gets back under **Assign Role**, then click **Reactivate**. The toast "User reactivated" appears.  ![Reactivate user dialog with the Assign Role picker and Reactivate highlighted (3)](/static/img/scale-xtract/users/reactivate-dialog.webp)
 
-If the ScaleX App Catalog controls Intelligent Document Processing Agent access for this company, the user must also have access there.
+If the ScaleX App Catalog controls Akabot Vision access for this company, the user must also have access there.

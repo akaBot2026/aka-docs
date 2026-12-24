@@ -23,5 +23,5 @@ Switching company signs you out. You pick the company when you sign in again.
 
 ## Troubleshooting
 
-- If Intelligent Document Processing Agent reports that you do not have access in the selected company, request Intelligent Document Processing Agent access in the **ScaleX App Catalog** or ask a company administrator to grant it. Then try signing in again.
-- If the selected company has no usable Intelligent Document Processing Agent license, follow **Open the ScaleX portal** when offered to start a trial or renew the license.
+- If Akabot Vision reports that you do not have access in the selected company, request Akabot Vision access in the **ScaleX App Catalog** or ask a company administrator to grant it. Then try signing in again.
+- If the selected company has no usable Akabot Vision license, follow **Open the ScaleX portal** when offered to start a trial or renew the license.

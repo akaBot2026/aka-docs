@@ -21,4 +21,4 @@ Passwords are managed in the ScaleX account portal.
 2. Click **Change Password**. The ScaleX account portal opens in a new tab.
 3. Change the password there and sign in again with the new password.
 
-Profile details in Intelligent Document Processing Agent are read-only.
+Profile details in Akabot Vision are read-only.

@@ -13,14 +13,14 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 ## このセクションのページ
 
-- [ユーザーのアクセス権](invite-user.md) — 同僚に Autonomous Payment Agent - Payment module へのアクセス権を付与したい。
+- [ユーザーのアクセス権](invite-user.md) — 同僚に Akabot Pay へのアクセス権を付与したい。
 - [組織構造](manage-organization.md) — 部門の追加、部門間の人の異動、部門長の設定を行いたい。
 - [承認グループ](manage-approval-group.md) — グループのメンバーを編集して、承認フローのステップの承認者を変更したい。
 - [勤務時間](set-working-time.md) — 処理期限の計算に使う勤務時間と休日を調整したい。
 - [AI アシスタントの利用権限](enable-assistant-tools.md) — 管理者は、ユーザーが AI アシスタントを使えるようにし、使用できるツール (ファイルの読み取り、情報の照会、下書きの作成、承認など) を選択できます。
 - [スキルの管理](manage-assistant-skill.md) — 管理者は、アシスタントが会社の手順に従うように、スキル (/コマンド) を追加、編集、無効化、復元できます。
 - [アシスタントへの指示](set-assistant-instructions.md) — アシスタントが正しい名称と口調を使い、ユーザーに規定を案内するように、組織固有のメモを追加したい。
-- [AI モデル](ai-models.md) — AI Settings には、独立した 2 つのモデルがあります。 **Document processing model** (請求書の読み取り、証憑一式の分割、照合ルールの確認) と **Assistant model** (アシスタントのチャットでの回答) です。それぞれ、Autonomous Payment Agent - Payment module AI (推奨、キー不要) または組織独自の AI プロバイダーを使用でき、2 つを別々に設定できます。
+- [AI モデル](ai-models.md) — AI Settings には、独立した 2 つのモデルがあります。 **Document processing model** (請求書の読み取り、証憑一式の分割、照合ルールの確認) と **Assistant model** (アシスタントのチャットでの回答) です。それぞれ、Akabot Pay AI (推奨、キー不要) または組織独自の AI プロバイダーを使用でき、2 つを別々に設定できます。
 - [AI トークン使用量](view-ai-usage.md) — 管理者は、書類処理とアシスタントについて、AI のトークン使用量を日別、ユーザー別に確認できます。
 
 ## 削除の制限

@@ -102,7 +102,7 @@ Find the message you see, then open the linked guide. The fix is explained on th
 | Authentication error / Account locked / Unable to connect | [E-invoice portal](../guides/invoice-sources/connect-tax-portal.md#troubleshooting) |
 | This portal username has already been added. | [E-invoice portal](../guides/invoice-sources/connect-tax-portal.md#troubleshooting) |
 | Unable to start sync | [E-invoice portal](../guides/invoice-sources/connect-tax-portal.md#troubleshooting) |
-| Autonomous Payment Agent rejected this API key. / This API key can't read any pipelines. | [APA pipeline](../guides/invoice-sources/connect-apa.md#troubleshooting) |
+| Akabot Pay rejected this API key. / This API key can't read any pipelines. | [APA pipeline](../guides/invoice-sources/connect-apa.md#troubleshooting) |
 | Could not load pipelines / Could not add account | [APA pipeline](../guides/invoice-sources/connect-apa.md#troubleshooting) |
 
 ## Admin

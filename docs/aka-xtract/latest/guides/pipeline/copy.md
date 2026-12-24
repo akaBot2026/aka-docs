@@ -55,7 +55,7 @@ Correction memory entries are not copied.
 
 ### Troubleshooting
 
-- "Choose a valid Pipeline JSON export with formatVersion 1.": use a file exported from Intelligent Document Processing Agent.
+- "Choose a valid Pipeline JSON export with formatVersion 1.": use a file exported from Akabot Vision.
 - "Pipeline JSON files must not exceed 5 MB.": the file is too large.
 
 ## Export a pipeline

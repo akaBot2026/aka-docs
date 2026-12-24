@@ -3,13 +3,13 @@ id: pipeline-setting
 title: パイプライン
 sidebar_label: パイプライン
 sidebar_position: 1
-description: ワークフローの作成から結果の送信まで、Autonomous Payment Agent のパイプラインで買掛金関連書類の照合ルールを業務に合わせて設定します。
+description: ワークフローの作成から結果の送信まで、Akabot Pay のパイプラインで買掛金関連書類の照合ルールを業務に合わせて設定します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # パイプライン
 
-パイプラインでは、マッピングと照合のルールを柔軟に設定できます。Autonomous Payment Agent には一般的な用途向けに基本設定済みのパイプラインがいくつか用意されています。そのまま使い始めることも、自社の業務に合わせて変更することもできます。
+パイプラインでは、マッピングと照合のルールを柔軟に設定できます。Akabot Pay には一般的な用途向けに基本設定済みのパイプラインがいくつか用意されています。そのまま使い始めることも、自社の業務に合わせて変更することもできます。
 
 ## Pipeline タブを開く
 

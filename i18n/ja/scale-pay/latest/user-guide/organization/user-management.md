@@ -3,13 +3,13 @@ id: user-management
 title: ユーザー
 sidebar_label: ユーザー
 sidebar_position: 2
-description: Autonomous Payment Agent でユーザーを招待し、アカウントを管理してロールを割り当てる方法を説明します。
+description: Akabot Pay でユーザーを招待し、アカウントを管理してロールを割り当てる方法を説明します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # ユーザー
 
-管理者はユーザー管理画面で Autonomous Payment Agent にユーザーを追加し、アクセス権を管理します。
+管理者はユーザー管理画面で Akabot Pay にユーザーを追加し、アクセス権を管理します。
 
 新しいメンバーの参加時やチーム間の異動時、ワークスペースへのアクセスを停止するときに使用します。
 

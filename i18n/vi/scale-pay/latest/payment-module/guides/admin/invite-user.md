@@ -1,6 +1,6 @@
 ---
 title: "Quyền truy cập người dùng"
-description: "Quản trị viên muốn cho một đồng nghiệp truy cập Autonomous Payment Agent - Payment module."
+description: "Quản trị viên muốn cho một đồng nghiệp truy cập Akabot Pay."
 id: invite-user
 sidebar_label: Quyền truy cập người dùng
 sidebar_position: 2
@@ -9,12 +9,12 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Quyền truy cập người dùng
 
-Quản trị viên muốn cho một đồng nghiệp truy cập Autonomous Payment Agent - Payment module.
+Quản trị viên muốn cho một đồng nghiệp truy cập Akabot Pay.
 
 **Khi nào sử dụng:**
 
-- Nhân viên mới cần dùng Autonomous Payment Agent - Payment module.
-- Quản trị viên muốn cấp quyền dùng Autonomous Payment Agent - Payment module cho một đồng nghiệp.
+- Nhân viên mới cần dùng Akabot Pay.
+- Quản trị viên muốn cấp quyền dùng Akabot Pay cho một đồng nghiệp.
 
 Thêm hoặc mời qua email, rồi đặt vai trò và đơn vị.
 
@@ -30,12 +30,12 @@ Thêm hoặc mời qua email, rồi đặt vai trò và đơn vị.
 
 2. Để thêm một người: bấm **Thêm người dùng** (2), nhập email rồi **Tiếp** (2). Làm theo kết quả kiểm tra:
 
-   - Đã là người dùng Autonomous Payment Agent - Payment module: không cần thêm lại.
-   - Đã là thành viên công ty: bấm **Thêm**; họ vào Autonomous Payment Agent - Payment module ngay, không có email gửi đi.
+   - Đã là người dùng Akabot Pay: không cần thêm lại.
+   - Đã là thành viên công ty: bấm **Thêm**; họ vào Akabot Pay ngay, không có email gửi đi.
    - Đã có tài khoản nhưng chưa thuộc công ty: bấm **Gửi lời mời**; họ nhận email và tham gia khi chấp nhận.
    - Chưa có tài khoản: nhập **Tên**, **Họ**, **Mật khẩu tạm** (tối thiểu 6 ký tự; họ đổi mật khẩu khi đăng nhập lần đầu) rồi bấm **Tạo tài khoản**; sao chép mật khẩu ngay vì nó chỉ hiển thị một lần.
 
-   ![Hộp thoại Thêm người dùng vào Autonomous Payment Agent - Payment module: (2) ô Email và nút Tiếp](/static/img/invite-user-dialog-payment-module.webp)
+   ![Hộp thoại Thêm người dùng vào Akabot Pay: (2) ô Email và nút Tiếp](/static/img/invite-user-dialog-payment-module.webp)
 
 3. Để mời nhiều người: bấm **Mời** (3), nhập từng email (nhấn Enter để thêm email), chọn **Vai trò** (mặc định Thành viên) rồi **Lưu**; trang báo "Đã mời người dùng", họ tự đặt mật khẩu ở lần đăng nhập đầu tiên. Người được mời nhận email và tham gia theo Tham gia công ty từ lời mời (akabot-identity).
 
@@ -50,11 +50,11 @@ Thêm hoặc mời qua email, rồi đặt vai trò và đơn vị.
 
 ## Vai trò và quyền
 
-Autonomous Payment Agent - Payment module có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
+Akabot Pay có ba vai trò: Thành viên, Vận hành, Quản trị. Trưởng đơn vị có thêm quyền trên đơn vị mình. Bảng dưới liệt kê việc mỗi vai trò làm được.
 
 Mỗi người dùng có đúng một vai trò, do quản trị viên đặt ở **Quản trị → Người dùng → Thao tác → Vai trò** (xem phần **Các bước** ở trên):
 
-- **Thành viên**: tạo và nộp đề nghị, duyệt khi được giao, làm việc với hóa đơn của đơn vị mình. Người mới vào Autonomous Payment Agent - Payment module là Thành viên (trừ chủ sở hữu tổ chức, luôn là Quản trị).
+- **Thành viên**: tạo và nộp đề nghị, duyệt khi được giao, làm việc với hóa đơn của đơn vị mình. Người mới vào Akabot Pay là Thành viên (trừ chủ sở hữu tổ chức, luôn là Quản trị).
 - **Vận hành**: mọi quyền của Thành viên, cộng thêm thấy mọi đề nghị và hóa đơn, đánh dấu đã thanh toán, quản lý cấu hình và ngân sách.
 - **Quản trị**: mọi quyền của Vận hành, cộng thêm mục **Quản trị** (người dùng, tổ chức, nhóm phê duyệt, nguồn hóa đơn, tích hợp, thời gian làm việc, cài đặt AI).
 
@@ -124,5 +124,5 @@ Ghi chú:
 
 - Chủ sở hữu tổ chức luôn là Quản trị; không đổi được vai trò của họ.
 - Không hạ vai trò hoặc vô hiệu hóa quản trị viên đang hoạt động cuối cùng (xem [quy tắc xóa và vô hiệu hóa](overview.md#giới-hạn-xóa-và-vô-hiệu-hóa)).
-- Ai được vào Autonomous Payment Agent - Payment module do cổng ScaleX quyết định; vai trò, đơn vị và nhóm do Autonomous Payment Agent - Payment module quản lý.
+- Ai được vào Akabot Pay do cổng ScaleX quyết định; vai trò, đơn vị và nhóm do Akabot Pay quản lý.
 - Thao tác ngoài quyền bị từ chối (lỗi 403), và mục menu tương ứng không hiện.

@@ -37,4 +37,4 @@ Deliveries cannot be resent from the log. After fixing the cause, new results ar
 
 ## Related
 
-- [Configure the pipeline webhook](./receive-results.md) — Set the callback URL, method, headers and body that Intelligent Document Processing Agent uses to send a pipeline's results to your system.
+- [Configure the pipeline webhook](./receive-results.md) — Set the callback URL, method, headers and body that Akabot Vision uses to send a pipeline's results to your system.

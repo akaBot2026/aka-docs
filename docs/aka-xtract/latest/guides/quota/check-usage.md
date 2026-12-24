@@ -28,10 +28,10 @@ Statuses: Active, High Usage (80% or more used), Expiring Soon (7 days or fewer 
 ## Extraction quota
 
 - Quota is counted in pages: every extracted page uses 1 unit. With Extract Signatures and Stamps on, each page with a signature or stamp uses 1 extra unit.
-- New jobs are rejected (HTTP 403) unless the quota is active: QUOTA_NOT_CONFIGURED, QUOTA_EXCEEDED ("Extraction quota exceeded"), QUOTA_EXPIRED, QUOTA_LICENSE_INACTIVE ("The company has no Intelligent Document Processing Agent license in force: renew it in the ScaleX portal").
+- New jobs are rejected (HTTP 403) unless the quota is active: QUOTA_NOT_CONFIGURED, QUOTA_EXCEEDED ("Extraction quota exceeded"), QUOTA_EXPIRED, QUOTA_LICENSE_INACTIVE ("The company has no Akabot Vision license in force: renew it in the ScaleX portal").
 - Uploads are rejected with QUOTA_STORAGE_EXCEEDED when the plan's data storage is full or the file does not fit: "Data storage is full (…): delete documents or upgrade the plan".
 - If the quota runs out while a job is processing, the job fails with "Extraction quota exceeded" or "Extraction quota expired".
-- Pages, storage, retention and expiry come from the company's Intelligent Document Processing Agent license in ScaleX, not from Intelligent Document Processing Agent settings.
+- Pages, storage, retention and expiry come from the company's Akabot Vision license in ScaleX, not from Akabot Vision settings.
 
 ## Data retention
 
@@ -39,7 +39,7 @@ The company's plan sets one data retention period for every pipeline. After it, 
 
 ## Data retention policy
 
-- Data retention is set by the company's plan (the Intelligent Document Processing Agent license in ScaleX), not per pipeline. Every pipeline uses the same number of days.
+- Data retention is set by the company's plan (the Akabot Vision license in ScaleX), not per pipeline. Every pipeline uses the same number of days.
 - See the current value under **Data retention** on **Settings → Plan & Usage**. Pipelines no longer have a Data Retention setting.
 - The countdown starts when a job finishes (Completed, Failed, Cancelled, Timed Out or Upload Failed). After that, the job's documents, extracted fields, signature and seal images and execution data are permanently deleted and cannot be recovered.
 - To keep data longer, ask the company's ScaleX administrator to change the plan (**Change plan** on Plan & Usage, when shown).

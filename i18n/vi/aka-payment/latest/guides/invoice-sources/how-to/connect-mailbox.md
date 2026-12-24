@@ -49,7 +49,7 @@ Unverified: bước 7–8 mô tả tính năng chưa phát hành (tính đến n
 
 ## Tính năng sử dụng
 
-- [Quản trị nguồn hóa đơn đầu vào](../features/settings.md) — Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo hòm thư, tài khoản Cổng HĐĐT, kết nối AkaConnect và AkaPay. Chỉ quản trị viên.
+- [Quản trị nguồn hóa đơn đầu vào](../features/settings.md) — Trang Quản trị → Hóa đơn đầu vào: bật/tắt nguồn, khai báo hòm thư, tài khoản Cổng HĐĐT, kết nối AkaConnect và Akabot Pay. Chỉ quản trị viên.
 
 ## Các phương thức khả dụng
 

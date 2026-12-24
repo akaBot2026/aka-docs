@@ -17,7 +17,7 @@ Mẫu báo cáo giúp bạn ánh xạ mỗi cột trong file Excel với một t
 2. Xem các mẫu hiện có, gồm phạm vi (**Mặc định** — dùng chung cho mọi người, hoặc **Của tôi** — riêng của bạn), khách hàng mà mẫu thuộc về (nếu mẫu gắn với một khách hàng cụ thể), và số cột.
 3. Dùng ô tìm kiếm hoặc bộ lọc khách hàng để tìm mẫu.
 
-![report-template-list-Intelligent Invoice Processing Agent](/static/img/report-template-list-scalecheck.png)
+![report-template-list-Akabot Check](/static/img/report-template-list-scalecheck.png)
 
 ## Tạo mẫu báo cáo
 1. Bấm **Tạo template**.
@@ -26,14 +26,14 @@ Mẫu báo cáo giúp bạn ánh xạ mỗi cột trong file Excel với một t
 4. Với mỗi cột, nhập tiêu đề cột vào **Cột trên tệp**, chọn trường dữ liệu hóa đơn để ánh xạ tới ở **Dữ liệu xuất ra**, chọn **Kiểu dữ liệu** (ví dụ TEXT), và có thể thêm **Ghi chú** riêng cho cột đó nếu cần.
 5. Bấm **Lưu**.
 
-![report-template-create-Intelligent Invoice Processing Agent](/static/img/report-template-create-scalecheck.png)
+![report-template-create-Akabot Check](/static/img/report-template-create-scalecheck.png)
 
 Bạn cũng có thể bấm **Tạo từ mẫu/file** để dựng template nhanh hơn, thay vì cấu hình từng cột thủ công:
 1. Chọn một template có sẵn ở mục **Từ mẫu mặc định** để sao chép lại cấu hình cột, **hoặc** bấm **Chọn file .xlsx** ở mục **Từ file Excel** để tải lên một file mẫu.
 2. Hệ thống tự điền sẵn các cột vào bảng cấu hình dựa trên lựa chọn của bạn.
 3. Sửa hoặc xóa cột nếu cần, rồi bấm **Lưu** để lưu thành template riêng.
 
-![report-template-from-sample-dropdown-Intelligent Invoice Processing Agent](/static/img/report-template-from-sample-dropdown-scalecheck.png)
+![report-template-from-sample-dropdown-Akabot Check](/static/img/report-template-from-sample-dropdown-scalecheck.png)
 
 ## Sử dụng mẫu báo cáo
 - Bấm biểu tượng xem trước trên một mẫu để xem bố cục.

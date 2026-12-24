@@ -26,7 +26,7 @@ You have an approval step assigned to you and want to approve the request.
 
 ## Used in guides
 
-- [AkaPayment](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
+- [Akabot Pay](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
 
 ## Before you begin
 

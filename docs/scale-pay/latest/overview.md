@@ -3,15 +3,15 @@ id: overview
 title: Overview
 sidebar_label: Overview
 sidebar_position: 1
-description: Learn how Automation Payment Agent matches accounts payable documents and manages payment requests from creation to confirmation.
+description: Learn how Akabot Pay matches accounts payable documents and manages payment requests from creation to confirmation.
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # **Overview**
 
-Automation Payment Agent helps your business automate accounts payable from start to finish. It matches invoices with purchase orders and payment records. It also manages every payment request, from the moment it is created until the payment is confirmed.
+Akabot Pay helps your business automate accounts payable from start to finish. It matches invoices with purchase orders and payment records. It also manages every payment request, from the moment it is created until the payment is confirmed.
 
-You do not need technical knowledge to use Automation Payment Agent. Start with the basic setup, then use the module that fits your work: **AP Matching** to match your documents automatically, and **Payment** to create, approve, and record payments.
+You do not need technical knowledge to use Akabot Pay. Start with the basic setup, then use the module that fits your work: **AP Matching** to match your documents automatically, and **Payment** to create, approve, and record payments.
 
 ## Modules
 
@@ -20,14 +20,14 @@ You do not need technical knowledge to use Automation Payment Agent. Start with 
 | **AP Matching** | Automatically mapping and matching invoices, purchase orders, and payment documents.    | AP team                           |
 | **Payment**     | Managing the full lifecycle of a payment request, from creation to payment confirmation. | Employees, approvers, accountants |
 
-## How Automation Payment Agent works
+## How Akabot Pay works
 
 ### AP Matching
 
 1. You register your account and sign in.
 2. You set up a pipeline with matching rules and document processing workflows.
 3. You bring in your invoices, purchase orders, and payment documents. You can upload files or import them from other sources.
-4. Automation Payment Agent automatically maps and matches your documents.
+4. Akabot Pay automatically maps and matches your documents.
 5. The team reviews matches, resolves exceptions, and exports results.
 
 ### Payment

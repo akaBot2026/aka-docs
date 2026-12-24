@@ -3,19 +3,19 @@ id: account-registration
 title: アカウント登録
 sidebar_label: アカウント登録
 sidebar_position: 1
-description: Autonomous Payment Agent のアカウントを作成し、自分に合ったサインイン方法を選ぶ手順を説明します。
+description: Akabot Pay のアカウントを作成し、自分に合ったサインイン方法を選ぶ手順を説明します。
 displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # アカウント登録
 
-初めて Autonomous Payment Agent を利用する方には、手早く簡単に利用を開始できる **SSO でのサインイン**をおすすめします。
+初めて Akabot Pay を利用する方には、手早く簡単に利用を開始できる **SSO でのサインイン**をおすすめします。
 
-SSO（シングルサインオン）では、会社で使用している Google や Microsoft などのアカウントでサインインできます。Autonomous Payment Agent 専用のパスワードを作成して覚えておく必要はありません。
+SSO（シングルサインオン）では、会社で使用している Google や Microsoft などのアカウントでサインインできます。Akabot Pay 専用のパスワードを作成して覚えておく必要はありません。
 
 ## ステップ 1：ログインページを開く
 
-1. ブラウザーで [Autonomous Payment Agent](https://pay.akanext.com/) を開きます。
+1. ブラウザーで [Akabot Pay](https://pay.akanext.com/) を開きます。
 2. サインインしていない場合は、自動的にログインページが開きます。
 3. 組織で使用しているサインイン方法を選択します。
 
@@ -41,7 +41,7 @@ SSO（シングルサインオン）では、会社で使用している Google 
 - すぐに利用を開始したい。
 - 管理するパスワードを増やしたくない。
 
-たとえば、月曜の朝に経理部に配属された社員を上司が会社のワークスペースに追加します。社員は Autonomous Payment Agent を開いて **Continue with Google** をクリックするだけで、約 1 分でダッシュボードにアクセスできます。
+たとえば、月曜の朝に経理部に配属された社員を上司が会社のワークスペースに追加します。社員は Akabot Pay を開いて **Continue with Google** をクリックするだけで、約 1 分でダッシュボードにアクセスできます。
 
 ### 方法 2：フォームから登録する
 

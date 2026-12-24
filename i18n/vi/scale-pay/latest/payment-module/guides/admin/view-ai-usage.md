@@ -32,5 +32,5 @@ Mỗi tab của Cài đặt AI có mục Mức sử dụng riêng, số liệu c
 
 ## Khắc phục sự cố
 
-- Chưa thấy lượt dùng vừa xong: mức sử dụng mới hiển thị sau khoảng năm phút. Dòng **Khác** gom lượt dùng không gắn được với một người dùng Autonomous Payment Agent - Payment module.
+- Chưa thấy lượt dùng vừa xong: mức sử dụng mới hiển thị sau khoảng năm phút. Dòng **Khác** gom lượt dùng không gắn được với một người dùng Akabot Pay.
 - Khoảng ngày dài hơn 366 ngày bị từ chối: chọn khoảng ngắn hơn.

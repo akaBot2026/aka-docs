@@ -290,7 +290,7 @@ Bật **Bật đối soát** (5) để hệ thống kiểm tra chứng từ theo
 
 Tắt đi thì các quy tắc ẩn nhưng **vẫn được giữ**, bật lại là dùng tiếp.
 
-Nếu công ty đối soát qua **AkaPay**, loại đề nghị phải có 2 đến 6 loại chứng từ, ít nhất một quy tắc bắt buộc và tối đa 20 quy tắc thì mới phát hành được.
+Nếu công ty đối soát qua **Akabot Pay**, loại đề nghị phải có 2 đến 6 loại chứng từ, ít nhất một quy tắc bắt buộc và tối đa 20 quy tắc thì mới phát hành được.
 
 ### 6.3. Viết một quy tắc
 

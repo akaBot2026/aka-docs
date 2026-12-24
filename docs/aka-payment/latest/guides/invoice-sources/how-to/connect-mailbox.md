@@ -49,7 +49,7 @@ Unverified: steps 7–8 describe a feature that has not yet been released (as of
 
 ## Feature used
 
-- [Manage input invoice sources](../features/settings.md) — Administration → Input Invoices page: enable/disable sources, add mailboxes, configure e-Invoice Portal accounts, and connect AkaConnect and AkaPay. Administrators only.
+- [Manage input invoice sources](../features/settings.md) — Administration → Input Invoices page: enable/disable sources, add mailboxes, configure e-Invoice Portal accounts, and connect AkaConnect and Akabot Pay. Administrators only.
 
 ## Available methods
 

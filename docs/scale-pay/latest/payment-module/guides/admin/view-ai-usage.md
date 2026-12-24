@@ -32,5 +32,5 @@ Each tab in AI Settings has its own Usage section. The data may take about 5 min
 
 ## Troubleshooting
 
-- Recent usage is not shown yet: new usage appears after about five minutes. The **Other** row groups usage that could not be associated with an Autonomous Payment Agent - Payment module user.
+- Recent usage is not shown yet: new usage appears after about five minutes. The **Other** row groups usage that could not be associated with an Akabot Pay user.
 - Date ranges longer than 366 days are rejected: select a shorter range.

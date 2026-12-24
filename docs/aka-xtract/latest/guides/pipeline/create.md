@@ -1,6 +1,6 @@
 ---
 title: "Create a pipeline"
-description: "A pipeline defines how Intelligent Document Processing Agent classifies a document and which fields it extracts. Create it with AI from sample documents, or configure every stage yourself, then publish it."
+description: "A pipeline defines how Akabot Vision classifies a document and which fields it extracts. Create it with AI from sample documents, or configure every stage yourself, then publish it."
 id: create
 sidebar_label: "Create a pipeline"
 sidebar_position: 2
@@ -9,7 +9,7 @@ displayed_sidebar: intelligentDocumentProcessingAgentSidebar
 
 # Create a pipeline
 
-A pipeline defines how Intelligent Document Processing Agent classifies a document and which fields it extracts. Create it with AI from sample documents, or configure every stage yourself, then publish it.
+A pipeline defines how Akabot Vision classifies a document and which fields it extracts. Create it with AI from sample documents, or configure every stage yourself, then publish it.
 
 **When to use:**
 
@@ -64,7 +64,7 @@ Uploads to a pipeline without a published version are blocked: the Documents pag
 
 1. Open **Settings → Pipelines**, click **Create Pipeline**, then choose **Start from scratch**.  ![Create Pipeline menu with Start from scratch highlighted above Generate with AI](/static/img/scale-xtract/pipeline/create-menu.webp)
 2. On **Pipeline Details**, enter the **Pipeline Name**, and optionally a **Pipeline Description (Optional)** and **Pipeline Tags (Optional)**.  ![Pipeline Details step of the wizard: (2) Pipeline Name, (3) AI Model selector, (4) Continue button](/static/img/scale-xtract/pipeline/details-form.webp)
-3. Choose the **AI Model**. If the model belongs to a custom provider, also choose its **API Key (Credential)**. The built-in **Intelligent Document Processing Agent AI** model needs no API key.
+3. Choose the **AI Model**. If the model belongs to a custom provider, also choose its **API Key (Credential)**. The built-in **Akabot Vision AI** model needs no API key.
 4. Click **Continue**. Data retention is not set here: every pipeline uses the company's retention from the plan.
 5. On **Classification**, leave **Classify pages by document type** on if you need multiple types, or turn it back on before adding a second type. Use **Add document type** to choose a built-in type or create a custom one. In auto-generated mode, fill in **How to recognise it** for each type. Set **One file can contain several documents** and **Pages that match no type** as needed, then click **Continue**.  ![Classification with Invoice and Purchase Order types, highlighting Add document type, a recognition hint, classification, splitting, and unmatched-page controls](/static/img/scale-xtract/pipeline/classification.webp)
 6. On **Extraction Mappings**, open each document type. Set its **Extraction Prompt** and define at least one field under **Field Settings** or in **Extraction JSON Schema**. Optionally add **Post-Process JavaScript**.  ![Invoice extraction mapping editor with Extraction Prompt, Extraction JSON Schema, and Field Settings highlighted](/static/img/scale-xtract/pipeline/extraction-mapping.webp)

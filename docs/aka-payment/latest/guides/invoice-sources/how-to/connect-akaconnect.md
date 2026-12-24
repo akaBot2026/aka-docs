@@ -39,7 +39,7 @@ Enable the AkaConnect connection, select a unit, click Add connection, and compl
 
 ## Features used
 
-- [Manage incoming invoice sources](../features/settings.md) — The Administration → Incoming Invoices page: enable/disable sources, configure mailboxes and e-Invoice Portal accounts, and set up AkaConnect and AkaPay connections. Administrators only.
+- [Manage incoming invoice sources](../features/settings.md) — The Administration → Incoming Invoices page: enable/disable sources, configure mailboxes and e-Invoice Portal accounts, and set up AkaConnect and Akabot Pay connections. Administrators only.
 
 ## Used in these guides
 

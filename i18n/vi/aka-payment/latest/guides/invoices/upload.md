@@ -32,7 +32,7 @@ Hóa đơn tải lên được gán cho đơn vị của bạn, tự đọc và 
 ## Được dùng trong các hướng dẫn
 
 - [Thêm chi phí từ hóa đơn](../requests/how-to/add-invoice-expense.md) — Ở bước Bảng kê chi phí, chọn Thêm từ hóa đơn, tải hóa đơn lên hoặc chọn từ danh sách Quản lý hóa đơn; mỗi hóa đơn thành một dòng chi phí.
-- [AkaPayment](../../overview.md) — Lập, duyệt và theo dõi đề nghị thanh toán; tiếp nhận hóa đơn đầu vào, đối soát chứng từ và quản lý ngân sách, có trợ lý AI.
+- [Akabot Pay](../../overview.md) — Lập, duyệt và theo dõi đề nghị thanh toán; tiếp nhận hóa đơn đầu vào, đối soát chứng từ và quản lý ngân sách, có trợ lý AI.
 
 ## Trước khi bắt đầu
 
@@ -53,10 +53,10 @@ Hóa đơn tải lên được gán cho đơn vị của bạn, tự đọc và 
 2. [Bật/tắt nguồn hóa đơn và lưu thiết lập](../invoice-sources/how-to/configure.md) — chỉ khi [Nguồn Người dùng tải lên đang bật](../../troubleshooting/invoice-sources/upload-enabled.md) chưa được đáp ứng
    1. Mở **Quản trị** → **Hóa đơn đầu vào** (trên máy tính).
    2. Ở ô **Đơn vị**, để **Tất cả đơn vị** để sửa mặc định của tổ chức, hoặc chọn một đơn vị để đặt riêng tần suất và lịch tải cho đơn vị đó.
-   3. Bật hoặc tắt công tắc của từng thẻ nguồn (nhãn **Đang bật** / **Đã tắt**): **Người dùng tải lên**, **Email**, **Tải định kỳ từ TCT**, **Kết nối AkaConnect**, **Tài khoản AkaPay**.
+   3. Bật hoặc tắt công tắc của từng thẻ nguồn (nhãn **Đang bật** / **Đã tắt**): **Người dùng tải lên**, **Email**, **Tải định kỳ từ TCT**, **Kết nối AkaConnect**, **Tài khoản Akabot Pay**.
    4. Với các nguồn nhận tệp (Người dùng tải lên, Email, AkaConnect), chọn **Định dạng chấp nhận** (XML, PDF, Ảnh) và **Dung lượng tối đa mỗi tệp** (5, 10 hoặc 15 MB).
    5. Bật **Kiểm tra trên Cổng HĐĐT** ("Tự động kiểm tra sau khi tải lên" / "sau khi nhận") ở các nguồn cần tra cứu tình trạng hóa đơn và người bán ngay khi nhận.
-   6. Chọn **Tần suất đồng bộ** cho Email (Thời gian thực, Mỗi 5/15/30 phút, Mỗi giờ), AkaConnect và AkaPay (Mỗi 5/15/30 phút, Mỗi giờ; không có Thời gian thực) và **Lịch tải** cho **Tải định kỳ từ TCT**. Ở một đơn vị, bấm **Dùng mặc định** để bỏ giá trị riêng.
+   6. Chọn **Tần suất đồng bộ** cho Email (Thời gian thực, Mỗi 5/15/30 phút, Mỗi giờ), AkaConnect và Akabot Pay (Mỗi 5/15/30 phút, Mỗi giờ; không có Thời gian thực) và **Lịch tải** cho **Tải định kỳ từ TCT**. Ở một đơn vị, bấm **Dùng mặc định** để bỏ giá trị riêng.
    7. Bấm **Lưu thay đổi**. Nếu đang chọn một đơn vị mà đã đổi mục áp dụng cho cả tổ chức, hộp thoại **Áp dụng cho tất cả đơn vị?** liệt kê thay đổi; bấm **Lưu và áp dụng cho tất cả**. Thông báo "Đã lưu cấu hình nguồn hóa đơn".
 3. [Tải tệp hóa đơn lên Quản lý hóa đơn](how-to/upload.md)
    1. Mở **Quản lý hóa đơn** (1) ở thanh bên.
@@ -77,7 +77,7 @@ Hóa đơn tải lên được gán cho đơn vị của bạn, tự đọc và 
 ### [Bật/tắt nguồn hóa đơn và lưu thiết lập](../invoice-sources/how-to/configure.md)
 
 - Mục nào chung cho tổ chức, mục nào riêng đơn vị: [Thiết lập nguồn hóa đơn: chung cho tổ chức hay riêng từng đơn vị](../../reference/invoice-sources/unit-scope.md).
-- Bật nguồn chưa đủ để nhận hóa đơn qua email, Cổng HĐĐT, AkaConnect, AkaPay: còn phải khai báo hòm thư hoặc tài khoản, xem [Thêm hòm thư nhận hóa đơn qua IMAP](../invoice-sources/how-to/connect-mailbox.md), [Tải hóa đơn định kỳ từ Cổng HĐĐT Tổng cục Thuế](../invoice-sources/how-to/connect-tax-portal.md), [Kết nối hòm thư Gmail/Outlook qua AkaConnect](../invoice-sources/how-to/connect-akaconnect.md), [Kết nối tài khoản AkaPay bằng API key](../invoice-sources/how-to/connect-akapay.md).
+- Bật nguồn chưa đủ để nhận hóa đơn qua email, Cổng HĐĐT, AkaConnect, Akabot Pay: còn phải khai báo hòm thư hoặc tài khoản, xem [Thêm hòm thư nhận hóa đơn qua IMAP](../invoice-sources/how-to/connect-mailbox.md), [Tải hóa đơn định kỳ từ Cổng HĐĐT Tổng cục Thuế](../invoice-sources/how-to/connect-tax-portal.md), [Kết nối hòm thư Gmail/Outlook qua AkaConnect](../invoice-sources/how-to/connect-akaconnect.md), [Kết nối tài khoản Akabot Pay bằng API key](../invoice-sources/how-to/connect-akapay.md).
 
 ### [Tải tệp hóa đơn lên Quản lý hóa đơn](how-to/upload.md)
 

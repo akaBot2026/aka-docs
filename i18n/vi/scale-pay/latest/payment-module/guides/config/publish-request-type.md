@@ -88,7 +88,7 @@ Việc kiểm tra chỉ diễn ra khi bấm Phát hành; trình sửa không bá
 - **Luồng phê duyệt**: ít nhất một bước; mỗi bước có tên, mã không trùng; nhóm hoặc trường chọn người được giao phải còn tồn tại; trường bổ sung của bước phải có tên, lựa chọn hoặc danh mục; điều kiện phải có vế hoàn chỉnh và ít nhất một nhánh; không có bước nào sau bước kết thúc.
 - **Luồng đề nghị**: chứng từ bắt buộc phải có tên, không trùng và đã chọn loại chứng từ; bật tra cứu hóa đơn thì bộ chứng từ phải có hóa đơn; quy tắc đối soát có tên không trùng và hướng dẫn kiểm tra dùng ít nhất một biến hợp lệ; chứng từ mà quy tắc bắt buộc dùng phải là chứng từ bắt buộc (hệ thống tự đánh dấu khi phát hành); quy tắc dùng chung đã lưu trữ hoặc đã xóa phải được gỡ liên kết; không thiếu trường hệ thống, không trùng mã trường; trường phụ thuộc phải trỏ tới trường hoặc thiết lập ngân sách có thật; mục lặp phải có trường khoản mục ngân sách và bộ phận chịu chi phí.
 
-Khi đối soát chạy qua Autonomous Payment Agent còn có giới hạn riêng: 2 đến 6 loại chứng từ, ít nhất một quy tắc bắt buộc, tối đa 20 quy tắc. Phát hành khi không có gì thay đổi so với phiên bản mới nhất không tạo phiên bản mới mà giữ nguyên phiên bản đó.
+Khi đối soát chạy qua Akabot Pay còn có giới hạn riêng: 2 đến 6 loại chứng từ, ít nhất một quy tắc bắt buộc, tối đa 20 quy tắc. Phát hành khi không có gì thay đổi so với phiên bản mới nhất không tạo phiên bản mới mà giữ nguyên phiên bản đó.
 
 ## Liên quan
 

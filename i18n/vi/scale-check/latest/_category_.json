@@ -1,10 +1,10 @@
 {
-  "label": "Intelligent Invoice Processing Agent",
+  "label": "Akabot Check",
   "position": 1,
   "collapsible": true,
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "Hướng dẫn sử dụng Intelligent Invoice Processing Agent cho việc cài đặt, dịch vụ và tích hợp."
+    "description": "Hướng dẫn sử dụng Akabot Check cho việc cài đặt, dịch vụ và tích hợp."
   }
 }

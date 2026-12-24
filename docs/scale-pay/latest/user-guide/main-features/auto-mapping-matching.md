@@ -9,7 +9,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Matching sets
 
-This guide shows you how to review mapped document sets, monitor automatic matching, make manual adjustments, and finalize matching results in Autonomous Payment Agent.
+This guide shows you how to review mapped document sets, monitor automatic matching, make manual adjustments, and finalize matching results in Akabot Pay.
 
 ## Open Matching Sets
 
@@ -22,7 +22,7 @@ This guide shows you how to review mapped document sets, monitor automatic match
 
 Automap follows the mapping rules configured in your [Pipelines](./pipeline-setting.md).
 
-When documents share the same mapping key, Autonomous Payment Agent automatically groups them into one matching set. Each set displays:
+When documents share the same mapping key, Akabot Pay automatically groups them into one matching set. Each set displays:
 
 - **Matching key**: the auto-generated value used to group documents (for example, PO number, invoice number, or reference number).
 - **File count**: the number of documents inside the set.
@@ -33,7 +33,7 @@ When documents share the same mapping key, Autonomous Payment Agent automaticall
 
 Auto match also follows the matching rules configured in your [Pipelines](./pipeline-setting.md).
 
-After automap completes, Autonomous Payment Agent starts comparing fields across documents in each set.
+After automap completes, Akabot Pay starts comparing fields across documents in each set.
 
 When the system is reconciling, the matching set status shows **Matching**.
 
@@ -61,7 +61,7 @@ To manually map a file into an existing matching set:
 2. Click **Add file** near the search bar.
 3. Select the document you want to add or upload from your device
 4. Confirm to include it in the current set.
-5. Autonomous Payment Agent will automatically categorize the document type and add to the matching set.
+5. Akabot Pay will automatically categorize the document type and add to the matching set.
 6. Trigger rematch to see the latest matching result.
 
 ![Rematch](/static/img/sp_rematch.png)
