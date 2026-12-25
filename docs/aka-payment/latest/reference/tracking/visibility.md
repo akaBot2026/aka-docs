@@ -19,5 +19,5 @@ Viewing rules: administrators or operators; the creator; anyone currently or pre
 
 ## Used in these guides
 
-- [User roles and permissions for each role](../access/roles.md) — Akabot Pay has three roles: Member, Operator, and Administrator. Unit heads have additional permissions for their own units. The table below lists what each role can do.
+- [User roles and permissions for each role](../access/roles.md) — Akabot Payment has three roles: Member, Operator, and Administrator. Unit heads have additional permissions for their own units. The table below lists what each role can do.
 - [Discuss and share a request](../../guides/approvals/how-to/discuss-request.md) — On the request details page, post in Discussions or click Share to let others view the request.
