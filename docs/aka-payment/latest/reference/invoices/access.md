@@ -23,7 +23,7 @@ Invoices belong to the uploader’s unit and are visible to that unit and its pa
 
 ## Used in these guides
 
-- [User roles and permissions for each role](../access/roles.md) — Akabot Pay has three roles: Member, Operator, and Administrator. Unit heads have additional permissions for their own units. The table below lists what each role can do.
+- [User roles and permissions for each role](../access/roles.md) — Akabot Payment has three roles: Member, Operator, and Administrator. Unit heads have additional permissions for their own units. The table below lists what each role can do.
 - [Select invoices and create a payment request](../../guides/invoices/how-to/create-request.md) — In Invoice Management, select invoices with the Ready status, click Create payment request, select a Request type, and click Create payment request. Each invoice becomes an expense item in the draft.
 - [Filter the list and open an invoice](../../guides/invoices/how-to/find-invoice.md) — In Invoice Management, select a tab, search by invoice number/supplier/tax ID, filter by date, status, source, amount (and unit if you are an administrator), then open an invoice.
 - [Overrule an invoice check result](../../guides/invoices/how-to/overrule-check.md) — On an invoice with the Rejected or Interrupted status, click Overrule, enter a reason (optional), and confirm. The invoice proceeds to the next step, and the user who overruled it and the reason are recorded.

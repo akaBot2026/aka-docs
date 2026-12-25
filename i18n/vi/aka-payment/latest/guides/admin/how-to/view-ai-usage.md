@@ -24,7 +24,7 @@ displayed_sidebar: akaPaymentSidebar
 
 ## Xử lý lỗi
 
-- Chưa thấy lượt dùng vừa xong: mức sử dụng mới hiển thị sau khoảng năm phút. Dòng **Khác** gom lượt dùng không gắn được với một người dùng Akabot Pay.
+- Chưa thấy lượt dùng vừa xong: mức sử dụng mới hiển thị sau khoảng năm phút. Dòng **Khác** gom lượt dùng không gắn được với một người dùng Akabot Payment.
 - Khoảng ngày dài hơn 366 ngày bị từ chối: chọn khoảng ngắn hơn.
 
 
