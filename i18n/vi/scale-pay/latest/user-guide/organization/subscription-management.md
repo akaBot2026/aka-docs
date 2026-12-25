@@ -4,7 +4,7 @@ title: Quản lý Subscription
 sidebar_label: Quản lý Subscription
 sidebar_position: 6
 description: Xem giới hạn sử dụng tài liệu và bộ nhớ, theo dõi mức tiêu thụ theo loại và khoảng thời gian, xuất báo cáo và thiết lập cảnh báo ngưỡng.
-displayed_sidebar: scalePaySidebar
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Quản lý Subscription
@@ -92,14 +92,14 @@ Báo cáo đã xuất có thể bao gồm số lượng tài liệu, mức sử 
 
 ## Cấu hình ngưỡng cảnh báo
 
-Bạn có thể thiết lập ngưỡng để Scale Pay thông báo cho bạn trước khi chạm giới hạn.
+Bạn có thể thiết lập ngưỡng để Akabot Pay thông báo cho bạn trước khi chạm giới hạn.
 
 1. Nhấp vào nút **Alert**.
 2. Đặt **Document threshold**: chọn tỷ lệ phần trăm hoặc số tuyệt đối.
 3. Đặt **Storage threshold**: chọn tỷ lệ phần trăm hoặc số tuyệt đối.
 4. Nhấp vào **Save** để kích hoạt cảnh báo.
 
-Ví dụ: Bạn đặt ngưỡng bộ nhớ ở mức 80%. Khi bộ nhớ đạt 80% giới hạn gói, Scale Pay sẽ gửi cảnh báo để quản trị viên có thể nâng cấp hoặc dọn dẹp các tài liệu không sử dụng.
+Ví dụ: Bạn đặt ngưỡng bộ nhớ ở mức 80%. Khi bộ nhớ đạt 80% giới hạn gói, Akabot Pay sẽ gửi cảnh báo để quản trị viên có thể nâng cấp hoặc dọn dẹp các tài liệu không sử dụng.
 
 ![Gói đăng ký](/static/img/sp_alerts.png)
 ![Gói đăng ký](/static/img/sp_set_alert.png)

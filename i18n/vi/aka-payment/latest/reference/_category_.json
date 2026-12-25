@@ -1,0 +1,10 @@
+{
+  "label": "Reference",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Quy tắc, giới hạn và điều kiện áp dụng cho đề nghị, phê duyệt, ngân sách, hóa đơn, cấu hình và tính năng AI."
+  }
+}

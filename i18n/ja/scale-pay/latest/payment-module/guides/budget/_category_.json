@@ -1,0 +1,10 @@
+{
+  "label": "予算",
+  "position": 12,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  }
+}

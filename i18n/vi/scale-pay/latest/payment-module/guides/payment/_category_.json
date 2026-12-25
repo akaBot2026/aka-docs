@@ -1,0 +1,10 @@
+{
+  "label": "Thanh toán",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "mark-paid"
+  }
+}

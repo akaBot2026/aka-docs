@@ -15,6 +15,8 @@ displayed_sidebar: studioSidebar
 
 | バージョン   | ビルド日           | ダウンロード                                                                 |
 | ----------- | ----------------- | ----------------------------------------------------------------------------|
+| v3.3.0.0    | 2026 年 11 月 30  | [ダウンロード](https://ws3.akabot.com/s/xX8eIiYEumEajFz)                     |
+| v3.2.7.1    | 2026 年 11 月 03   | [ダウンロード](https://ws3.akabot.com/s/mj9QJ8Tuf5I3r2Q)                    |
 | v3.2.7.0    | 2026 年 10 月 26 日 | [ダウンロード](https://ws3.akabot.com/s/CfwvWv7lnbt8yA2)                    |
 | v3.2.6.0    | 2026 年 10 月 18 日 | [ダウンロード](https://ws3.akabot.com/s/kg13K06pRYmMYO8)                    |
 | v3.2.5.0    | 2026 年 10 月 14 日 | [ダウンロード](https://ws3.akabot.com/s/vPmUgpcp1qW2cOh)                    |
@@ -24,6 +26,7 @@ displayed_sidebar: studioSidebar
 | v3.2.2.0    | 2026 年 8 月 20 日  | [ダウンロード](https://ws3.akabot.com/s/MCaSXdmASdgS5DB)                    |
 | v3.2.1.0    | 2026 年 8 月 06 日  | [ダウンロード](https://ws3.akabot.com/s/fTw4exfg6CyWKkv)                    |
 | v3.2.0.0    | 2026 年 7 月 31 日  | [ダウンロード](https://ws3.akabot.com/s/p2nAmp2hAK8uOPL)                    |
+| v2.2.0.15   | 2026 年 12 月 01 日 | [ダウンロード](https://ws3.akabot.com/s/DmjnPnXLO2b83NB)                    |
 | v2.2.0.14   | 2026 年 7 月 16 日  | [ダウンロード](https://ws3.akabot.com/s/viRRORLdKdnugwm)                    |
 | v2.2.0.13   | 2026 年 6 月 17 日  | [ダウンロード](https://ws3.akabot.com/s/XtLAL29x3vAt4Gu)                    |
 | v2.2.0.12   | 2026 年 5 月 25 日 | [ダウンロード](https://ws3.akabot.com/s/JA95evQz7ZOvT4l)                     |

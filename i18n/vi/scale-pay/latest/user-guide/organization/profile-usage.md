@@ -3,13 +3,13 @@ id: profile-usage
 title: Sử dụng Profile
 sidebar_label: Sử dụng Profile
 sidebar_position: 1
-description: Hướng dẫn dành cho người mới bắt đầu để xem và cập nhật hồ sơ ScalePay cá nhân.
-displayed_sidebar: scalePaySidebar
+description: Hướng dẫn dành cho người mới bắt đầu để xem và cập nhật hồ sơ Akabot Pay cá nhân.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Sử dụng Profile
 
-Hồ sơ của bạn là thông tin tài khoản cá nhân trong ScalePay. Việc cập nhật hồ sơ giúp đồng đội nhận diện bạn khi các cuộc trò chuyện, ticket hoặc ghi chú nội bộ được giao cho bạn.
+Hồ sơ của bạn là thông tin tài khoản cá nhân trong Akabot Pay. Việc cập nhật hồ sơ giúp đồng đội nhận diện bạn khi các cuộc trò chuyện, ticket hoặc ghi chú nội bộ được giao cho bạn.
 
 ## Bạn có thể làm gì trong Profile
 

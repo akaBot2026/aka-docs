@@ -1,0 +1,10 @@
+{
+  "label": "Users",
+  "position": 12,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Give colleagues access, change their roles, and deactivate, reactivate or delete users."
+  }
+}

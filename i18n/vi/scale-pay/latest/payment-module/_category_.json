@@ -1,0 +1,10 @@
+{
+  "label": "Payment module",
+  "position": 1.5,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  }
+}

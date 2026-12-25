@@ -1,0 +1,10 @@
+{
+  "label": "請求書ソース",
+  "position": 15,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  }
+}

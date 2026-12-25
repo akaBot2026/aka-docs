@@ -1,15 +1,15 @@
 ---
 id: roles-permissions
-title: Roles & Permissions
-sidebar_label: Roles & Permissions
+title: Roles and permissions
+sidebar_label: Roles and permissions
 sidebar_position: 4
-description: Beginner-friendly guide to roles, permissions, and safe access control in ScalePay.
-displayed_sidebar: scalePaySidebar
+description: Beginner-friendly guide to roles, permissions, and safe access control in Akabot Pay.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Roles & Permissions
+# Roles and permissions
 
-Roles decide what each user can see and do in ScalePay. Permissions are the individual access rules inside a role.
+Roles decide what each user can see and do in Akabot Pay. Permissions are the individual access rules inside a role.
 
 Simple example: A support staff member may need Inbox and Tickets. A manager may also need Analytics and User Management. An owner may need everything.
 
@@ -111,7 +111,7 @@ In the permissions step, you can:
 
 ### Automatic add/remove behavior
 
-When you select or unselect some permissions, ScalePay may automatically add or remove related permissions.
+When you select or unselect some permissions, Akabot Pay may automatically add or remove related permissions.
 
 This is expected behavior to prevent incomplete or conflicting access setups.
 

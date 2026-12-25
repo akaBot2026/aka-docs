@@ -3,13 +3,13 @@ id: roles-permissions
 title: Roles & Permissions
 sidebar_label: Roles & Permissions
 sidebar_position: 4
-description: Hướng dẫn dành cho người mới bắt đầu về vai trò, quyền và kiểm soát quyền truy cập an toàn trong ScalePay.
-displayed_sidebar: scalePaySidebar
+description: Hướng dẫn dành cho người mới bắt đầu về vai trò, quyền và kiểm soát quyền truy cập an toàn trong Akabot Pay.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Roles & Permissions
 
-Vai trò quyết định mỗi người dùng có thể xem và thực hiện những gì trong ScalePay. Quyền là các quy tắc truy cập riêng lẻ bên trong một vai trò.
+Vai trò quyết định mỗi người dùng có thể xem và thực hiện những gì trong Akabot Pay. Quyền là các quy tắc truy cập riêng lẻ bên trong một vai trò.
 
 Ví dụ đơn giản: Một nhân viên hỗ trợ có thể cần Inbox và Tickets. Quản lý có thể cần thêm Analytics và User Management. Chủ sở hữu có thể cần mọi quyền.
 
@@ -111,7 +111,7 @@ Trong bước quyền, bạn có thể:
 
 ### Hành vi tự động thêm/xóa
 
-Khi bạn chọn hoặc bỏ chọn một số quyền, ScalePay có thể tự động thêm hoặc xóa các quyền liên quan.
+Khi bạn chọn hoặc bỏ chọn một số quyền, Akabot Pay có thể tự động thêm hoặc xóa các quyền liên quan.
 
 Đây là hành vi dự kiến nhằm ngăn việc thiết lập quyền truy cập không đầy đủ hoặc xung đột.
 

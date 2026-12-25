@@ -4,7 +4,7 @@ title: View the Invoice List
 sidebar_label: Invoice List
 sidebar_position: 3
 description: View, search, and export consolidated invoice data.
-displayed_sidebar: scaleCheckSidebar
+displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 ---
 
 # View the Invoice List
@@ -15,4 +15,4 @@ Invoices that have been downloaded and/or verified are shown in the Invoice List
 3. Click Filter to search, or Clear Filter to reset the search conditions.
 4. Click Export Excel if you need data for reconciliation or reporting.
 
-![invoices-scalecheck](/static/img/invoices-scalecheck.png)
+![invoices-Akabot Check](/static/img/invoices-scalecheck.png)

@@ -8,6 +8,15 @@ displayed_sidebar: activitiesSidebar
 ---
 # Release Notes
 
+## v3.7.0
+
+Build date: Nov 30, 2026
+
+- Added and localized 38 activities covering collections, dates, files, text, regex, dialogs, interactive windows, compression, environment operations, and system tasks.
+- Added **Format Value**, Regex Builder, improved file-activity cards and error messages, and a 32-bit database host.
+- **Start Process** can launch Microsoft Store applications through the Windows shell.
+- Update: show errors inside invoked workflows identify the activity that actually failed.
+
 ## v3.6.1
 
 Build date: Oct 18, 2026

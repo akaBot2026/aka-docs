@@ -1,0 +1,10 @@
+{
+  "label": "システム監視",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "リアルタイムメトリクスの監視、自動原因診断、クラスターアラート管理、ログ取得、およびシステム監視の設定方法を解説します。"
+  }
+}

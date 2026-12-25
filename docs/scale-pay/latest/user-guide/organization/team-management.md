@@ -1,13 +1,13 @@
 ---
 id: team-management
-title: Team Management
-sidebar_label: Team Management
+title: Teams
+sidebar_label: Teams
 sidebar_position: 3
-description: Beginner-friendly guide to create teams and organize staff work in ScalePay.
-displayed_sidebar: scalePaySidebar
+description: Beginner-friendly guide to create teams and organize staff work in Akabot Pay.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# Team Management
+# Teams
 
 Teams help organize users into working groups, such as Accounting, Purchasing,...
 

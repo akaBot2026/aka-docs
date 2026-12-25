@@ -1,0 +1,10 @@
+{
+  "label": "ScaleConnect",
+  "position": 10,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Bring documents in automatically from Gmail, a CRM or other systems through ScaleConnect connectors."
+  }
+}

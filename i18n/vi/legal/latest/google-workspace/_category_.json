@@ -1,0 +1,10 @@
+{
+  "label": "Google Workspace",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Thông báo quyền riêng tư và điều khoản cho đăng nhập bằng Google và các kết nối Google trong Akabot Suite."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "label": "Remote Runtime",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Remote Desktop および Citrix セッション内のアプリケーションを自動化するための Akabot Remote Runtime のインストール方法と使用方法を説明します。"
+  }
+}

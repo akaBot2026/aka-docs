@@ -1,0 +1,10 @@
+{
+  "label": "AI models",
+  "position": 11,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Connect your own AI provider accounts and custom models."
+  }
+}

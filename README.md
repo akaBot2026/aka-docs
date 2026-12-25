@@ -52,6 +52,7 @@ scripts/                 ← maintainer tools (validate / clean media)
 | Folder | Product |
 |---|---|
 | `docs/center/` | Akabot Center |
+| `docs/cloud/` | AkaBot Cloud |
 | `docs/studio/` | Akabot Studio |
 | `docs/agent/` | Akabot Agent |
 | `docs/data-service/` | Data Service |

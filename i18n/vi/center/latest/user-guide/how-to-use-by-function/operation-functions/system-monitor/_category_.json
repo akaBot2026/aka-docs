@@ -1,0 +1,10 @@
+{
+  "label": "Giám sát hệ thống",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Giám sát thông số thời gian thực, chẩn đoán sự cố, quản lý cảnh báo toàn cụm, xem log và cấu hình System Monitor."
+  }
+}

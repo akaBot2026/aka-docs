@@ -1,18 +1,18 @@
 ---
 id: overview
-title: AkaCheck
+title: Akabot Check
 sidebar_label: Overview
 sidebar_position: 1
-description: Introduction to AkaCheck
-displayed_sidebar: scaleCheckSidebar
+description: Introduction to Akabot Check
+displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 ---
 
-# AkaCheck
+# Akabot Check
 
 ## Introduction 
-AkaCheck is a Core Service Invoice Platform that provides e-invoice processing services through APIs and independent microservices. Instead of using one large all-in-one system, AkaCheck offers separate services that businesses can use individually or combine into invoice processing flows based on their needs.
+Akabot Check is a Core Service Invoice Platform that provides e-invoice processing services through APIs and independent microservices. Instead of using one large all-in-one system, Akabot Check offers separate services that businesses can use individually or combine into invoice processing flows based on their needs.
 
-AkaCheck helps businesses:
+Akabot Check helps businesses:
 - Automate e-invoice processing.
 - Reduce manual work when downloading, looking up, and verifying invoices.
 - Standardize invoice data before sending it to ERP or accounting software.

@@ -1,0 +1,10 @@
+{
+  "label": "Documents",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Upload documents for extraction, review and correct the results, export them, or delete documents and jobs."
+  }
+}

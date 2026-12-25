@@ -1,15 +1,15 @@
 ---
 id: user-management
-title: User Management
-sidebar_label: User Management
+title: Users
+sidebar_label: Users
 sidebar_position: 2
-description: Beginner-friendly guide to invite users, manage accounts, and assign roles in ScalePay.
-displayed_sidebar: scalePaySidebar
+description: Beginner-friendly guide to invite users, manage accounts, and assign roles in Akabot Pay.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# User Management
+# Users
 
-User Management is where admins add people to ScalePay and manage their access.
+User Management is where admins add people to Akabot Pay and manage their access.
 
 Use it when a new teammate joins, someone changes teams, or a user should no longer access the workspace.
 
@@ -22,10 +22,9 @@ In **Organization -> User Management**, you can:
 - Move through paginated user lists
 - Invite one or multiple team members by email
 - Add a user manually
-- Edit user basic information
 - Assign or update roles
 - Open a user detail page
-- Delete a user
+- Lock user
 
 ## Access and permissions
 
@@ -104,20 +103,6 @@ Validation rules:
 - First and last name are required
 - Password must be at least 6 characters
 
-## Edit a user
-![Edit delete assign role user](/static/img/sp_edit_us.png)
-1. In the user row, click the **Edit** icon.
-2. Update user information.
-
-![Edit user dialog](/static/img/edit_user_dialog.png)
-
-3. Click **Save Changes**.
-
-Notes:
-
-- Email is read-only in edit mode.
-- This action updates profile fields (not role assignment).
-
 ## Assign roles to a user
 
 1. In the user row, click the **Assign Role** icon (shield).
@@ -143,16 +128,11 @@ You can review:
 - Status and member since date
 - Workspace-related profile details
 
-## Delete a user
+## Lock user
 
-1. In the user row, click the **Delete** icon.
-2. Confirm in the dialog.
+Open the actions menu for the user and select **Lock**.
 
-![Delete user confirmation dialog](/static/img/remove_user.png)
-
-3. The user is removed after successful confirmation.
-
-Use this action carefully because it can affect access and workflow ownership.
+![Lock a user from the actions menu](/static/img/lock-user.png)
 
 ## Real-world onboarding example
 
@@ -177,7 +157,7 @@ Use this action carefully because it can affect access and workflow ownership.
 - You may not have user view permission.
 - Ask your admin to grant organization user view access.
 
-### I can view the table but cannot invite/add/edit/delete
+### I can view the table but cannot invite, add, or lock users
 
 - You may only have view permission.
 - Ask your admin for user management permission.

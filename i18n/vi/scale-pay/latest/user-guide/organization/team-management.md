@@ -3,8 +3,8 @@ id: team-management
 title: Quản lý Team
 sidebar_label: Quản lý Team
 sidebar_position: 3
-description: Hướng dẫn dành cho người mới bắt đầu để tạo nhóm và tổ chức công việc của nhân viên trong ScalePay.
-displayed_sidebar: scalePaySidebar
+description: Hướng dẫn dành cho người mới bắt đầu để tạo nhóm và tổ chức công việc của nhân viên trong Akabot Pay.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
 # Quản lý Team

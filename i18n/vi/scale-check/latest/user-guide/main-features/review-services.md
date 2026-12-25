@@ -4,7 +4,7 @@ title: Quản lý dịch vụ
 sidebar_label: Quản lý dịch vụ
 sidebar_position: 2
 description: Theo dõi và quản lý kết quả của các dịch vụ xử lý hóa đơn.
-displayed_sidebar: scaleCheckSidebar
+displayed_sidebar: intelligentInvoiceProcessingAgentSidebar
 ---
 
 # Quản lý dịch vụ
@@ -44,37 +44,37 @@ Vào Quản lý dịch vụ > Hộp thư hoá đơn để nhận hóa đơn từ
 
 - Tab **Cấu hình alias**: Bấm **Đăng ký** để tạo một địa chỉ email alias nội bộ (ví dụ `tenkhachhang@ubot.vn`), gắn với một quy trình xử lý (pipeline) và tùy chọn theo chi nhánh. Cung cấp địa chỉ này cho nhà cung cấp — email họ gửi tới sẽ tự động vào Hộp thư đến. Mỗi tài khoản được cấp một số lượng alias giới hạn (ví dụ 2/5 alias), có thể bật/tắt kích hoạt từng alias.
 
-![invoice-mailbox-alias-scalecheck](/static/img/invoice-mailbox-alias-scalecheck.png)
+![invoice-mailbox-alias-scalecheck-vi](/static/img/invoice-mailbox-alias-scalecheck-vi.png)
 
 - Tab **Hộp thư đến**: Các email nhận được và trạng thái xử lý hiển thị ở đây, có thể lọc theo trạng thái và ngày nhận.
 
-![invoice-mailbox-scalecheck](/static/img/invoice-mailbox-scalecheck.png)
+![invoice-mailbox-scalecheck-vi](/static/img/invoice-mailbox-scalecheck-vi.png)
 
 ### Tải hóa đơn NCC
 Vào Quản lý dịch vụ > Tải hóa đơn NCC để theo dõi các yêu cầu tải hóa đơn từ nhà cung cấp.
 
 - Tab **Thống kê**: Xem tổng yêu cầu, thành công, thất bại, hôm nay, tuần này.
 
-![thongke-hoadon-scalecheck](/static/img/thongke-hoadon-scalecheck.png)
+![thongke-hoadon-Akabot Check](/static/img/thongke-hoadon-scalecheck.png)
 
 - Tab **Chi tiết**: Xem chi tiết từng request, NCC, code, link hóa đơn, trạng thái, thời gian xử lý, số lần thử và lỗi nếu có.
 
-![hoadonchitiet-scalecheck](/static/img/hoadonchitiet-scalecheck.png)
+![hoadonchitiet-Akabot Check](/static/img/hoadonchitiet-scalecheck.png)
 
 ### Tải hóa đơn TCT
 Vào Quản lý dịch vụ > Tải hóa đơn TCT để cấu hình tài khoản TCT, tạo lịch tải và xem kết quả tải hóa đơn.
 
 - Tài khoản TCT: Quản lý tài khoản đăng nhập Tổng cục Thuế.
 
-![taihoadon-tct-scalecheck](/static/img/taihoadon-tct-scalecheck.png)
+![taihoadon-tct-Akabot Check](/static/img/taihoadon-tct-scalecheck.png)
 
-![taotct-scalecheck](/static/img/taotct-scalecheck.png)
+![taotct-Akabot Check](/static/img/taotct-scalecheck.png)
 
 - Lịch tải: Tạo lịch tải hóa đơn tự động theo ngày.
 
-![lichtai-scalecheck](/static/img/lichtai-scalecheck.png)
+![lichtai-Akabot Check](/static/img/lichtai-scalecheck.png)
 
-![themlich-scalecheck](/static/img/themlich-scalecheck.png)
+![themlich-Akabot Check](/static/img/themlich-scalecheck.png)
 
 - Lịch sử chạy: Kiểm tra kết quả từng lần chạy, gồm số hóa đơn tìm thấy, mới, đã tải, trùng, lỗi và credit.
 
@@ -82,7 +82,7 @@ Vào Quản lý dịch vụ > Tải hóa đơn TCT để cấu hình tài khoả
 
 - Hóa đơn đã tải: Tra cứu hóa đơn đã tải về từ TCT.
 
-![hoadondatai-scalecheck](/static/img/hoadondatai-scalecheck.png)
+![hoadondatai-Akabot Check](/static/img/hoadondatai-scalecheck.png)
 
 ### Tải lên hóa đơn
 Vào Quản lý dịch vụ > Tải lên hóa đơn để tải lên thủ công file hóa đơn và cho chạy qua một quy trình xử lý.
@@ -93,50 +93,50 @@ Vào Quản lý dịch vụ > Tải lên hóa đơn để tải lên thủ công
 4. Giữ nguyên tùy chọn **Kiểm tra trùng với hoá đơn đã tồn tại** nếu muốn hệ thống bỏ qua hóa đơn đã có sẵn.
 5. Bấm Chạy xử lý.
 
-![upload-invoice-scalecheck](/static/img/upload-invoice-scalecheck.png)
+![upload-invoice-scalecheck-vi](/static/img/upload-invoice-scalecheck-vi.png)
 
 6. Mỗi lần tải lên được ghi lại trong Lịch sử xử lý bên dưới. Bấm biểu tượng con mắt ở một dòng để mở **Chi tiết run**, theo dõi tiến độ từng bước và xuất kết quả ra Excel. Ví dụ dưới đây, quy trình đã tự chạy đủ 6 bước: trích xuất nội dung hóa đơn, verify chữ ký số, đối chiếu bên mua, tra cứu hoá đơn TCT và tra cứu NNT — đây chính là các dịch vụ được mô tả ở Giai đoạn 2 bên dưới, bạn không cần chạy lại thủ công.
 
-![upload-invoice-run-detail-scalecheck](/static/img/upload-invoice-run-detail-scalecheck.png)
+![upload-invoice-run-detail-scalecheck-vi](/static/img/upload-invoice-run-detail-scalecheck-vi.png)
 
 7. Bấm biểu tượng kính lúp ở cột **Chi tiết** trên một bước trong bảng "Chi tiết Item" để xem đầy đủ dữ liệu vào (Dữ liệu vào) và kết quả trả về (Kết quả trả về) của riêng bước đó.
 
-![upload-invoice-step-detail-scalecheck](/static/img/upload-invoice-step-detail-scalecheck.png)
+![upload-invoice-step-detail-Akabot Check](/static/img/upload-invoice-step-detail-scalecheck.png)
 
 Nếu một bước gặp lỗi, quy trình sẽ dừng lại ở bước đó — các bước sau chuyển sang trạng thái **Bỏ qua**, và bạn có thể bấm **Chạy lại item chưa hoàn thành** sau khi xử lý xong nguyên nhân lỗi.
 
-![upload-invoice-run-failed-scalecheck](/static/img/upload-invoice-run-failed-scalecheck.png)
+![upload-invoice-run-failed-Akabot Check](/static/img/upload-invoice-run-failed-scalecheck.png)
 
 ### OCR hoá đơn
 Vào Quản lý dịch vụ > OCR hoá đơn để bóc tách dữ liệu từ hóa đơn dạng ảnh/PDF scan không có nội dung có thể đọc trực tiếp. Chỉ dùng dịch vụ này khi hóa đơn của bạn là ảnh chụp/scan; nếu đã có file PDF/XML gốc, dùng **Tải lên hóa đơn** ở trên sẽ nhanh hơn.
 
 1. Tab **Yêu cầu OCR**: Liệt kê các tệp đã gửi OCR, gồm tên tệp, số trang, số hóa đơn tách được, trạng thái xử lý (chờ xử lý, đang bóc tách, hoàn thành, thất bại) và thời gian tải lên. Có thể lọc theo tên tệp và khoảng thời gian.
 
-![ocr-invoice-scalecheck](/static/img/ocr-invoice-scalecheck.png)
+![ocr-invoice-scalecheck-vi](/static/img/ocr-invoice-scalecheck-vi.png)
 
 2. Bấm **Tải hoá đơn** để chọn file PDF/ảnh. Bạn có thể tùy chọn cho file chạy tiếp qua một pipeline ngay sau khi OCR (ví dụ pipeline kiểm tra thêm chữ ký số), hoặc để **"Không dùng pipeline — chỉ OCR"** nếu chỉ cần bóc tách dữ liệu. Lưu ý thao tác này sẽ trừ credit theo số trang hoá đơn, cộng thêm các bước pipeline nếu có chọn.
 
-![ocr-invoice-upload-scalecheck](/static/img/ocr-invoice-upload-scalecheck.png)
+![ocr-invoice-upload-scalecheck-vi](/static/img/ocr-invoice-upload-scalecheck-vi.png)
 
 3. Nếu chọn chạy qua pipeline, bấm biểu tượng sơ đồ (bên cạnh biểu tượng con mắt) để mở **Chi tiết run** — cũng gồm các bước tương tự Tải lên hóa đơn. Bước "OCR bóc tách hoá đơn" sẽ dừng ở trạng thái **Chờ xác nhận OCR** cho đến khi bạn xác nhận dữ liệu bóc tách ở tab Danh sách hoá đơn, các bước sau đó (đối chiếu bên mua, tra cứu hoá đơn TCT, tra cứu NNT...) mới tiếp tục chạy.
 
-![ocr-invoice-run-pending-scalecheck](/static/img/ocr-invoice-run-pending-scalecheck.png)
+![ocr-invoice-run-pending-Akabot Check](/static/img/ocr-invoice-run-pending-scalecheck.png)
 
 4. Tab **Danh sách hoá đơn**: Sau khi OCR hoàn tất, hóa đơn được bóc tách sẽ hiển thị ở đây. Hóa đơn cần rà soát sẽ có trạng thái **Cần xác nhận** — mở hóa đơn để xác nhận dữ liệu bóc tách là chính xác.
 
-![ocr-invoice-list-scalecheck](/static/img/ocr-invoice-list-scalecheck.png)
+![ocr-invoice-list-scalecheck-vi](/static/img/ocr-invoice-list-scalecheck-vi.png)
 
 5. Bấm biểu tượng con mắt để mở **Chi tiết hoá đơn OCR**: bên trái là ảnh hóa đơn gốc (có thể chuyển trang nếu hóa đơn nhiều trang), bên phải là các trường dữ liệu đã bóc tách kèm % độ tin cậy cho từng trường (Thông tin chung và Hàng hoá dịch vụ). Sửa lại trường nào chưa đúng, rồi bấm **Xác nhận sửa** để lưu.
 
-![ocr-invoice-confirm-detail-scalecheck](/static/img/ocr-invoice-confirm-detail-scalecheck.png)
+![ocr-invoice-confirm-detail-scalecheck-vi](/static/img/ocr-invoice-confirm-detail-scalecheck-vi.png)
 
 6. Sau khi xác nhận, hóa đơn chuyển sang trạng thái **Xác nhận thành công** và được ghi nhận vào hệ thống.
 
-![ocr-invoice-confirmed-scalecheck](/static/img/ocr-invoice-confirmed-scalecheck.png)
+![ocr-invoice-confirmed-Akabot Check](/static/img/ocr-invoice-confirmed-scalecheck.png)
 
 Ngoài luồng xử lý trên, nút **Cấu hình ngưỡng** ở đầu trang (cạnh nút Tải hoá đơn) cho phép bạn đặt sẵn ngưỡng độ tin cậy (%) cho từng trường dữ liệu (đơn vị bán hàng, mã số thuế, tiền hàng, hàng hoá dịch vụ...) — không phụ thuộc vào việc đã tải hóa đơn nào hay chưa. Hóa đơn có trường bóc tách dưới ngưỡng sẽ luôn cần xác nhận thủ công ở bước 5; bạn cũng có thể bật **Tự động xác nhận & lưu khi đạt ngưỡng** để bỏ qua bước xác nhận cho các hóa đơn đạt đủ độ tin cậy.
 
-![ocr-invoice-threshold-scalecheck](/static/img/ocr-invoice-threshold-scalecheck.png)
+![ocr-invoice-threshold-Akabot Check](/static/img/ocr-invoice-threshold-scalecheck-vi.png)
 
 ## Giai đoạn 2 — Xác thực và đối chiếu hóa đơn
 
@@ -145,18 +145,18 @@ Dùng để đối chiếu / xác thực hóa đơn với dữ liệu Tổng c�
 
 - Có thể tra cứu đơn lẻ hoặc hàng loạt:
 
-![tracuu-tct-scalecheck](/static/img/tracuu-tct-scalecheck.png)
+![tracuu-tct-Akabot Check](/static/img/tracuu-tct-scalecheck.png)
 
 - Xem chi tiết tra cứu:
 
-![tracuu-chitiet-scalecheck](/static/img/tracuu-chitiet-scalecheck.png)
+![tracuu-chitiet-Akabot Check](/static/img/tracuu-chitiet-scalecheck.png)
 
 ### Tra cứu NNT
 Dùng để kiểm tra trạng thái hoạt động MST người bán / người nộp thuế.
 
 - Tra cứu đơn lẻ hoặc import Excel (MST):
 
-![tracuu-ntt-scalecheck](/static/img/tracuu-ntt-scalecheck.png)
+![tracuu-ntt-Akabot Check](/static/img/tracuu-ntt-scalecheck.png)
 
 - Xem lịch sử và kết quả ở tab Chi tiết / Thống kê. Mỗi lần tra cứu trừ credit theo bảng giá dịch vụ:
 
@@ -167,43 +167,43 @@ Vào Quản lý dịch vụ > Kiểm tra chữ ký số để kiểm tra tính h
 
 - **Đơn lẻ**: Dán trực tiếp nội dung XML hóa đơn, hoặc tải lên 1 file `.xml`.
 
-![signature-check-single-scalecheck](/static/img/signature-check-single-scalecheck.png)
+![signature-check-single-Akabot Check](/static/img/signature-check-single-scalecheck.png)
 
 - **Theo danh sách (ZIP)**: Tải lên 1 file ZIP chứa nhiều file XML hóa đơn để kiểm tra hàng loạt.
 
-![signature-check-zip-scalecheck](/static/img/signature-check-zip-scalecheck.png)
+![signature-check-zip-Akabot Check](/static/img/signature-check-zip-scalecheck.png)
 
 - **File PDF đã ký**: Tải lên 1 file PDF đã ký số (PAdES), hoặc 1 file ZIP chứa nhiều PDF, để kiểm tra hàng loạt — không nhất thiết phải là hóa đơn.
 
-![signature-check-pdf-scalecheck](/static/img/signature-check-pdf-scalecheck.png)
+![signature-check-pdf-Akabot Check](/static/img/signature-check-pdf-scalecheck-vi.png)
 
 ### Kiểm tra chữ ký/con dấu
 Vào Quản lý dịch vụ > Kiểm tra chữ ký/con dấu để phát hiện **chữ ký tay và con dấu vật lý** trên ảnh hoặc PDF của tài liệu (khác với chữ ký điện tử ở mục trên), đồng thời xác định các chữ ký/con dấu đó nằm trong hay ngoài khu vực ký được định nghĩa.
 
 - Tab **Cơ bản**: Tải lên 1 tệp, tùy chọn nhập External ID để tự quản lý, rồi bấm **Gửi kiểm tra**.
 
-![stamp-signature-check-scalecheck](/static/img/stamp-signature-check-scalecheck.png)
+![stamp-signature-check-Akabot Check](/static/img/stamp-signature-check-scalecheck-vi.png)
 
 - Bảng kết quả bên dưới hiển thị số lượng chữ ký và con dấu tìm thấy trong/ngoài khu vực ký cho mỗi yêu cầu. Bấm biểu tượng con mắt trên một yêu cầu để mở **Chi tiết kiểm tra** — gồm số liệu theo từng trang và một ghi chú do AI tạo ra giải thích những gì tìm thấy trên tài liệu (ví dụ xác nhận số chữ ký tay/con dấu vật lý phát hiện được, hoặc làm rõ rằng nhãn "Signature Valid" trên hóa đơn điện tử không phải là chữ ký tay hay con dấu vật lý):
 
-![stamp-signature-detail-einvoice-scalecheck](/static/img/stamp-signature-detail-einvoice-scalecheck.png)
+![stamp-signature-detail-einvoice-Akabot Check](/static/img/stamp-signature-detail-einvoice-scalecheck.png)
 
 - Tab **Nâng cao**: Tải lên tài liệu cần kiểm tra cùng với một hoặc nhiều ảnh mẫu con dấu và/hoặc chữ ký mẫu, rồi bấm **Kiểm tra so khớp**. Hệ thống dùng AI để so khớp tài liệu với các mẫu này.
 
 > Kết quả so khớp chỉ mang tính GỢI Ý tham khảo, không phải kết luận pháp lý.
 
-![stamp-signature-advanced-scalecheck](/static/img/stamp-signature-advanced-scalecheck.png)
+![stamp-signature-advanced-Akabot Check](/static/img/stamp-signature-advanced-scalecheck-vi.png)
 
 ## Quản lý tệp
 Đây là kho lưu trữ chung cho mọi tệp đã đi qua các dịch vụ ở trên — không riêng Giai đoạn 1 hay Giai đoạn 2. Vào Quản lý dịch vụ > Quản lý tệp để tra cứu hoặc tải lại một tệp gốc (hóa đơn PDF/XML bạn đã tải lên) hoặc tệp kết quả trung gian (ảnh trang OCR, ảnh kết quả tra cứu...) do hệ thống sinh ra trong quá trình xử lý.
 
 - Tab **Thống kê**: Xem số file trong kỳ, tổng dung lượng, số file phát sinh hôm nay/tuần này, biểu đồ file mới theo ngày và theo trạng thái (Khởi tạo, Đã tải lên, Đã xóa, Đã hủy), cùng bảng các định dạng file phổ biến nhất (PDF, JPEG, XML...).
 
-![file-management-stats-scalecheck](/static/img/file-management-stats-scalecheck.png)
+![file-management-stats-Akabot Check](/static/img/file-management-stats-scalecheck.png)
 
 - Tab **Danh sách**: Tra cứu từng file theo tên, định dạng, mục đích (ví dụ tệp gốc dùng làm đầu vào pipeline, ảnh trang OCR, ảnh/tệp kết quả tra cứu), trạng thái, kích thước, doanh nghiệp và chi nhánh. Bấm biểu tượng tải xuống để lấy lại tệp gốc.
 
-![file-management-list-scalecheck](/static/img/file-management-list-scalecheck.png)
+![file-management-list-Akabot Check](/static/img/file-management-list-scalecheck.png)
 
 ---
 

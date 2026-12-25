@@ -1,0 +1,10 @@
+{
+  "label": "API",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Create and manage API keys, then send documents and read results from your own system."
+  }
+}

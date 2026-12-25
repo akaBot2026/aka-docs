@@ -1,10 +1,10 @@
 ---
 id: release-notes
-title: Release Notes
-sidebar_label: Release Notes
+title: Release notes
+sidebar_label: Release notes
 sidebar_position: 2
-description: What's new, improved, and fixed in each version of ScalePay.
-displayed_sidebar: scalePaySidebar
+description: What's new, improved, and fixed in each version of Akabot Pay.
+displayed_sidebar: autonomousPaymentAgentSidebar
 ---
 
-# ScalePay — Release Notes
+# Release notes
