@@ -26,7 +26,7 @@ Limits are the basis for the request's Remaining amount and Budget Check.
 
 ## Used in guides
 
-- [Akabot Pay](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
+- [Akabot Payment](../../overview.md) — Create, approve, and track payment requests; receive incoming invoices, reconcile documents, and manage budgets with an AI assistant.
 
 ## Before you start
 

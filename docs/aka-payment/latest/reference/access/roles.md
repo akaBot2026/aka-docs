@@ -1,6 +1,6 @@
 ---
 title: "User Roles and Permissions"
-description: "Akabot Pay has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do."
+description: "Akabot Payment has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do."
 id: roles
 sidebar_label: User Roles and Permissions
 sidebar_position: 2
@@ -9,14 +9,14 @@ displayed_sidebar: akaPaymentSidebar
 
 # User Roles and Permissions
 
-Akabot Pay has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do.
+Akabot Payment has three roles: Member, Operations, and Admin. Department Leads have additional permissions for their departments. The table below lists what each role can do.
 
 **Requirement level:** Required
 
 
 Each user has exactly one role, assigned by an administrator under **Administration → Users → Actions → Role** (see [Add or Invite a User](../../guides/admin/invite-user.md)):
 
-- **Member**: create and submit requests, approve requests when assigned, and work with invoices for their department. New users in Akabot Pay are Members (except the organization owner, who is always an Admin).
+- **Member**: create and submit requests, approve requests when assigned, and work with invoices for their department. New users in Akabot Payment are Members (except the organization owner, who is always an Admin).
 - **Operations**: all Member permissions, plus access to all requests and invoices, the ability to mark requests as paid, and the ability to manage configuration and budgets.
 - **Admin**: all Operations permissions, plus access to **Administration** (users, organization, approval groups, invoice sources, integrations, working hours, and AI settings).
 
@@ -86,7 +86,7 @@ Notes:
 
 - The organization owner is always an Admin; their role cannot be changed.
 - You cannot downgrade or deactivate the last active administrator (see [deletion and deactivation rules](../admin/directory-delete-guards.md)).
-- Access to Akabot Pay is determined by the ScaleX portal; roles, departments, and groups are managed in Akabot Pay.
+- Access to Akabot Payment is determined by the ScaleX portal; roles, departments, and groups are managed in Akabot Payment.
 - Actions outside a user's permissions are denied (403 error), and the corresponding menu item is hidden.
 
 

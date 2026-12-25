@@ -26,7 +26,7 @@ Look up requests you created by keyword, type, or date.
 
 ## Used in these guides
 
-- [Akabot Pay](../../overview.md) — Create, approve, and track payment requests; process incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
+- [Akabot Payment](../../overview.md) — Create, approve, and track payment requests; process incoming invoices, reconcile supporting documents, and manage budgets with an AI assistant.
 
 ## Steps
 
