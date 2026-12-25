@@ -1,6 +1,6 @@
 ---
 title: "APA pipeline"
-description: "An administrator wants to bring invoices from an Akabot Pay pipeline into Invoice Management using an API key, filtered by status in Akabot Pay."
+description: "An administrator wants to bring invoices from an Akabot Payment pipeline into Invoice Management using an API key, filtered by status in Akabot Pay."
 id: connect-apa
 sidebar_label: APA pipeline
 sidebar_position: 6
@@ -9,23 +9,23 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # APA pipeline
 
-An administrator wants to bring invoices from an Akabot Pay pipeline into Invoice Management using an API key, filtered by status in Akabot Pay.
+An administrator wants to bring invoices from an Akabot Payment pipeline into Invoice Management using an API key, filtered by status in Akabot Pay.
 
 **When to use:**
 
-- The company has processed invoices in Akabot Pay and wants to use them to create payment requests.
-- An administrator wants to bring invoices from an Akabot Pay pipeline into Invoice Management.
+- The company has processed invoices in Akabot Payment and wants to use them to create payment requests.
+- An administrator wants to bring invoices from an Akabot Payment pipeline into Invoice Management.
 
 **Required permission:** admin
 
-Each Akabot Pay account is an API key that reads one pipeline; the system checks periodically and receives invoices that match the selected statuses.
+Each Akabot Payment account is an API key that reads one pipeline; the system checks periodically and receives invoices that match the selected statuses.
 
 ## Steps
 
 1. In Akabot Pay, create an API key under **Organization** → **Integration Access**.
 2. Open **Administration** → **Invoice configuration** → **Incoming invoices**.
-3. On the **Akabot Pay account** card, turn on the switch if it is **Disabled**, select the **Sync frequency** (Every 5/15/30 minutes or Every hour; Real time is not available) and **Check on e-Invoice Portal** (this switch determines whether all Akabot Pay invoices are checked on the e-Invoice Portal), then click **Save changes** at the top of the page.
-4. Under **Akabot Pay account**, click **Add account**. The **Connect Akabot Pay** dialog opens. In **Receiving unit**, choose where invoices from this pipeline go:
+3. On the **Akabot Payment account** card, turn on the switch if it is **Disabled**, select the **Sync frequency** (Every 5/15/30 minutes or Every hour; Real time is not available) and **Check on e-Invoice Portal** (this switch determines whether all Akabot Payment invoices are checked on the e-Invoice Portal), then click **Save changes** at the top of the page.
+4. Under **Akabot Payment account**, click **Add account**. The **Connect Akabot Pay** dialog opens. In **Receiving unit**, choose where invoices from this pipeline go:
    - Leave it empty (**All units**): invoices go to **Unallocated** and are assigned to a unit manually; see [Invoice allocation](../invoices/allocate-unit.md).
    - Select one unit: invoices received through it go to that unit automatically.
 5. On the **Connect using API key** step, paste the **API key**, click **Load pipelines**, and wait for the message "This key can read N pipelines.".
@@ -35,10 +35,10 @@ Each Akabot Pay account is an API key that reads one pipeline; the system checks
 
 ## Troubleshooting
 
-- "Akabot Pay rejected this API key.": Create a new key in Akabot Pay. "This API key can't read any pipelines.": The key does not have permission to read any pipelines.
+- "Akabot Payment rejected this API key.": Create a new key in Akabot Pay. "This API key can't read any pipelines.": The key does not have permission to read any pipelines.
 - "Could not load pipelines" / "Could not add account": Try again later.
-- If an Akabot Pay invoice has already been extracted successfully, the Akabot Pay extraction result is used and the invoice is not read again; the Akabot Pay Validation status does not replace the check on the e-Invoice Portal.
-- Akabot Pay accounts cannot be edited after they are added (the row has only a **Remove** button); to change the key, pipeline, or statuses, remove the account and add it again. Removing an account stops invoices from arriving through that account; invoices already received are retained.
+- If an Akabot Payment invoice has already been extracted successfully, the Akabot Payment extraction result is used and the invoice is not read again; the Akabot Payment Validation status does not replace the check on the e-Invoice Portal.
+- Akabot Payment accounts cannot be edited after they are added (the row has only a **Remove** button); to change the key, pipeline, or statuses, remove the account and add it again. Removing an account stops invoices from arriving through that account; invoices already received are retained.
 
 ## Notes
 

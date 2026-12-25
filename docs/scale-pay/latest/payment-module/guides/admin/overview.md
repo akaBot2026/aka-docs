@@ -20,7 +20,7 @@ Manage users, organization structure, approval groups, working time and AI setti
 - [AI assistant access](enable-assistant-tools.md) — Administrators can enable the AI assistant for users and choose which tools (read files, look up information, draft, approve, and more) it can use.
 - [Skill management](manage-assistant-skill.md) — Administrators can add, edit, disable, or restore a skill (a /command) so the assistant follows company procedures.
 - [Assistant instructions](set-assistant-instructions.md) — An administrator wants to add organization-specific notes so the assistant uses the right names and tone and reminds users about policies.
-- [AI models](ai-models.md) — AI Settings has two independent models: the **Document processing model** (reads invoices, splits document bundles, checks reconciliation rules) and the **Assistant model** (answers in the assistant chat). Each can use Akabot Pay AI (recommended, no key required) or your organization's own AI provider, and the two can be different.
+- [AI models](ai-models.md) — AI Settings has two independent models: the **Document processing model** (reads invoices, splits document bundles, checks reconciliation rules) and the **Assistant model** (answers in the assistant chat). Each can use Akabot Payment AI (recommended, no key required) or your organization's own AI provider, and the two can be different.
 - [AI token usage](view-ai-usage.md) — Administrators can view AI token usage by day and user for document processing and the assistant.
 
 ## Deletion limits
