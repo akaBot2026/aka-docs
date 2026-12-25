@@ -9,7 +9,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Mô hình AI
 
-Cài đặt AI có hai mô hình độc lập: **Mô hình xử lý chứng từ** (đọc hóa đơn, tách bộ chứng từ, kiểm tra quy tắc đối soát) và **Mô hình trợ lý** (trả lời trong khung chat trợ lý). Mỗi mô hình có thể dùng Akabot Pay AI (khuyến nghị, không cần key) hoặc nhà cung cấp AI riêng của tổ chức, và hai mô hình có thể khác nhau.
+Cài đặt AI có hai mô hình độc lập: **Mô hình xử lý chứng từ** (đọc hóa đơn, tách bộ chứng từ, kiểm tra quy tắc đối soát) và **Mô hình trợ lý** (trả lời trong khung chat trợ lý). Mỗi mô hình có thể dùng Akabot Payment AI (khuyến nghị, không cần key) hoặc nhà cung cấp AI riêng của tổ chức, và hai mô hình có thể khác nhau.
 
 **Khi nào sử dụng:**
 
@@ -27,7 +27,7 @@ Cài đặt AI có hai mô hình độc lập: **Mô hình xử lý chứng từ
 
 ## Chọn mô hình chứng từ
 
-Quản trị viên muốn chọn mô hình AI đọc hóa đơn, tách bộ chứng từ và kiểm tra quy tắc đối soát: Akabot Pay AI hoặc tài khoản AI của công ty.
+Quản trị viên muốn chọn mô hình AI đọc hóa đơn, tách bộ chứng từ và kiểm tra quy tắc đối soát: Akabot Payment AI hoặc tài khoản AI của công ty.
 
 Mô hình này chạy mọi việc AI trên chứng từ (đọc hóa đơn, tách bộ chứng từ, đối soát); mô hình của trợ lý chat đặt riêng.
 
@@ -35,9 +35,9 @@ Mô hình này chạy mọi việc AI trên chứng từ (đọc hóa đơn, tá
 
 1. Ở thanh bên, mục **Quản trị**, mở **Cài đặt AI** (chỉ quản trị viên, trên máy tính) và chọn tab **Xử lý chứng từ** (1).
 
-   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Xử lý chứng từ; thẻ Mô hình xử lý chứng từ với (2) hai lựa chọn Akabot Pay AI (Khuyến nghị) và Nhà cung cấp AI của bạn, nút Lưu](/static/img/set-document-model-payment-module.webp)
+   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Xử lý chứng từ; thẻ Mô hình xử lý chứng từ với (2) hai lựa chọn Akabot Payment AI (Khuyến nghị) và Nhà cung cấp AI của bạn, nút Lưu](/static/img/set-document-model-payment-module.webp)
 
-2. Ở thẻ **Mô hình xử lý chứng từ**, chọn **Akabot Pay AI** (khuyến nghị, không cần key) hoặc **Nhà cung cấp AI của bạn** (2).
+2. Ở thẻ **Mô hình xử lý chứng từ**, chọn **Akabot Payment AI** (khuyến nghị, không cần key) hoặc **Nhà cung cấp AI của bạn** (2).
 
 3. Nếu chọn nhà cung cấp riêng: chọn **Nhà cung cấp** (OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Qwen), chọn hoặc nhập mã ở ô **Mô hình** (mô hình phải đọc được ảnh) và nhập **API key**; chỉ dùng **Nâng cao** → **Base URL** cho máy chủ tương thích OpenAI hoặc proxy.
 
@@ -57,9 +57,9 @@ Mô hình của trợ lý độc lập với mô hình xử lý chứng từ; m�
 
 1. Ở thanh bên, mục **Quản trị**, mở **Cài đặt AI** (chỉ quản trị viên, trên máy tính) và chọn tab **Trợ lý** (1).
 
-   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Trợ lý; thẻ Mô hình của trợ lý với (2) hai lựa chọn Akabot Pay AI (Khuyên dùng) và Nhà cung cấp AI của bạn, nút Lưu; bên dưới là các mục Hướng dẫn cho trợ lý và Cách hiển thị trợ lý](/static/img/set-assistant-model-payment-module.webp)
+   ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Trợ lý; thẻ Mô hình của trợ lý với (2) hai lựa chọn Akabot Payment AI (Khuyên dùng) và Nhà cung cấp AI của bạn, nút Lưu; bên dưới là các mục Hướng dẫn cho trợ lý và Cách hiển thị trợ lý](/static/img/set-assistant-model-payment-module.webp)
 
-2. Ở thẻ **Mô hình của trợ lý** (có thể khác với AI xử lý chứng từ), chọn **Akabot Pay AI** (khuyên dùng) hoặc **Nhà cung cấp AI của bạn** (2).
+2. Ở thẻ **Mô hình của trợ lý** (có thể khác với AI xử lý chứng từ), chọn **Akabot Payment AI** (khuyên dùng) hoặc **Nhà cung cấp AI của bạn** (2).
 
 3. Nếu chọn nhà cung cấp riêng: chọn **Nhà cung cấp**, chọn hoặc nhập **Mô hình** (phải gọi được công cụ) và nhập **API key**. Muốn đổi **Mức độ suy nghĩ** (Mặc định (theo nhà cung cấp), Thấp, Trung bình, Cao) thì mở **Nâng cao**; mục này chỉ có với OpenAI không đặt Base URL, Anthropic và Google Gemini.
 
@@ -71,11 +71,11 @@ Mô hình của trợ lý độc lập với mô hình xử lý chứng từ; m�
 
 ## Mô hình AI riêng
 
-Mô hình riêng phải qua kiểm tra mới được áp dụng; key không hiển thị lại; nhà cung cấp lỗi thì tính năng AI dừng, không tự chuyển sang Akabot Pay AI.
+Mô hình riêng phải qua kiểm tra mới được áp dụng; key không hiển thị lại; nhà cung cấp lỗi thì tính năng AI dừng, không tự chuyển sang Akabot Payment AI.
 
 Áp dụng cho "Nhà cung cấp AI của bạn" ở cả **Mô hình xử lý chứng từ** và **Mô hình của trợ lý** (Cài đặt AI). Hai mô hình đặt riêng, có thể khác nhau.
 
-- **Không tự chuyển sang Akabot Pay AI**: nếu nhà cung cấp gặp sự cố hoặc từ chối key, các tính năng AI dừng cho tới khi được khắc phục (đọc hóa đơn, tách bộ chứng từ, đối soát; hoặc khung chat của trợ lý).
+- **Không tự chuyển sang Akabot Payment AI**: nếu nhà cung cấp gặp sự cố hoặc từ chối key, các tính năng AI dừng cho tới khi được khắc phục (đọc hóa đơn, tách bộ chứng từ, đối soát; hoặc khung chat của trợ lý).
 - **Kiểm tra trước khi áp dụng**: bấm **Lưu** là chạy kiểm tra. Mô hình xử lý chứng từ phải qua **Kết nối**, **Đọc ảnh** và **Trả lời có cấu trúc** (có thể mất một đến hai phút); mô hình của trợ lý phải gọi được công cụ. Không qua thì mô hình đang dùng vẫn được giữ và trang ghi lý do (key bị từ chối, mã mô hình không tồn tại, hết hạn mức, không kết nối được…).
 - **API key**: được mã hóa trước khi lưu, không ai đọc lại được, kể cả quản trị viên. Khi đã có key, trang chỉ ghi "Đã lưu một key"; để trống ô key là giữ key cũ, chỉ nhập khi muốn thay.
 - **Base URL** (mục Nâng cao): chỉ dùng cho điểm cuối (endpoint) tương thích OpenAI hoặc máy chủ proxy, phải là HTTPS; PDF được gửi tới đó dưới dạng ảnh từng trang.

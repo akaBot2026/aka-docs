@@ -1,6 +1,6 @@
 ---
 title: "Pipeline APA"
-description: "Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Pay vào Quản lý hóa đơn bằng API key, lọc theo trạng thái trong Akabot Pay."
+description: "Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Payment vào Quản lý hóa đơn bằng API key, lọc theo trạng thái trong Akabot Pay."
 id: connect-apa
 sidebar_label: Pipeline APA
 sidebar_position: 6
@@ -9,16 +9,16 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Pipeline APA
 
-Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Pay vào Quản lý hóa đơn bằng API key, lọc theo trạng thái trong Akabot Pay.
+Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Payment vào Quản lý hóa đơn bằng API key, lọc theo trạng thái trong Akabot Pay.
 
 **Khi nào sử dụng:**
 
-- Công ty đã xử lý hóa đơn trong Akabot Pay và muốn dùng chúng để lập đề nghị thanh toán.
-- Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Pay vào Quản lý hóa đơn.
+- Công ty đã xử lý hóa đơn trong Akabot Payment và muốn dùng chúng để lập đề nghị thanh toán.
+- Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Payment vào Quản lý hóa đơn.
 
 **Quyền cần có:** admin
 
-Mỗi tài khoản Akabot Pay là một API key đọc một pipeline; hệ thống kiểm tra định kỳ và nhận hóa đơn khớp các trạng thái đã chọn.
+Mỗi tài khoản Akabot Payment là một API key đọc một pipeline; hệ thống kiểm tra định kỳ và nhận hóa đơn khớp các trạng thái đã chọn.
 
 ## Các bước
 
@@ -35,10 +35,10 @@ Mỗi tài khoản Akabot Pay là một API key đọc một pipeline; hệ th�
 
 ## Khắc phục sự cố
 
-- "Akabot Pay từ chối API key này.": tạo lại key trong Akabot Pay. "API key này không đọc được pipeline nào.": key không có quyền đọc pipeline nào.
+- "Akabot Payment từ chối API key này.": tạo lại key trong Akabot Pay. "API key này không đọc được pipeline nào.": key không có quyền đọc pipeline nào.
 - "Không tải được pipeline" / "Không thêm được tài khoản": thử lại sau.
-- Hóa đơn Akabot Pay đã trích xuất đạt thì dùng kết quả đọc của Akabot Pay, không đọc lại; trạng thái Xác thực của Akabot Pay không thay cho kiểm tra trên Cổng HĐĐT.
-- Tài khoản Akabot Pay không sửa được sau khi thêm (dòng chỉ có nút **Gỡ**); muốn đổi key, pipeline hay trạng thái thì gỡ rồi thêm lại. Gỡ tài khoản: hóa đơn sẽ không còn về từ tài khoản đó; hóa đơn đã nhận vẫn được giữ.
+- Hóa đơn Akabot Payment đã trích xuất đạt thì dùng kết quả đọc của Akabot Pay, không đọc lại; trạng thái Xác thực của Akabot Payment không thay cho kiểm tra trên Cổng HĐĐT.
+- Tài khoản Akabot Payment không sửa được sau khi thêm (dòng chỉ có nút **Gỡ**); muốn đổi key, pipeline hay trạng thái thì gỡ rồi thêm lại. Gỡ tài khoản: hóa đơn sẽ không còn về từ tài khoản đó; hóa đơn đã nhận vẫn được giữ.
 
 ## Lưu ý
 
