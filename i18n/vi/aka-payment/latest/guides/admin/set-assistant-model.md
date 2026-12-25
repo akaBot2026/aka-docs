@@ -23,15 +23,15 @@ Mô hình của trợ lý độc lập với mô hình xử lý chứng từ; m�
 
 ## Các cách thực hiện
 
-- [Chọn mô hình AI cho trợ lý](how-to/set-assistant-model.md) — Ở Cài đặt AI, tab Trợ lý, thẻ Mô hình của trợ lý, chọn Akabot Pay AI hoặc nhà cung cấp riêng, đặt Mức độ suy nghĩ nếu có, rồi bấm Lưu.
+- [Chọn mô hình AI cho trợ lý](how-to/set-assistant-model.md) — Ở Cài đặt AI, tab Trợ lý, thẻ Mô hình của trợ lý, chọn Akabot Payment AI hoặc nhà cung cấp riêng, đặt Mức độ suy nghĩ nếu có, rồi bấm Lưu.
 
 ## Xem thêm
 
-- [Chọn AI đọc hóa đơn và xử lý chứng từ](set-document-model.md) — Quản trị viên muốn chọn mô hình AI đọc hóa đơn, tách bộ chứng từ và kiểm tra quy tắc đối soát: Akabot Pay AI hoặc tài khoản AI của công ty.
+- [Chọn AI đọc hóa đơn và xử lý chứng từ](set-document-model.md) — Quản trị viên muốn chọn mô hình AI đọc hóa đơn, tách bộ chứng từ và kiểm tra quy tắc đối soát: Akabot Payment AI hoặc tài khoản AI của công ty.
 
 ## Được dùng trong các hướng dẫn
 
-- [Chọn AI đọc hóa đơn và xử lý chứng từ](set-document-model.md) — Quản trị viên muốn chọn mô hình AI đọc hóa đơn, tách bộ chứng từ và kiểm tra quy tắc đối soát: Akabot Pay AI hoặc tài khoản AI của công ty.
+- [Chọn AI đọc hóa đơn và xử lý chứng từ](set-document-model.md) — Quản trị viên muốn chọn mô hình AI đọc hóa đơn, tách bộ chứng từ và kiểm tra quy tắc đối soát: Akabot Payment AI hoặc tài khoản AI của công ty.
 
 ## Các bước
 
@@ -39,15 +39,15 @@ Mô hình của trợ lý độc lập với mô hình xử lý chứng từ; m�
 
 1. [Chọn mô hình AI cho trợ lý](how-to/set-assistant-model.md)
    1. Ở thanh bên, mục **Quản trị**, mở **Cài đặt AI** (chỉ quản trị viên, trên máy tính) và chọn tab **Trợ lý** (1).
-      ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Trợ lý; thẻ Mô hình của trợ lý với (2) hai lựa chọn Akabot Pay AI (Khuyên dùng) và Nhà cung cấp AI của bạn, nút Lưu; bên dưới là các mục Hướng dẫn cho trợ lý và Cách hiển thị trợ lý](/static/img/set-assistant-model.webp)
-   2. Ở thẻ **Mô hình của trợ lý** (có thể khác với AI xử lý chứng từ), chọn **Akabot Pay AI** (khuyên dùng) hoặc **Nhà cung cấp AI của bạn** (2).
+      ![Trang Cài đặt AI: (1) mục Cài đặt AI ở thanh bên và tab Trợ lý; thẻ Mô hình của trợ lý với (2) hai lựa chọn Akabot Payment AI (Khuyên dùng) và Nhà cung cấp AI của bạn, nút Lưu; bên dưới là các mục Hướng dẫn cho trợ lý và Cách hiển thị trợ lý](/static/img/set-assistant-model.webp)
+   2. Ở thẻ **Mô hình của trợ lý** (có thể khác với AI xử lý chứng từ), chọn **Akabot Payment AI** (khuyên dùng) hoặc **Nhà cung cấp AI của bạn** (2).
    3. Nếu chọn nhà cung cấp riêng: chọn **Nhà cung cấp**, chọn hoặc nhập **Mô hình** (phải gọi được công cụ) và nhập **API key**. Muốn đổi **Mức độ suy nghĩ** (Mặc định (theo nhà cung cấp), Thấp, Trung bình, Cao) thì mở **Nâng cao**; mục này chỉ có với OpenAI không đặt Base URL, Anthropic và Google Gemini.
    4. Bấm **Lưu**. Với nhà cung cấp riêng, nút hiện "Đang kiểm tra mô hình…"; mô hình chỉ được lưu khi qua kiểm tra.
 
 ## Lưu ý
 
 - **[Khi tổ chức dùng mô hình AI riêng](../../reference/ai/own-model.md)**\
-  Mô hình riêng phải qua kiểm tra mới được áp dụng; key không hiển thị lại; nhà cung cấp lỗi thì tính năng AI dừng, không tự chuyển sang Akabot Pay AI.
+  Mô hình riêng phải qua kiểm tra mới được áp dụng; key không hiển thị lại; nhà cung cấp lỗi thì tính năng AI dừng, không tự chuyển sang Akabot Payment AI.
 
 ## Nếu có sự cố
 

@@ -12,7 +12,7 @@ displayed_sidebar: akaPaymentSidebar
 View the admin section.
 
 - [Enable the AI assistant and choose what it can do](enable-assistant-tools.md)
-- [Invite a new user to Akabot Pay](invite-user.md)
+- [Invite a new user to Akabot Payment](invite-user.md)
 - [Manage approver groups](manage-approval-group.md)
 - [Manage AI assistant skills](manage-assistant-skill.md)
 - [Edit the organizational structure](manage-organization.md)

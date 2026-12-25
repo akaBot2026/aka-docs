@@ -16,7 +16,7 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
 - **[Cannot delete or disable while still in use](../../../reference/admin/directory-delete-guards.md)**\
   Units with child units, members, requests, or allocations cannot be deleted; groups with members or currently used by a request type cannot be deleted.
 - **[User roles and permissions](../../../reference/access/roles.md)**\
-  Akabot Pay has three roles: Member, Operator, and Administrator. Unit heads have additional permissions over their unit. The table below lists what each role can do.
+  Akabot Payment has three roles: Member, Operator, and Administrator. Unit heads have additional permissions over their unit. The table below lists what each role can do.
 
 
 ## Steps
@@ -26,12 +26,12 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
    ![Users page: (1) Users in the sidebar, (2) Add user button, (3) Invite button; Name, Status, Last activity, Unit table](/static/img/invite-user-list.webp)
 
 2. To add one user: click **Add user** (2), enter an email, then click **Next** (2). Follow the result of the check:
-   - Already an Akabot Pay user: no need to add them again.
-   - Already a company member: click **Add**; they get access to Akabot Pay immediately, and no email is sent.
+   - Already an Akabot Payment user: no need to add them again.
+   - Already a company member: click **Add**; they get access to Akabot Payment immediately, and no email is sent.
    - Has an account but isn't in the company: click **Send invitation**; they receive an email and join after accepting.
    - Doesn't have an account: enter **First name**, **Last name**, and **Temporary password** (at least 6 characters; they change the password when they first sign in), then click **Create account**; copy the password immediately because it is shown only once.
 
-   ![Add user to Akabot Pay dialog: (2) Email field and Next button](/static/img/invite-user-dialog.webp)
+   ![Add user to Akabot Payment dialog: (2) Email field and Next button](/static/img/invite-user-dialog.webp)
 
 3. To invite multiple people: click **Invite** (3), enter each email (press Enter to add an email), select a **Role** (Member by default), then click **Save**; the page displays "Users invited," and they set their own password the first time they sign in. Invited users receive an email and join using Join company from the invitation (akabot-identity).
 4. For a pending row, use **Resend invitation** or **Revoke invitation**.
@@ -49,4 +49,4 @@ In Users, click Add user (verify each email) or Invite (multiple emails with the
 
 ## Used in these guides
 
-- [Invite a new user to Akabot Pay](../invite-user.md) — For administrators who want to give a colleague access to Akabot Pay.
+- [Invite a new user to Akabot Payment](../invite-user.md) — For administrators who want to give a colleague access to Akabot Payment.
