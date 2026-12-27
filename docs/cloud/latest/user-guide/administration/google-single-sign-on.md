@@ -20,7 +20,7 @@ You work in three places:
 | 3 | Configure Google Auth Platform | Google Cloud console |
 | 4 | Create the OAuth client | Google Cloud console |
 | 5 | Enter the Google details and turn on sign-in | Akabot Cloud |
-| 6 | Test the sign-in | Akabot Cloud sign-in page |
+| 6 | Invite a test user and test the sign-in | Akabot Cloud |
 | 7 | Optional: require single sign-on | Akabot Cloud |
 
 ## Before you start
@@ -33,7 +33,7 @@ You work in three places:
 Personal Google accounts (gmail.com and googlemail.com) cannot use single sign-on.
 
 :::important
-Every Google account in the domains that you select can sign in without an invitation. Akabot Cloud creates the user at the first sign-in. Choose the default groups with care (see [Step 5](#step-5-enter-the-google-details-and-turn-on-sign-in)).
+A company Google account is not enough to open your company in Akabot Cloud. **Invite each person first.** The person must click **Join company** in the invitation email, and can then sign in with Google. A person in the same domain who is not invited cannot open your company. People who are already in your company do not need a new invitation.
 :::
 
 ## Step 1: Verify your email domain
@@ -136,7 +136,7 @@ Always copy the address from the dialog. Each company has its own Redirect URI.
 
 With **Internal**, only accounts in your Google organization can sign in. If you cannot select **Internal**, the project is not in an organization. Create the project again in the organization of your company.
 
-Akabot Cloud asks Google only for the basic scopes `openid`, `profile` and `email`. You do not need to turn on any Google API.
+Akabot Cloud asks Google only for the basic scopes `openid`, `profile` and `email`.
 
 ## Step 4: Create the OAuth client
 
@@ -164,22 +164,18 @@ Google can take from 5 minutes to a few hours to apply a new redirect URI.
 
 ### If your company restricts access to Google accounts
 
-Skip this part if your company does not restrict which apps can access Google accounts. Otherwise, ask a Google Workspace administrator to allow the app:
+Do this only if Google shows a message that an administrator blocked the app. A Google Workspace administrator can allow it:
 
 1. Open [Google Admin console](https://admin.google.com/).
 2. Go to **Security → Access and data control → API controls**.
-3. Do one of these:
-   - Turn on the setting that trusts internal apps.
-   - Open **Manage App Access**, find the app by its client ID, and allow it.
-
-Google can take up to 24 hours to apply the change.
+3. Click **Manage App Access**, find the app by its client ID, and allow it.
 
 ## Step 5: Enter the Google details and turn on sign-in
 
 1. Go back to the **Sign in with Google** dialog in Akabot Cloud.
 2. In **Client ID** ② and **Client secret** ③, paste the values from Step 4.
 3. In **Google Workspace domains** ④, select one or more verified domains.
-4. Optional: in **Default groups** ⑤, select the groups that new users join at their first sign-in.
+4. Optional: in **Default groups** ⑤, select groups. They do not apply to people that you invite (see [How new users get their first access](#how-new-users-get-their-first-access)).
 5. Keep **Show the button on the sign-in page** ⑥ selected.
 6. Click **Save** ⑦.
 
@@ -191,35 +187,43 @@ Google can take up to 24 hours to apply the change.
 
 ### How new users get their first access
 
-Select groups that give only the access that new users need. You cannot select the **System Administrators** group.
+Single sign-on confirms who a person is. It does not add the person to your company. A new user gets access in this order:
 
-If **Default groups** is empty, a new user gets:
+1. You invite the person and select the roles and groups in the invitation. See [Invite a new user](./users.md#invite-a-new-user).
+2. The person clicks **Join company** in the invitation email.
+3. The person signs in with Google and gets the roles and groups of the invitation.
 
-1. The **First sign-in default group**, if you set one at the bottom of the **Single sign-on** tab.
-2. Otherwise, the role **Automation User** in the root organizational unit.
+**Default groups** and **First sign-in default group** do not change the access of an invited person. You can leave them empty.
+
+:::note
+Invite people after Google shows the status **Active**. The invitation then asks them to sign in with Google, and they do not create a password.
+:::
 
 ## Step 6: Test the sign-in
 
 Stay signed in as an administrator and test in a private browser window. If something is wrong, you can still change the settings.
 
-1. In a private window, open the Akabot Cloud address of your company.
-2. Click **Sign in with Google** ①.
+1. Invite your test account, as described in [Invite a new user](./users.md#invite-a-new-user). If the account is already a user of your company, skip steps 1 and 2.
+2. Open the invitation email of the test account in a private window and click **Join company**.
+3. In the private window, open the Akabot Cloud address of your company.
+4. Click **Sign in with Google** ①.
 
    ![Akabot Cloud sign-in page with the Sign in with Google button](/static/img/cloud/user-guide/2-9-google-sso-sign-in-page.png)
 
-3. On the Google page, sign in with your test account.
+5. On the Google page, sign in with your test account.
 
    ![Google sign-in page that opens from Akabot Cloud](/static/img/cloud/user-guide/2-9-google-sso-google-page.png)
 
-4. In the administrator window, go to **Administration → Accounts & groups → Users** and open the new user. Check the name, the email, the sign-in source and the groups.
+6. In the administrator window, go to **Administration → Accounts & groups → Users** and open the test user. Check the name, the email, the sign-in source, the roles and the groups.
 
 Also test these cases:
 
 | Who signs in | Expected result |
 | --- | --- |
-| A person who already has an Akabot Cloud user with the same email | The person signs in as that user and keeps the same roles and groups. |
+| A company account that you did not invite | The person cannot open your company. |
+| A person who is already a user of your company with the same email | The person signs in as that user and keeps the same roles and groups. |
 | A personal gmail.com account | The sign-in is refused. |
-| One account from each domain, if you selected several | Each account can sign in. |
+| One invited account from each domain, if you selected several | Each account can sign in. |
 
 ## Step 7: Require single sign-on (optional)
 
@@ -244,18 +248,18 @@ After this change:
 
 - **Name and email:** Akabot Cloud updates them from Google at each sign-in. Users cannot change them in Akabot Cloud.
 - **Multi-factor authentication:** Akabot Cloud does not ask for a second factor after a Google sign-in. Turn on 2-Step Verification in Google Workspace.
-- **Invitations:** a person that you invite from a single sign-on domain joins your company and signs in with Google. The person does not create a password.
+- **New people:** invite each person, also when the person has a company Google account. The person clicks **Join company** in the email and signs in with Google, without a password.
 - **People who leave:** suspend the Google account and also deactivate the user in Akabot Cloud. A person who still has an Akabot password can sign in with it, unless you require single sign-on.
 
 ### Change the client secret
 
-1. In **Google Auth Platform → Clients**, open the client and click **Add secret**.
+1. In **Google Auth Platform → Clients**, open the client and click **Add Secret**.
 2. In Akabot Cloud, in the row **Google**, click **⋯**, then click **Edit**. Paste the new secret and click **Save**. If you leave the field empty, the old secret stays.
 3. Test the sign-in in a private window.
-4. In Google, disable the old secret. Test again, then delete the old secret.
+4. In Google, click **Disable** for the old secret. Test again, then delete the old secret. You cannot undo the deletion.
 
 :::note
-Google deletes OAuth clients that nobody uses for six months. Google sends an email 30 days before, so use a contact email that someone reads.
+Google deletes OAuth clients that are not used for six months. Google sends an email 30 days before, so keep the **Contact information** in Google Auth Platform up to date. You can restore a deleted client within 30 days.
 :::
 
 ### Turn off or remove Google sign-in
@@ -293,7 +297,8 @@ To delete a verified domain, first turn off Google sign-in or remove the domain 
 | Google says that an administrator blocked the app. | Your company restricts access to Google accounts. | See [If your company restricts access to Google accounts](#if-your-company-restricts-access-to-google-accounts). |
 | Akabot Cloud says that your company does not allow this account. | The email is not in a selected, verified domain. | Use a company email, or verify and select the domain. |
 | The **Sign in with Google** button does not show. | Google sign-in is off, the address is not the address of your company, or the email that you typed is not in a domain of your company. | Check the status of the row **Google**, the address and the email. |
-| The user signs in but cannot see the expected services. | The default groups do not give enough access. | Add the user to the correct group. |
+| Google accepts the account, but the person cannot open your company. | The person is not invited, or did not click **Join company** in the invitation email. | Invite the person, or send the invitation again. Ask the person to click **Join company**, then sign in with Google. |
+| The user signs in but cannot see the expected services. | The roles and groups of the user do not give enough access. | Give the user the correct role or group. |
 
 When you contact Akabot support, send the time of the error, the email of the user, a screenshot of the message and the client ID. Never send the client secret.
 

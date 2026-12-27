@@ -88,7 +88,7 @@ Before you start, register an app in Microsoft Entra ID (Azure portal → App re
 3. Copy the **Redirect URI** ①. Add it as a Web redirect URI of the app registration in Entra ID.
 4. In **Application (client) ID** ② and **Client secret** ③, type the values of the app registration.
 5. In **Directory (tenant) ID** ④, type the tenant ID or a verified domain, for example company.onmicrosoft.com. Only accounts of this tenant can sign in.
-6. Optional: in **Default groups** ⑤, select the groups that new users join at first sign-in. If empty, new users get the **First sign-in default group**, or **Automation User** in the root unit.
+6. Optional: in **Default groups** ⑤, select groups. They do not apply to people that you invite, who get the roles and groups of the invitation.
 7. Keep **Show the button on the sign-in page** ⑥ selected.
 8. Click **Save** ⑦.
 
@@ -104,14 +104,14 @@ Before you start, create an OAuth client ID of type Web application in Google Cl
 2. Copy the **Redirect URI** ①. Add it to the Authorized redirect URIs of the OAuth client.
 3. In **Client ID** ② and **Client secret** ③, type the values of the OAuth client.
 4. In **Google Workspace domains** ④, select your verified domain.
-5. Optional: in **Default groups** ⑤, select the groups for new users.
+5. Optional: in **Default groups** ⑤, select groups. They do not apply to people that you invite, who get the roles and groups of the invitation.
 6. Keep **Show the button on the sign-in page** ⑥ selected.
 7. Click **Save** ⑦.
 
    ![Sign in with Google dialog: redirect URI, client ID, client secret, Google Workspace domain, default groups and Save](/static/img/cloud/user-guide/2-9-sso-google.webp)
 
 :::note
-A user whose email is already a user in Akabot Cloud signs in as that user. Other accounts of the company get a new user at their first sign-in.
+A company Microsoft or Google account is not enough to open your company. [Invite each person](./users.md#invite-a-new-user) first. The person clicks **Join company** in the invitation email, then signs in and gets the roles and groups of the invitation. A user who is already in your company signs in as the same user.
 :::
 
 ## Turn on the IP allowlist
