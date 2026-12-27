@@ -43,6 +43,8 @@ Use this task to add many users at one time.
 
    ![Import users from CSV dialog: file rule, Download template, Choose file and Import](/static/img/cloud/user-guide/2-1-import-csv.webp)
 
+To invite many users with an Excel file, and to create an activation link for each user, see [Import users from an Excel file](./import-users-from-excel.md).
+
 ## Invite a new user
 
 1. On the **Users** tab, click **Invite user**.
@@ -112,7 +114,7 @@ Use this task when a person moves to a new team or needs more rights.
 
 ## Understand inherited roles and group roles
 
-- A role marked **· Inherited** comes from a parent unit. An Organization Unit Administrator of a unit also manages all its sub-units.
+- A role marked **· Inherited** comes from a parent unit. An Organizational Unit Administrator of a unit also manages all its sub-units.
 - A role that a person gets from a group is changed on the group, not on the person. See [Groups](./groups.md).
 
 ## Related topics
