@@ -11,6 +11,10 @@ displayed_sidebar: cloudSidebar
 
 Akabot Cloud sends invitations and notifications through your mail server. Set up the SMTP server and the sender here so that users receive these emails.
 
+:::note
+If your company uses Google Workspace, you can send these emails from a Gmail mailbox of your company, without its password. See [Send emails with Google Workspace](./google-email-sender.md).
+:::
+
 ## Set up the mail server
 
 1. In **Administration**, click **Email**.
@@ -39,4 +43,5 @@ Akabot Cloud sends invitations and notifications through your mail server. Set u
 
 ## Related topics
 
+- [Send emails with Google Workspace](./google-email-sender.md)
 - [Users](./users.md)
