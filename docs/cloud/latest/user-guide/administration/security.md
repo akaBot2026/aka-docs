@@ -70,7 +70,7 @@ The **First sign-in default group** ⑥ section sets the fallback group that a u
 1. On the **Single sign-on** tab, click **Add domain** ⑤ in the message or in **Verified domains**.
 2. In the **Add domain** dialog, in **Domain** ①, type the part of the email address after @, for example **fpt.com**.
 3. Click **Add** ②.
-4. Verify the domain with a DNS record.
+4. Verify the domain with a DNS record. For the steps, see [Verify your email domain](./google-single-sign-on.md#step-1-verify-your-email-domain).
 
    ![Add domain dialog with the Domain field and the Add button](/static/img/cloud/user-guide/2-9-add-domain.webp)
 
@@ -96,7 +96,9 @@ Before you start, register an app in Microsoft Entra ID (Azure portal → App re
 
 ## Set up Google sign-in
 
-Before you start, create an OAuth client ID of type Web application in Google Cloud console (APIs & Services → Credentials). Verify your email domain first (see [Add and verify an email domain](#add-and-verify-an-email-domain)).
+For the full procedure, including the steps in Google Cloud console, see [Set up single sign-on with Google Workspace](./google-single-sign-on.md).
+
+Before you start, create an OAuth client ID of type Web application in Google Cloud console (Google Auth Platform → Clients). Verify your email domain first (see [Add and verify an email domain](#add-and-verify-an-email-domain)).
 
 1. In the row **Google**, click **⋯**, then click **Set up**.
 2. Copy the **Redirect URI** ①. Add it to the Authorized redirect URIs of the OAuth client.
@@ -128,6 +130,7 @@ If you block your own IP address, you cannot sign in. Add your IP address first.
 
 ## Related topics
 
+- [Set up single sign-on with Google Workspace](./google-single-sign-on.md)
 - [Users](./users.md)
 - [Groups](./groups.md)
 - [Your account](../getting-started/your-account.md)
