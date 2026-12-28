@@ -58,7 +58,7 @@ A group gives the same roles to many users. Members get the roles of the group a
 ## Give a group a role in one more unit
 
 1. Open the group and click the **Access** tab ①.
-2. Click **Grant access** ② and follow the same steps as for a user. See [Give an existing user a new role](./users.md#give-an-existing-user-a-new-role).
+2. Click **Grant access** ② and follow the same steps as for a user. See [Give a role to an existing user](./users.md#give-a-role-to-an-existing-user).
 
    ![Group details, Access tab with Grant access and row actions](/static/img/cloud/user-guide/2-2-group-detail-access.webp)
 

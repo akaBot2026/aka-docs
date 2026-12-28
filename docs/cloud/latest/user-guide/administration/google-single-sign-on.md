@@ -33,7 +33,7 @@ You work in three places:
 Personal Google accounts (gmail.com and googlemail.com) cannot use single sign-on.
 
 :::important
-A company Google account is not enough to open your company in Akabot Cloud. **Invite each person first.** The person must click **Join company** in the invitation email, and can then sign in with Google. A person in the same domain who is not invited cannot open your company. People who are already in your company do not need a new invitation.
+A company Google account is not enough to open your company in Akabot Cloud. **Invite each person first.** You can invite one person, a few people, or many people at one time. See [Invite users by email](./invite-users-by-email.md) and [Invite users with links](./invite-users-with-links.md). The person must click **Join company** in the invitation email (or open the join link, if you invited with a link), and can then sign in with Google. A person in the same domain who is not invited cannot open your company. People who are already in your company do not need a new invitation.
 :::
 
 ## Step 1: Verify your email domain
@@ -189,7 +189,7 @@ Do this only if Google shows a message that an administrator blocked the app. A 
 
 Single sign-on confirms who a person is. It does not add the person to your company. A new user gets access in this order:
 
-1. You invite the person and select the roles and groups in the invitation. See [Invite a new user](./users.md#invite-a-new-user).
+1. You invite the person and select the roles and groups in the invitation. See [Invite a user](./users.md#invite-a-user).
 2. The person clicks **Join company** in the invitation email.
 3. The person signs in with Google and gets the roles and groups of the invitation.
 
@@ -203,7 +203,7 @@ Invite people after Google shows the status **Active**. The invitation then asks
 
 Stay signed in as an administrator and test in a private browser window. If something is wrong, you can still change the settings.
 
-1. Invite your test account, as described in [Invite a new user](./users.md#invite-a-new-user). If the account is already a user of your company, skip steps 1 and 2.
+1. Invite your test account, as described in [Invite a user](./users.md#invite-a-user). If the account is already a user of your company, skip steps 1 and 2.
 2. Open the invitation email of the test account in a private window and click **Join company**.
 3. In the private window, open the Akabot Cloud address of your company.
 4. Click **Sign in with Google** ①.

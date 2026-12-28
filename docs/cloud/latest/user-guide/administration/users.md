@@ -3,122 +3,143 @@ id: users
 title: "Users"
 sidebar_label: "Users"
 sidebar_position: 1
-description: "Invite people to Akabot Cloud, give them roles in organizational units, and manage their access."
+description: "Find users, invite users to Akabot Cloud, and change the roles of existing users."
 displayed_sidebar: cloudSidebar
 ---
 
 # Users
 
-Users are the people who sign in to Akabot Cloud. Their access comes from roles and organizational units. Use this page to invite new users and to change the roles of existing users.
+This page explains how to find users, how to invite users to Akabot Cloud, and how to change what each user can do.
+
+## What do you want to do?
+
+| Task | Go to |
+| --- | --- |
+| Find a user or check the status of a user | [Find a user](#find-a-user) |
+| Invite users by email | [Invite users by email](./invite-users-by-email.md) |
+| Invite users with links | [Invite users with links](./invite-users-with-links.md) |
+| Invite many users with an Excel file | [By email](./invite-users-by-email.md#invite-many-users) or [with links](./invite-users-with-links.md#invite-many-users) |
+| Send a new link, or cancel an invitation | [Fix a problem with an invitation](#fix-a-problem-with-an-invitation) |
+| Give a user one more role | [Give a role to an existing user](#give-a-role-to-an-existing-user) |
+| Take a role away from a user | [Remove a role from a user](#remove-a-role-from-a-user) |
 
 ## Before you start
 
-- Who can do this: System Administrator.
-- You need the work email of the person and the organizational unit where the person works.
+- Your account has the **System Administrator** role.
+- The organizational unit of the user already exists. See [Organizational units](./organizational-units.md).
 
 ## Open the Users page
 
-1. In **Administration**, click **Accounts & groups** ①.
-2. Click the **Users** tab ②.
+1. Go to **Administration** → **Accounts & groups** ①.
+2. Select the **Users** tab ②.
 
-   ![Users page: Accounts & groups menu and Users tab](/static/img/cloud/user-guide/2-1-users.webp)
+   ![Users page](/static/img/cloud/user-guide/2-1-users-users-page.webp)
+
+**You should see:** A list of all users.
 
 ## Find a user
 
-1. On the **Users** tab, type a name or an email address in **Search**.
-2. To narrow the list, use the **All statuses**, **All providers** and **Inactivity** filters.
+1. In **Search** ①, enter a name or an email address.
+2. Optional: Use the filters ② to show fewer users.
+3. Select **Search** ③.
 
-## Import many users from a CSV file
+   ![Search and filters](/static/img/cloud/user-guide/2-1-users-search-filters.webp)
 
-Use this task to add many users at one time.
+The **Status** column shows whether the user has signed in.
 
-1. On the **Users** tab, click **Import CSV**.
+| Status | Meaning |
+| --- | --- |
+| Pending sign-in | The user is invited but has not signed in yet. If you created a link, the expiration date is shown below the status |
+| Active | The user has signed in and can use Akabot Cloud |
 
-   ![Users page with the Import CSV button](/static/img/cloud/user-guide/2-1-import-csv-button.webp)
+## Invite a user
 
-2. Read the rule ①. The CSV file must have the columns **email**, **firstName** and **lastName**, with up to 200 rows.
-3. To get a sample file, click **Download template** ②.
-4. Click **Choose file** ③ and select your CSV file.
-5. Click **Import** ④. The **Import** button is available after you choose a file.
+Choose how the users receive the invitation. Each guide covers one user, a few users, and many users.
 
-   ![Import users from CSV dialog: file rule, Download template, Choose file and Import](/static/img/cloud/user-guide/2-1-import-csv.webp)
+| If | Select this method | Go to |
+| --- | --- | --- |
+| The users can receive email from outside your company | **Send invitation emails** | [Invite users by email](./invite-users-by-email.md) |
+| The users cannot receive email from outside your company | **Generate invitation links** | [Invite users with links](./invite-users-with-links.md) |
 
-To invite many users with an Excel file, and to create an activation link for each user, see [Import users from an Excel file](./import-users-from-excel.md).
+## Fix a problem with an invitation
 
-## Invite a new user
+The action depends on the method that you used to invite the user.
 
-1. On the **Users** tab, click **Invite user**.
+| If you invited the user | Go to |
+| --- | --- |
+| By email | [Fix a problem with an invitation](./invite-users-by-email.md#fix-a-problem-with-an-invitation) in Invite users by email |
+| With a link | [Fix a problem with a link](./invite-users-with-links.md#fix-a-problem-with-a-link) in Invite users with links |
 
-   ![Users page with the Invite user button](/static/img/cloud/user-guide/2-1-invite-button.webp)
+## Give a role to an existing user
 
-2. In **Email** ①, type the email of the person. To invite several people, separate the emails with commas.
-3. Keep **Send an invitation email** ② selected. The person receives an email with a sign-in link.
-4. Click **Next** ③.
+Use these steps when a user moves to another organizational unit or needs to do more. The current roles of the user do not change.
 
-   ![Invite user dialog, step 1: email and invitation email option](/static/img/cloud/user-guide/2-1-invite-email.webp)
+### Step 1: Open the roles of the user
 
-5. In **Organizational unit** ①, select the unit where the person works.
-6. Select **Roles** ② to give a role directly, or select **Groups** to add the person to a group of the unit.
-7. In the list ③, select the role. The default role is **Automation User**.
-8. Optional: to give access in one more unit, click **+ Add unit** ④ and repeat steps 5 to 7.
-9. Click **Next** ⑤.
+1. In the **Users** list, select the user. The details page opens.
+2. On the **Access** tab ①, check the roles that the user already has.
+3. Select **Grant access** ②.
 
-   ![Invite user dialog, step 2: organizational unit, roles and groups](/static/img/cloud/user-guide/2-1-invite-unit-role.webp)
+   ![Access tab of a user](/static/img/cloud/user-guide/2-1-users-access-tab.webp)
 
-10. Check the summary ①. The **Service roles** column shows what the person gets in each service.
-11. Click **Invite** ②.
+### Step 2: Select the organizational unit
 
-    ![Invite user dialog, step 3: review and Invite button](/static/img/cloud/user-guide/2-1-invite-review.webp)
+1. Keep **Specific organizational units** selected ①.
+2. Select the organizational unit ②, for example **Customer Support**.
+3. Select **Next** ③.
 
-:::important
-The invitation email is sent only when the mail server is set up. See [Email (SMTP)](./email-smtp.md).
+   ![Organizational unit for the new role](/static/img/cloud/user-guide/2-1-users-grant-unit.webp)
+
+### Step 3: Select the role
+
+1. Select the role ①, for example **Automation Operator**. The **Description** column explains each role.
+2. Check the table ②. It shows what the user receives in each service.
+3. Select **Next** ③.
+
+   ![New role](/static/img/cloud/user-guide/2-1-users-grant-role.webp)
+
+### Step 4: Check and grant
+
+1. Check the user, the role, and the organizational unit ①.
+2. Select **Grant 1 assignment** ②. The number shows how many roles you give.
+
+   ![Review of the new role](/static/img/cloud/user-guide/2-1-users-grant-review.webp)
+
+**You should see:** The new role on the **Access** tab of the user.
+
+:::note
+Only the **Organizational Unit Administrator** role also applies to all sub-units. Other roles apply only to the unit that you select.
 :::
-
-## Give an existing user a new role
-
-Use this task when a person moves to a new team or needs more rights.
-
-1. In the user list, click the eye icon of the person.
-
-   ![User list with the eye icon of a user](/static/img/cloud/user-guide/2-1-user-eye.webp)
-
-2. On the **Access** tab ①, check the current roles of the person.
-3. Click **Grant access** ②.
-
-   ![User details, Access tab with the Grant access button](/static/img/cloud/user-guide/2-1-user-access.webp)
-
-4. Keep **Specific organizational units** ① selected.
-5. Select the unit ②, for example **CS**.
-6. Click **Next** ③.
-
-   ![Grant access dialog, step 1: organizational unit](/static/img/cloud/user-guide/2-1-grant-unit.webp)
-
-7. Select the role ①, for example **Automation Operator**.
-8. Check **What this grants in services** ②. It shows the role that the person gets in Center.
-9. Click **Next** ③.
-
-   ![Grant access dialog, step 2: role and what it grants in services](/static/img/cloud/user-guide/2-1-grant-role.webp)
-
-10. Check the summary ①.
-11. Click **Grant 1 assignment** ②.
-
-    ![Grant access dialog, step 3: review and Grant button](/static/img/cloud/user-guide/2-1-grant-review.webp)
-
-    The new role appears on the **Access** tab of the user.
 
 ## Remove a role from a user
 
-1. Open the user, as described in [Give an existing user a new role](#give-an-existing-user-a-new-role).
-2. On the **Access** tab, click **⋯** in the row of the role.
-3. Click **Revoke**.
+1. In the **Users** list, select the user. The details page opens.
+2. On the **Access** tab, find the role and check the **Granted through** column.
+3. If the value is **Direct**, select **⋯** ① and then select **Revoke** ②.
+4. If the value is the name of a group, change the role on the group. The change applies to all members of the group. See [Groups](./groups.md).
 
-## Understand inherited roles and group roles
+   ![Removing a role](/static/img/cloud/user-guide/2-1-users-revoke-role.webp)
 
-- A role marked **· Inherited** comes from a parent unit. An Organizational Unit Administrator of a unit also manages all its sub-units.
-- A role that a person gets from a group is changed on the group, not on the person. See [Groups](./groups.md).
+## Terms used on this page
+
+| Term | Meaning |
+| --- | --- |
+| Organizational unit | A company or a department in Akabot Cloud, for example Sales |
+| Role | What a user can do in an organizational unit, for example Automation User |
+| Group | A set of users who receive the same roles |
+| Single sign-on (SSO) | Users sign in to Akabot Cloud with the Google or Microsoft account of your company |
+| Join link | The link for a user when SSO is active |
+| Activation link | The link for a user when SSO is not active |
+
+## Support
+
+If you cannot solve the problem, contact support@akabot.com. Send a screenshot, the time of the error, and the email address of the user. Do not send invitation links.
 
 ## Related topics
 
+- [Invite users by email](./invite-users-by-email.md)
+- [Invite users with links](./invite-users-with-links.md)
 - [Groups](./groups.md)
 - [Organizational units](./organizational-units.md)
 - [Manage access and roles](./manage-access-and-roles.md)
+- [Set up single sign-on with Google Workspace](./google-single-sign-on.md)

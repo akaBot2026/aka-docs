@@ -111,7 +111,7 @@ Before you start, create an OAuth client ID of type Web application in Google Cl
    ![Sign in with Google dialog: redirect URI, client ID, client secret, Google Workspace domain, default groups and Save](/static/img/cloud/user-guide/2-9-sso-google.webp)
 
 :::note
-A company Microsoft or Google account is not enough to open your company. [Invite each person](./users.md#invite-a-new-user) first. The person clicks **Join company** in the invitation email, then signs in and gets the roles and groups of the invitation. A user who is already in your company signs in as the same user.
+A company Microsoft or Google account is not enough to open your company. [Invite each person](./users.md#invite-a-user) first. The person clicks **Join company** in the invitation email, then signs in and gets the roles and groups of the invitation. A user who is already in your company signs in as the same user.
 :::
 
 ## Turn on the IP allowlist
