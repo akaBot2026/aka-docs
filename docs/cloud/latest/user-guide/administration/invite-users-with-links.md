@@ -222,8 +222,6 @@ The number of rows and the number of users can be different, because a user who 
 
    ![Links file. The links are hidden in this figure](/static/img/cloud/user-guide/2-1-import-links-file.webp)
 
-The **Link type** column ③ shows **Join link** or **Activation link**. The system chooses the type automatically. You do not need to select it.
-
 :::important
 Send each link only to the user in the same row. Do not send the whole file to the users, and do not post links in a group chat. Anyone who opens an activation link can set the password of that account.
 :::
