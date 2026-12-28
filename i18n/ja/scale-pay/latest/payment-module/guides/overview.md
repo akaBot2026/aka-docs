@@ -1,6 +1,6 @@
 ---
 title: "ガイド"
-description: "機能別に 15 のセクションに分かれた操作ガイドです。各ページでは、利用する場面、事前の確認事項、手順、適用されるルール、問題の対処方法を説明します。"
+description: "機能別に 17 のセクションに分かれた操作ガイドです。各ページでは、利用する場面、事前の確認事項、手順、適用されるルール、問題の対処方法を説明します。"
 id: overview
 sidebar_label: ガイド
 sidebar_position: 1
@@ -9,7 +9,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # ガイド
 
-機能別に 15 のセクションに分かれた操作ガイドです。各ページでは、利用する場面、事前の確認事項、手順、適用されるルール、問題の対処方法を説明します。
+機能別に 17 のセクションに分かれた操作ガイドです。各ページでは、利用する場面、事前の確認事項、手順、適用されるルール、問題の対処方法を説明します。
 
 :::note
 メニュー名、ボタン名、メッセージは英語のインターフェースに合わせています。
@@ -107,6 +107,14 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 - [AkaConnect](invoice-sources/connect-akaconnect.md)
 - [電子インボイスポータル](invoice-sources/connect-tax-portal.md)
 - [APA パイプライン](invoice-sources/connect-apa.md)
+
+## 請求書の定期照会
+
+- [請求書の定期照会](periodic-invoice-lookup.md)
+
+## 請求書のログ
+
+- [請求書のログ](invoice-logs.md)
 
 ## 管理
 

@@ -1,6 +1,6 @@
 ---
 title: "Guides"
-description: "Task guides in 15 sections. Each page covers when to use it, what to check first, the steps, the rules that apply and how to fix common problems."
+description: "Task guides in 17 sections. Each page covers when to use it, what to check first, the steps, the rules that apply and how to fix common problems."
 id: overview
 sidebar_label: Guides
 sidebar_position: 1
@@ -9,7 +9,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Guides
 
-Task guides in 15 sections. Each page covers when to use it, what to check first, the steps, the rules that apply and how to fix common problems.
+Task guides in 17 sections. Each page covers when to use it, what to check first, the steps, the rules that apply and how to fix common problems.
 
 ## Requests
 
@@ -103,6 +103,14 @@ Task guides in 15 sections. Each page covers when to use it, what to check first
 - [AkaConnect](invoice-sources/connect-akaconnect.md)
 - [E-invoice portal](invoice-sources/connect-tax-portal.md)
 - [APA pipeline](invoice-sources/connect-apa.md)
+
+## Periodic invoice lookup
+
+- [Periodic invoice lookup](periodic-invoice-lookup.md)
+
+## Invoice logs
+
+- [Invoice logs](invoice-logs.md)
 
 ## Admin
 

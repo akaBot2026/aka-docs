@@ -1,6 +1,6 @@
 ---
 title: "Hướng dẫn"
-description: "15 mục hướng dẫn theo chức năng. Mỗi trang gồm khi nào dùng, việc cần kiểm tra trước, các bước, quy tắc liên quan và cách xử lý lỗi."
+description: "17 mục hướng dẫn theo chức năng. Mỗi trang gồm khi nào dùng, việc cần kiểm tra trước, các bước, quy tắc liên quan và cách xử lý lỗi."
 id: overview
 sidebar_label: Hướng dẫn
 sidebar_position: 1
@@ -9,7 +9,7 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 
 # Hướng dẫn
 
-15 mục hướng dẫn theo chức năng. Mỗi trang gồm khi nào dùng, việc cần kiểm tra trước, các bước, quy tắc liên quan và cách xử lý lỗi.
+17 mục hướng dẫn theo chức năng. Mỗi trang gồm khi nào dùng, việc cần kiểm tra trước, các bước, quy tắc liên quan và cách xử lý lỗi.
 
 ## Đề nghị
 
@@ -103,6 +103,14 @@ displayed_sidebar: autonomousPaymentAgentSidebar
 - [AkaConnect](invoice-sources/connect-akaconnect.md)
 - [Cổng hóa đơn điện tử](invoice-sources/connect-tax-portal.md)
 - [Pipeline APA](invoice-sources/connect-apa.md)
+
+## Tra cứu hóa đơn định kỳ
+
+- [Tra cứu hóa đơn định kỳ](periodic-invoice-lookup.md)
+
+## Nhật ký hóa đơn
+
+- [Nhật ký hóa đơn](invoice-logs.md)
 
 ## Quản trị
 
