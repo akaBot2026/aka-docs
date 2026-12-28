@@ -17,7 +17,7 @@ Chọn nơi tiếp nhận hóa đơn đầu vào và kết nối từng kênh.
 - [Email](connect-mailbox.md) — Quản trị viên kết nối một hoặc nhiều hòm thư nhận hóa đơn để hệ thống tự động đọc hóa đơn đính kèm trong email đến. Hệ thống đọc hòm thư qua IMAP; bạn đăng nhập hòm thư bằng tài khoản Google hoặc Microsoft.
 - [AkaConnect](connect-akaconnect.md) — Quản trị viên muốn nhận hóa đơn đính kèm từ hòm thư Gmail hoặc Outlook kết nối qua AkaConnect mà không cần thêm hòm thư vào nguồn Email.
 - [Cổng hóa đơn điện tử](connect-tax-portal.md) — Quản trị viên muốn hệ thống tự tải hóa đơn đầu vào của một mã số thuế từ Cổng hóa đơn điện tử Tổng cục Thuế theo lịch.
-- [Pipeline APA](connect-apa.md) — Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Pay vào Quản lý hóa đơn bằng API key, lọc theo trạng thái trong Akabot Pay.
+- [Pipeline APA](connect-apa.md) — Quản trị viên muốn đưa hóa đơn từ một pipeline Akabot Payment vào Quản lý hóa đơn bằng API key, lọc theo trạng thái trong Akabot Pay.
 
 ## Phạm vi thiết lập nguồn
 

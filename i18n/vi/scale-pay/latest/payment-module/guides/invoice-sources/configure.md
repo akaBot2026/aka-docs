@@ -23,7 +23,7 @@ Trang Quản trị → Cấu hình hóa đơn → Hóa đơn đầu vào quyết
 
 Quản trị → Cấu hình hóa đơn → Hóa đơn đầu vào: bật hoặc tắt nguồn, thêm hòm thư email và tài khoản Cổng HĐĐT, kết nối AkaConnect và Akabot Pay. Chỉ dành cho quản trị viên.
 
-![Quản trị → Cấu hình hóa đơn → Hóa đơn đầu vào: thẻ Người dùng tải lên, thẻ Email có 1 hòm thư, thẻ Tải định kỳ từ Cổng HĐĐT đang tắt, thẻ Kết nối AkaConnect đang mở với hòm thư đã kết nối, Tần suất đồng bộ, Định dạng chấp nhận, Dung lượng tối đa mỗi tệp và Kiểm tra trên Cổng HĐĐT, thẻ Tài khoản Akabot Pay đang tắt](/static/img/incoming-invoices-payment-module-2026-12-15.webp)
+![Quản trị → Cấu hình hóa đơn → Hóa đơn đầu vào: thẻ Người dùng tải lên, thẻ Email có 1 hòm thư, thẻ Tải định kỳ từ Cổng HĐĐT đang tắt, thẻ Kết nối AkaConnect đang mở với hòm thư đã kết nối, Tần suất đồng bộ, Định dạng chấp nhận, Dung lượng tối đa mỗi tệp và Kiểm tra trên Cổng HĐĐT, thẻ Tài khoản Akabot Payment đang tắt](/static/img/incoming-invoices-payment-module-2026-12-15.webp)
 
 Có 5 nguồn: **Người dùng tải lên**, **Email** (đọc hóa đơn đính kèm thư trong các hòm thư nhận hóa đơn; xem [Email](connect-mailbox.md)), **Tải định kỳ từ Cổng HĐĐT** (tải theo lịch từ Cổng hóa đơn điện tử của Tổng cục Thuế), **Kết nối AkaConnect** (Gmail, Outlook) và **Tài khoản Akabot Pay** (hóa đơn từ pipeline APA). Hóa đơn từ các nguồn đang bật hiện ở trang Quản lý hóa đơn.
 
@@ -36,7 +36,7 @@ Chỉ quản trị viên (và chủ sở hữu tổ chức) mở được trang 
 3. Bật hoặc tắt công tắc trên từng thẻ nguồn (nhãn **Đang bật** / **Đã tắt**): **Người dùng tải lên**, **Email**, **Tải định kỳ từ Cổng HĐĐT**, **Kết nối AkaConnect**, **Tài khoản Akabot Pay**.
 4. Với các nguồn nhận tệp (Người dùng tải lên, Email, AkaConnect), chọn **Định dạng chấp nhận** (XML, PDF, Ảnh) và **Dung lượng tối đa mỗi tệp** (5, 10 hoặc 15 MB).
 5. Bật **Kiểm tra trên Cổng HĐĐT** ("Tự động kiểm tra sau khi tải lên" / "sau khi nhận") ở các nguồn cần tra cứu tình trạng hóa đơn và người bán ngay khi nhận.
-6. Chọn **Tần suất đồng bộ** cho Email, AkaConnect và Akabot Pay (Mỗi 5/15/30 phút, Mỗi giờ), và đặt **Lịch tải** cho **Tải định kỳ từ Cổng HĐĐT**.
+6. Chọn **Tần suất đồng bộ** cho Email, AkaConnect và Akabot Payment (Mỗi 5/15/30 phút, Mỗi giờ), và đặt **Lịch tải** cho **Tải định kỳ từ Cổng HĐĐT**.
 7. Bấm **Lưu thay đổi**. Thông báo "Đã lưu cấu hình nguồn hóa đơn" hiện ra.
 
 ## Kết quả
