@@ -43,9 +43,9 @@ Single sign-on lets in only accounts whose email is in a verified domain. A TXT 
 ### Add the domain
 
 1. In **Administration**, click **Security**, then click the **Single sign-on** tab ①.
-2. Click **Add domain** ⑤.
+2. Click **Add domain** ②.
 
-   ![Single sign-on tab with the provider list and the Add domain button](/static/img/cloud/user-guide/2-9-sso.webp)
+   ![Single sign-on tab with the Add domain button](/static/img/cloud/user-guide/2-9-sso-add-domain.webp)
 
 3. In **Domain** ①, type the part of the email address after @, for example **company.com**.
 4. Click **Add** ②.
@@ -89,7 +89,7 @@ At your DNS provider, create this record:
    ```
 
 2. When the result shows your value, go back to the dialog and click **Verify** ③. If you closed the dialog, click **⋯** in the row of the domain, then click **Verify**.
-3. Check that the domain shows the status **Verified** ①.
+3. Check that the domain shows the status **VERIFIED** ①.
 
    ![Verified domains list with a verified domain](/static/img/cloud/user-guide/2-9-google-sso-domain-verified.png)
 
@@ -101,7 +101,7 @@ Repeat this step for each email domain of your company. A subdomain, such as **j
 
 ## Step 2: Copy the Redirect URI
 
-1. On the **Single sign-on** tab, in the row **Google**, click **⋯**, then click **Set up**.
+1. On the **Single sign-on** tab, in **Sign-in providers**, in the row **Google**, click **⋯**, then click **Set up**.
 2. Copy the **Redirect URI** ①.
 
    ![Sign in with Google dialog with the Redirect URI at the top](/static/img/cloud/user-guide/2-9-sso-google.webp)
@@ -181,10 +181,6 @@ Do this only if Google shows a message that an administrator blocked the app. A 
 
    ![Sign in with Google dialog: redirect URI, client ID, client secret, domains, default groups and Save](/static/img/cloud/user-guide/2-9-sso-google.webp)
 
-7. Check that the row **Google** shows the status **Active** ①.
-
-   ![Provider list with Google active](/static/img/cloud/user-guide/2-9-google-sso-active.png)
-
 ### How new users get their first access
 
 Single sign-on confirms who a person is. It does not add the person to your company. A new user gets access in this order:
@@ -193,10 +189,10 @@ Single sign-on confirms who a person is. It does not add the person to your comp
 2. The person clicks **Join company** in the invitation email.
 3. The person signs in with Google and gets the roles and groups of the invitation.
 
-**Default groups** and **First sign-in default group** do not change the access of an invited person. You can leave them empty.
+**Default groups** do not change the access of an invited person. You can leave them empty.
 
 :::note
-Invite people after Google shows the status **Active**. The invitation then asks them to sign in with Google, and they do not create a password.
+Invite people after you save the Google settings in Step 5. When the row **Google** in **Sign-in providers** shows the status **Active**, the setup is complete. The invitation then asks them to sign in with Google, and they do not create a password.
 :::
 
 ## Step 6: Test the sign-in

@@ -25,8 +25,8 @@ displayed_sidebar: cloudSidebar
 - ユーザーのメールドメインのステータスが **検証済み** (VERIFIED) であること。**検証済み** (VERIFIED) とは、そのドメインを会社が所有していることが証明されている状態です。確認方法:
 
   1. **管理** (Administration) → **セキュリティ** (Security) ① に移動し、**シングルサインオン** (Single sign-on) タブ ② をクリックします。
-  2. **検証済みドメイン** (Verified domains) の一覧でメールドメインを見つけ、**ステータス** (Status) 列 ④ を確認します。
-  3. ステータスが **検証済み** (VERIFIED) でない場合は、[Google Workspace でのシングルサインオンの設定](./google-single-sign-on) の [ステップ 1: メールドメインを検証する](./google-single-sign-on#step-1-verify-your-email-domain) を参照してください。完了するのはステップ 1 のみです。シングルサインオン (SSO) を設定する必要はありません。
+  2. **検証済みドメイン** (Verified domains) の一覧でメールドメインを見つけ、**ステータス** (Status) 列 ③ を確認します。
+  3. ステータスが **検証済み** (VERIFIED) でない場合は、先にドメインを検証してください。[ステップ 1: メールドメインを検証する](./google-single-sign-on#step-1-verify-your-email-domain) に従います。実施するのはこのステップのみです。シングルサインオン (SSO) を設定する必要はありません。
 
      ![検証済みドメインの一覧](/static/img/cloud/user-guide/2-1-users-sso-status.webp)
 
@@ -61,8 +61,8 @@ displayed_sidebar: cloudSidebar
 1. **管理** (Administration) → **アカウントとグループ** (Accounts & groups) に移動し、**ユーザー** (Users) タブをクリックします。
 2. 一覧の上にある赤いボタン **ユーザーを招待** (Invite user) をクリックします。
 3. **メール** (Email) ① に、ユーザーのメールアドレスを入力します。複数のユーザーを招待する場合は、アドレスをカンマで区切ります。
-4. **招待方法** (How to invite) で **招待リンクを生成** (Generate invitation links) ③ を選択します。
-5. **次へ** (Next) ④ をクリックします。
+4. **招待方法** (How to invite) で **招待リンクを生成** (Generate invitation links) ② を選択します。
+5. **次へ** (Next) ③ をクリックします。
 
    ![ステップ 1: メールアドレスと招待方法](/static/img/cloud/user-guide/2-1-users-invite-email.webp)
 
@@ -201,8 +201,8 @@ Excel ファイルを使用すると、多数のユーザーを一度に招待�
 
 1. **招待可能** (Ready to invite) タブ ① で、各ユーザーのメールアドレス、組織単位、ロールまたはグループを確認します。
 2. **無効なレコード** (Invalid records) タブ ② が (0) になっていることを確認します。別の数字が表示されている場合は、[ファイルのエラーを修正する](#correct-errors-in-the-file) を参照してください。
-3. **招待方法** (How to invite) で **招待リンクを生成** (Generate invitation links) ④ を選択します。
-4. **ユーザーを招待** (Invite … users) ⑤ をクリックします。ボタンにユーザー数が表示されます。
+3. **招待方法** (How to invite) で **招待リンクを生成** (Generate invitation links) ③ を選択します。
+4. **ユーザーを招待** (Invite … users) ④ をクリックします。ボタンにユーザー数が表示されます。
 
    ![確認ステップ](/static/img/cloud/user-guide/2-1-import-review.webp)
 

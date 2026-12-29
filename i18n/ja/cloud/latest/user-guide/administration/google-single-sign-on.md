@@ -47,9 +47,9 @@ displayed_sidebar: cloudSidebar
 ### ドメインを追加する \{#add-the-domain}
 
 1. **管理** (Administration) で **セキュリティ** (Security) をクリックし、**シングルサインオン** (Single sign-on) タブ ① をクリックします。
-2. **ドメインを追加** (Add domain) ⑤ をクリックします。
+2. **ドメインを追加** (Add domain) ② をクリックします。
 
-   ![プロバイダー一覧と Add domain ボタンがある Single sign-on タブ](/static/img/cloud/user-guide/2-9-sso.webp)
+   ![Add domain ボタンがある Single sign-on タブ](/static/img/cloud/user-guide/2-9-sso-add-domain.webp)
 
 3. **ドメイン** (Domain) ① に、メールアドレスの @ より後の部分（例: **company.com**）を入力します。
 4. **追加** (Add) ② をクリックします。
@@ -93,7 +93,7 @@ DNS プロバイダーで次のレコードを作成します。
    ```
 
 2. 結果に正しい値が表示されたら、ダイアログに戻って **検証** (Verify) ③ をクリックします。ダイアログを閉じた場合は、ドメインの行の **⋯** をクリックし、**検証** をクリックします。
-3. ドメインの状態が **検証済み** (Verified) ① になったことを確認します。
+3. ドメインの状態が **検証済み** (VERIFIED) ① になったことを確認します。
 
    ![検証済みのドメインが表示された一覧](/static/img/cloud/user-guide/2-9-google-sso-domain-verified.png)
 
@@ -105,7 +105,7 @@ DNS の変更が反映されるまで時間がかかることがあります。�
 
 ## ステップ 2: リダイレクト URI をコピーする \{#step-2-copy-the-redirect-uri}
 
-1. **シングルサインオン** タブの **Google** の行で **⋯** をクリックし、**設定** (Set up) をクリックします。
+1. **シングルサインオン** タブの **サインインプロバイダー** (Sign-in providers) にある **Google** の行で **⋯** をクリックし、**設定** (Set up) をクリックします。
 2. **リダイレクト URI** (Redirect URI) ① をコピーします。
 
    ![上部に Redirect URI が表示された Sign in with Google ダイアログ](/static/img/cloud/user-guide/2-9-sso-google.webp)
@@ -185,10 +185,6 @@ Google がクライアントシークレット全体を表示するのは一度�
 
    ![Sign in with Google ダイアログ: リダイレクト URI、クライアント ID、クライアントシークレット、ドメイン、デフォルトグループ、Save](/static/img/cloud/user-guide/2-9-sso-google.webp)
 
-7. **Google** の行の状態が **有効** (Active) ① になったことを確認します。
-
-   ![Google が有効になっているプロバイダー一覧](/static/img/cloud/user-guide/2-9-google-sso-active.png)
-
 ### 新規ユーザーの最初のアクセス権 \{#how-new-users-get-their-first-access}
 
 シングルサインオンは本人であることを確認するだけで、会社への追加は行いません。新規ユーザーは次の順序でアクセス権を取得します。
@@ -197,10 +193,10 @@ Google がクライアントシークレット全体を表示するのは一度�
 2. 招待された人が、招待メールの **会社に参加** (Join company) をクリックします。
 3. Google でサインインすると、招待時に選択されたロールとグループが適用されます。
 
-**デフォルトグループ** と **初回サインイン時のデフォルトグループ** (First sign-in default group) は、招待したユーザーのアクセス権に影響しません。空のままでもかまいません。
+**デフォルトグループ** は、招待したユーザーのアクセス権に影響しません。空のままでもかまいません。
 
 :::note
-招待は、Google の状態が **有効** になってから行ってください。招待メールで Google でのサインインが案内され、パスワードの作成は不要になります。
+招待は、ステップ 5 で Google の設定を保存してから行ってください。**サインインプロバイダー** (Sign-in providers) の **Google** の行が **有効** (Active) になっていれば、設定は完了です。招待メールで Google でのサインインが案内され、パスワードの作成は不要になります。
 :::
 
 ## ステップ 6: サインインをテストする \{#step-6-test-the-sign-in}

@@ -21,8 +21,8 @@ If the users can receive email from outside your company, see [Invite users by e
 - The email domain of the users has the **VERIFIED** status. **VERIFIED** means that your company has proved that it owns the domain. To check:
 
   1. Go to **Administration** → **Security** ①, and select the **Single sign-on** tab ②.
-  2. In the **Verified domains** list, find the email domain, and check the **Status** column ④.
-  3. If the status is not **VERIFIED**, see [Step 1: Verify your email domain](./google-single-sign-on.md#step-1-verify-your-email-domain) in [Set up single sign-on with Google Workspace](./google-single-sign-on.md). Complete only Step 1. You do not need to set up single sign-on (SSO).
+  2. In the **Verified domains** list, find the email domain, and check the **Status** column ③.
+  3. If the status is not **VERIFIED**, verify the domain first. Follow [Step 1: Verify your email domain](./google-single-sign-on.md#step-1-verify-your-email-domain). Do only this step. You do not need to set up single sign-on (SSO).
 
      ![Verified domains list](/static/img/cloud/user-guide/2-1-users-sso-status.webp)
 
@@ -57,8 +57,8 @@ Roles that you can choose:
 1. Go to **Administration** → **Accounts & groups**, and select the **Users** tab.
 2. Select **Invite user**, the red button above the list.
 3. In **Email** ①, enter the email address of the user. To invite more than one user, enter a comma between the addresses.
-4. Under **How to invite**, select **Generate invitation links** ③.
-5. Select **Next** ④.
+4. Under **How to invite**, select **Generate invitation links** ②.
+5. Select **Next** ③.
 
    ![Step 1: Email address and method](/static/img/cloud/user-guide/2-1-users-invite-email.webp)
 
@@ -197,8 +197,8 @@ The following figure shows a completed file. The header row is not changed ①. 
 
 1. On the **Ready to invite** tab ①, check the email address, the unit, and the role or group of each user.
 2. Check that the **Invalid records** tab ② shows (0). If it shows another number, see [Correct errors in the file](#correct-errors-in-the-file).
-3. Under **How to invite**, select **Generate invitation links** ④.
-4. Select **Invite … users** ⑤. The button shows the number of users.
+3. Under **How to invite**, select **Generate invitation links** ③.
+4. Select **Invite … users** ④. The button shows the number of users.
 
    ![Review step](/static/img/cloud/user-guide/2-1-import-review.webp)
 
