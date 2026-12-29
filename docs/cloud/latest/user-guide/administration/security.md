@@ -58,17 +58,15 @@ Multi-factor authentication (MFA) applies to this company only. Users verify wit
 Users of your company can sign in with their Microsoft or Google work account. Each sign-in button appears under the sign-in form after you set up and turn on the provider.
 
 1. In **Security**, click the **Single sign-on** tab ①.
-2. Read the message above the provider list ②. You must verify an email domain of your company before you turn on single sign-on.
-3. Review the providers ③. The list shows **Microsoft** and **Google**, with the columns **Provider**, **Company**, **Who can sign in** and **Status**. A provider that you have not configured shows the status **Not set up**.
+2. In **Verified domains** ②, check the email domains of your company. You must verify an email domain before you turn on single sign-on or send invitation links. To add a domain, click **Add domain** ③.
+3. In **Sign-in providers** ④, review the providers. The list shows **Microsoft** and **Google**, with the columns **Provider**, **Email domains** and **Status**. A provider that you have not configured shows the status **Not set up**.
 
-   ![Single sign-on tab: message, providers, Add domain and First sign-in default group](/static/img/cloud/user-guide/2-9-sso.webp)
-
-The **First sign-in default group** ⑥ section sets the fallback group that a user joins at first sign-in when an identity provider or LDAP directory has no default groups configured.
+   ![Single sign-on tab: verified domains, Add domain and sign-in providers](/static/img/cloud/user-guide/2-9-sso-overview.webp)
 
 ## Add and verify an email domain
 
-1. On the **Single sign-on** tab, click **Add domain** ⑤ in the message or in **Verified domains**.
-2. In the **Add domain** dialog, in **Domain** ①, type the part of the email address after @, for example **fpt.com**.
+1. On the **Single sign-on** tab, click **Add domain** ③ in **Verified domains**.
+2. In the **Add domain** dialog, in **Domain** ①, type the part of the email address after @, for example **company.com**.
 3. Click **Add** ②.
 4. Verify the domain with a DNS record. For the steps, see [Verify your email domain](./google-single-sign-on.md#step-1-verify-your-email-domain).
 

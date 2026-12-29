@@ -197,10 +197,10 @@ Chỉ làm phần này khi Google báo ứng dụng bị quản trị viên ch�
 2. Người đó bấm **Tham gia công ty** (Join company) trong email mời.
 3. Người đó đăng nhập bằng Google và nhận đúng vai trò, nhóm đã chọn trong lời mời.
 
-**Nhóm mặc định** và **Nhóm mặc định khi đăng nhập lần đầu** (First sign-in default group) không làm thay đổi quyền của người được mời. Bạn có thể để trống.
+**Nhóm mặc định** không làm thay đổi quyền của người được mời. Bạn có thể để trống.
 
 :::note
-Hãy mời sau khi dòng Google có trạng thái **Hoạt động**. Khi đó email mời sẽ hướng dẫn đăng nhập bằng Google và người được mời không cần tạo mật khẩu.
+Hãy mời sau khi bạn lưu cài đặt Google ở Bước 5. Khi đó email mời sẽ hướng dẫn đăng nhập bằng Google và người được mời không cần tạo mật khẩu.
 :::
 
 ## Bước 6: Đăng nhập thử \{#step-6-test-the-sign-in}
